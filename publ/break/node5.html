@@ -1,0 +1,213 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<!--Converted with LaTeX2HTML 96.1 (Feb 5, 1996) by Nikos Drakos (nikos@cbl.leeds.ac.uk), CBLU, University of Leeds -->
+<HTML>
+<HEAD>
+<TITLE>Numerical illustrations</TITLE>
+<META NAME="description" CONTENT="Numerical illustrations">
+<META NAME="keywords" CONTENT="break">
+<META NAME="resource-type" CONTENT="document">
+<META NAME="distribution" CONTENT="global">
+<LINK REL=STYLESHEET HREF="break.css">
+</HEAD>
+<BODY LANG="EN">
+ <A NAME="tex2html62" HREF="node6.html"><IMG WIDTH=37 HEIGHT=24 ALIGN=BOTTOM ALT="next" SRC="http://cbl.leeds.ac.uk/nikos/figs/next_motif.gif"></A> <A NAME="tex2html60" HREF="break.html"><IMG WIDTH=26 HEIGHT=24 ALIGN=BOTTOM ALT="up" SRC="http://cbl.leeds.ac.uk/nikos/figs/up_motif.gif"></A> <A NAME="tex2html54" HREF="node4.html"><IMG WIDTH=63 HEIGHT=24 ALIGN=BOTTOM ALT="previous" SRC="http://cbl.leeds.ac.uk/nikos/figs/previous_motif.gif"></A>   <BR>
+<B> Next:</B> <A NAME="tex2html63" HREF="node6.html">Acknowledgments</A>
+<B>Up:</B> <A NAME="tex2html61" HREF="break.html"> Excitation wave breaking  </A>
+<B> Previous:</B> <A NAME="tex2html55" HREF="node4.html">Periodic wave conduction block</A>
+<BR> <P>
+<H4><A NAME="SECTION00000050000000000000">Numerical illustrations</A></H4>
+<P>
+So far we have considered only plane waves. To verify the estimates and
+analyse the effect of the shear flow on more complicated autowave
+patterns, we have performed numerical simulations for the
+FitzHugh-Nagumo system with the flow incorporated, in the following
+form
+<P><A NAME="FHN">&#160;</A> <IMG WIDTH=679 HEIGHT=91 ALIGN=BOTTOM ALT="eqnarray229" SRC="img55.gif"  > <P>
+We shall refer to the space and time units of this equation as s.u. and
+t.u. respectively. The parameter values were chosen  <IMG WIDTH=62 HEIGHT=26 ALIGN=MIDDLE ALT="tex2html_wrap_inline904" SRC="img56.gif"  > , <I>a</I>=0.02,
+ <IMG WIDTH=57 HEIGHT=15 ALIGN=BOTTOM ALT="tex2html_wrap_inline908" SRC="img57.gif"  > ,  <IMG WIDTH=52 HEIGHT=26 ALIGN=MIDDLE ALT="tex2html_wrap_inline910" SRC="img58.gif"  > ,  <IMG WIDTH=43 HEIGHT=14 ALIGN=BOTTOM ALT="tex2html_wrap_inline912" SRC="img59.gif"  >  and <I>D</I>=1.  We solved this system
+with explicit Euler scheme (forward time, centered space), with space
+step  <IMG WIDTH=105 HEIGHT=27 ALIGN=MIDDLE ALT="tex2html_wrap_inline916" SRC="img60.gif"  > , in a rectangular medium
+ <IMG WIDTH=252 HEIGHT=30 ALIGN=MIDDLE ALT="tex2html_wrap_inline918" SRC="img61.gif"  >  with periodic boundary conditions at
+<I>x</I>=0,<I>L</I> and non-flux boundary conditions at  <IMG WIDTH=91 HEIGHT=30 ALIGN=MIDDLE ALT="tex2html_wrap_inline922" SRC="img62.gif"  > .  The sizes of
+the medium, <I>L</I> and <I>M</I>, the velocity gradient,  <IMG WIDTH=11 HEIGHT=9 ALIGN=BOTTOM ALT="tex2html_wrap_inline766" SRC="img3.gif"  > , and the time
+step,  <IMG WIDTH=16 HEIGHT=27 ALIGN=MIDDLE ALT="tex2html_wrap_inline930" SRC="img63.gif"  > , were varied in different experiments. The minimum
+wavelength of a periodic train in quiescent ( <IMG WIDTH=47 HEIGHT=15 ALIGN=BOTTOM ALT="tex2html_wrap_inline770" SRC="img5.gif"  > ) medium is
+19.0, and the wavelength of the spiral wave is 41.0.
+<P>
+<P><A NAME="265">&#160;</A><A NAME="plane">&#160;</A> <IMG WIDTH=921 HEIGHT=294 ALIGN=BOTTOM ALT="figure244" SRC="img64.gif"  > <BR>
+<STRONG>Figure 2:</STRONG> 
+  Conduction block of a solitary plane wave in the linear shear flow. 
+  Velocity gradient  <IMG WIDTH=113 HEIGHT=18 ALIGN=BOTTOM ALT="tex2html_wrap_inline938" SRC="img65.gif"  > , medium size
+   <IMG WIDTH=143 HEIGHT=27 ALIGN=MIDDLE ALT="tex2html_wrap_inline940" SRC="img66.gif"  > , 
+  time step  <IMG WIDTH=144 HEIGHT=33 ALIGN=MIDDLE ALT="tex2html_wrap_inline942" SRC="img67.gif"  >  
+  Shown are snapshots of the <I>E</I> field (darker shade corresponds
+  to higher value) with interval  <IMG WIDTH=59 HEIGHT=15 ALIGN=BOTTOM ALT="tex2html_wrap_inline946" SRC="img68.gif"  > . 
+  Panel (d) corresponds to the moment just before the disappearance of
+  the wave: no excitation (black) and only the
+  recovery tail (lighter shade) left in the medium; some excitation 
+  only survived near the boundaries. 
+
+<P>
+The evolution of a solitary plane wave is shown in Fig.&nbsp;<A HREF="node5.html#plane">2</A>.  The
+horizontally propagating wave was initiated in the quiescent medium and
+then the flow was switched on, which corresponds to the conditions of
+the analytical estimation.  The activator and inhibitor are <I>E</I> and <I>g</I>
+and their characteristic times are, respectively,  <IMG WIDTH=100 HEIGHT=26 ALIGN=MIDDLE ALT="tex2html_wrap_inline952" SRC="img69.gif"  > 
+and  <IMG WIDTH=166 HEIGHT=30 ALIGN=MIDDLE ALT="tex2html_wrap_inline954" SRC="img70.gif"  >  According to (<A HREF="node3.html#gradcritFife">14</A>),
+this means that  <IMG WIDTH=122 HEIGHT=33 ALIGN=MIDDLE ALT="tex2html_wrap_inline956" SRC="img71.gif"  >  for our choice of
+parameters. The threshold value of the velocity gradient necessary for
+breaking a single plane wave was found numerically to be 
+ <IMG WIDTH=113 HEIGHT=33 ALIGN=MIDDLE ALT="tex2html_wrap_inline958" SRC="img72.gif"  > , 
+the time  <IMG WIDTH=102 HEIGHT=26 ALIGN=MIDDLE ALT="tex2html_wrap_inline960" SRC="img73.gif"  >  and
+the wave orientation at the moment of the break  <IMG WIDTH=119 HEIGHT=30 ALIGN=MIDDLE ALT="tex2html_wrap_inline962" SRC="img74.gif"  > , 
+which, to this order of magnitude, is consistent 
+with the analytical estimates of
+(<A HREF="node3.html#gradcritFife">14</A>),
+ <IMG WIDTH=122 HEIGHT=33 ALIGN=MIDDLE ALT="tex2html_wrap_inline964" SRC="img75.gif"  > , 
+ <IMG WIDTH=87 HEIGHT=26 ALIGN=MIDDLE ALT="tex2html_wrap_inline966" SRC="img76.gif"  > , 
+and
+ <IMG WIDTH=119 HEIGHT=30 ALIGN=MIDDLE ALT="tex2html_wrap_inline968" SRC="img77.gif"  > .
+<P>
+<P><A NAME="321">&#160;</A><A NAME="spiral">&#160;</A> <IMG WIDTH=979 HEIGHT=241 ALIGN=BOTTOM ALT="figure297" SRC="img78.gif"  > <BR>
+<STRONG>Figure 3:</STRONG> 
+  Breakup of a spiral wave. 
+  Velocity gradient  <IMG WIDTH=129 HEIGHT=18 ALIGN=BOTTOM ALT="tex2html_wrap_inline970" SRC="img79.gif"  > , medium size 
+   <IMG WIDTH=153 HEIGHT=27 ALIGN=MIDDLE ALT="tex2html_wrap_inline972" SRC="img80.gif"  > ,
+  time step  <IMG WIDTH=144 HEIGHT=33 ALIGN=MIDDLE ALT="tex2html_wrap_inline974" SRC="img81.gif"  > 
+  Shown are snapshots of the <I>E</I> field with interval  <IMG WIDTH=53 HEIGHT=15 ALIGN=BOTTOM ALT="tex2html_wrap_inline978" SRC="img82.gif"  > 
+
+<P>
+We have studied what happens to autowave structures at velocity gradients
+much less than this threshold. According to (<A HREF="node4.html#traincrit">15</A>) and (<A HREF="node4.html#k">16</A>), we
+have for this medium 
+ <IMG WIDTH=71 HEIGHT=15 ALIGN=BOTTOM ALT="tex2html_wrap_inline980" SRC="img83.gif"  > , 
+and at 
+ <IMG WIDTH=129 HEIGHT=18 ALIGN=BOTTOM ALT="tex2html_wrap_inline970" SRC="img79.gif"  >  
+the wavebreak of the periodic train occurs at 
+ <IMG WIDTH=97 HEIGHT=26 ALIGN=MIDDLE ALT="tex2html_wrap_inline984" SRC="img84.gif"  >  
+at the angle of
+ <IMG WIDTH=136 HEIGHT=30 ALIGN=MIDDLE ALT="tex2html_wrap_inline986" SRC="img85.gif"  > . 
+These predictions, obtained for plane waves, agree, in order
+of magnitude, with simulations of the evolution of more complicated
+autowave patterns, the spiral wave and the target pattern.
+<P>
+In the first example, see Fig.&nbsp;<A HREF="node5.html#spiral">3</A>, we initiated a spiral wave in a
+quiescent medium ( <IMG WIDTH=47 HEIGHT=15 ALIGN=BOTTOM ALT="tex2html_wrap_inline770" SRC="img5.gif"  > ) and then switched on the shear flow.  The
+spiral wave breaks, and the time 
+( <IMG WIDTH=62 HEIGHT=26 ALIGN=MIDDLE ALT="tex2html_wrap_inline990" SRC="img86.gif"  > ) 
+and orientation of the wave
+( <IMG WIDTH=126 HEIGHT=30 ALIGN=MIDDLE ALT="tex2html_wrap_inline992" SRC="img87.gif"  > ) 
+are in good correspondence with the theory. The correspondence in this
+case would be better but for the phenomenon of ``plasticity'' of the
+excitation wave: as the process is non-stationary, the visual break-up
+happens later than the time at which conditions of stationary
+propagation are violated.  This explanation was confirmed by numerical
+experiments when the flow was stopped before the wave broke, but after
+it should have happened accordingly to the analytical estimate; the
+wave subsequently broke, despite the absence of the flow.
+<P>
+<P><A NAME="367">&#160;</A><A NAME="circular">&#160;</A> <IMG WIDTH=979 HEIGHT=241 ALIGN=BOTTOM ALT="figure343" SRC="img88.gif"  > <BR>
+<STRONG>Figure 4:</STRONG> 
+  Breakup of a target pattern. 
+  Velocity gradient  <IMG WIDTH=129 HEIGHT=18 ALIGN=BOTTOM ALT="tex2html_wrap_inline970" SRC="img79.gif"  > , medium size
+   <IMG WIDTH=153 HEIGHT=27 ALIGN=MIDDLE ALT="tex2html_wrap_inline972" SRC="img80.gif"  > ,
+  time step  <IMG WIDTH=144 HEIGHT=33 ALIGN=MIDDLE ALT="tex2html_wrap_inline974" SRC="img81.gif"  > 
+  Shown are snapshots of the <I>E</I> field with interval  <IMG WIDTH=53 HEIGHT=15 ALIGN=BOTTOM ALT="tex2html_wrap_inline978" SRC="img82.gif"  > 
+
+<P>
+In the other example (see Fig.&nbsp;<A HREF="node5.html#circular">4</A>), we initiated a series of
+topologically circular waves by periodical stimulation of a point in
+the medium, with the period equal to the period of the spiral wave.  It
+can be seen that while the first wave propagates without problems, the
+propagation of the second is suppressed and the third wave is blocked.
+This block occurs not for the whole wave but at some points only,
+leading to wavebreaks which curl up into spirals.  The first
+breaks occur to the third wave, at time
+ <IMG WIDTH=88 HEIGHT=15 ALIGN=BOTTOM ALT="tex2html_wrap_inline1004" SRC="img89.gif"  > , that is  <IMG WIDTH=67 HEIGHT=15 ALIGN=BOTTOM ALT="tex2html_wrap_inline1006" SRC="img90.gif"  >  after its initiation,
+and at a propagation angle of about 
+ <IMG WIDTH=94 HEIGHT=15 ALIGN=BOTTOM ALT="tex2html_wrap_inline1008" SRC="img91.gif"  > , <I>i.e.</I> the same as in the previous case.
+<P>
+These two examples show that, at least for the particular model chosen,
+the conditions of the wavebreak are almost the same whatever the origin
+and shape of the pattern is, and the order of magnitude of the velocity
+gradient necessary for the wavebreak agrees with the estimate
+(<A HREF="node4.html#traincrit">15</A>) obtained for plane periodic waves based on the
+quasi-stationary arguments.
+<P>
+As we see in Fig.&nbsp;<A HREF="node5.html#spiral">3</A>, a spiral wave, at time  <IMG WIDTH=14 HEIGHT=25 ALIGN=MIDDLE ALT="tex2html_wrap_inline878" SRC="img39.gif"  >  succumbs to
+wavebreaks which then develop into new spiral waves. Thus, in a linear
+shear flow a ``chain reaction'' of spiral wave births and deaths leads
+to a ``frazzle gas'' of excitation wavelets. The mechanism for
+generation of this ``frazzle gas'' is different from that described in
+[<A HREF="node7.html#frazzle">9</A>]. As this mechanism requires only a finite deformation of
+the medium, we may expect that it can play its role not only in
+constant flows, but in a more wide variety of situations. If oceanic
+plankton dynamics are considered as an excitable medium [<A HREF="node7.html#BrindleyTruscott">10</A>] then currents can influence their spatial dynamics.
+<P>
+In a quite different physical context, 
+cardiac muscle is excitable and is moving [<A HREF="node7.html#HoldenNature">11</A>].
+Condition (<A HREF="node3.html#gradcritFife">14</A>) assumes the finite deformation of the
+medium to happen on the time scale of the fast excitation processes,
+about 1 ms in cardiac muscle, which does not seem realistic. 
+Therefore, any normal motion of the heart is highly unlikely to break
+the excitation wave in it.
+On the other hand, the condition for breaking of repetitive waves
+(<A HREF="node4.html#traincrit">15</A>,<A HREF="node4.html#k">16</A>) only requires finite deformation of the medium
+during any time period. The critical deformation is the ratio of the
+spiral wave period and the refractory period, which is known to be quite
+close to unity in cardiac tissue. Thus, while unlikely to cause the
+first breaking, the medium motion 
+may play its role (along with other suggested mechanisms, such as 
+heterogeneity and anisotropy of tissue properties, 
+instabilities of plane wave propagation and scroll wave shape 
+etc.)
+in the development of fibrillation once the reentrant
+activity has started and before the muscle has lost contractility. 
+Naturally, the motion of the cardiac tissue is far from being
+constant linear shear flow, and therefore the results can only be
+considered as hints to what could be expected in more
+realistic models of reentrant activity in the heart involving
+mechano-electric feedback.
+<P>
+An ODE system of analogous form to
+the one considered in this letter, can also describe the action of an
+electric field on a chemical excitable medium, where the role of the
+advection velocity is played by the electric field multiplied by the
+mobility of the reagent. If all the reagents have the same mobility,
+the corresponding PDE system is formally equivalent to that for
+reaction-diffusion with convective flow.  
+Examples of the nontrivial influence of the electric field on chemical
+excitable media are abundant and can be ``soft'', like modification
+of propagation velocity of waves and drift of 
+patterns [<A HREF="node7.html#electricsoft">12</A>], or ``hard'', such as direction-dependent
+propagation block and splitting of excitation waves [<A HREF="node7.html#electrichard">13</A>]. There is an interesting relationship between effects of
+curvature and electric current on excitation wavefront propagation
+[<A HREF="node7.html#electriccurvature">14</A>].
+Though the case of exactly equal mobilities is rather exotic (at
+minimum, it requires that all essential reagents have charge of the same
+sign),
+and the constant linear shear flow cannot correspond to a constant
+electric field (as the latter should be potential unless in presence of
+a nonstationary magnetic field), this analogy still might prove to be a
+powerful agent for mutual fertilisation of these two different
+problems.
+While the nontrivial effect of the electric field is due to the
+species-dependent variation of the advection velocity, the present study
+illustrates the effect of space-dependent advection velocity.
+In the context of this analogy, one hypothesis which can be put forward is
+that the quenching effect of electric field upon repetitive excitation
+waves might significantly depend upon the period of these waves --
+a feature which, as far as we are aware, has not yet been
+appreciated.
+<P>
+<HR><A NAME="tex2html62" HREF="node6.html"><IMG WIDTH=37 HEIGHT=24 ALIGN=BOTTOM ALT="next" SRC="http://cbl.leeds.ac.uk/nikos/figs/next_motif.gif"></A> <A NAME="tex2html60" HREF="break.html"><IMG WIDTH=26 HEIGHT=24 ALIGN=BOTTOM ALT="up" SRC="http://cbl.leeds.ac.uk/nikos/figs/up_motif.gif"></A> <A NAME="tex2html54" HREF="node4.html"><IMG WIDTH=63 HEIGHT=24 ALIGN=BOTTOM ALT="previous" SRC="http://cbl.leeds.ac.uk/nikos/figs/previous_motif.gif"></A>   <BR>
+<B> Next:</B> <A NAME="tex2html63" HREF="node6.html">Acknowledgments</A>
+<B>Up:</B> <A NAME="tex2html61" HREF="break.html"> Excitation wave breaking  </A>
+<B> Previous:</B> <A NAME="tex2html55" HREF="node4.html">Periodic wave conduction block</A>
+<P><ADDRESS>
+<I>Vadim Biktashev <BR>
+Wed Aug 12 18:01:29 BST 1998</I>
+</ADDRESS>
+</BODY>
+</HTML>

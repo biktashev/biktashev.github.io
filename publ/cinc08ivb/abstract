@@ -1,0 +1,15 @@
+Resonant drift of re-entry occurs in response to repetitive stimulation
+with period equal to that of the re-entry. Feedback controlled
+resonant drift drives re-entry out from excitable tissue,
+so may be used as antiarrthymic or defibrillation strategy. 
+To test it in realistic computer simulations, 
+we used monodomain and bidomain description of the tissue, rectangular 2D and 
+3D geometry, and anatomically realistic rabbit
+ventricles geometry, with Barkley,
+Drouhard-Roberge-Beeler-Reuter, and Courtemanche-Ramirez-Nattel kinetics models.
+Re-entries terminated at a fraction of the conventional shock strength.
+The success depends on the detailes of the feedback protocol. 
+The simulations motivate experimental
+testing of the proposed low-voltage defibrillation method,
+which 
+will be most productive in conjunction with simulations.

@@ -1,0 +1,7 @@
+323.pdf : preprint
+fhn2-07.mov : two components, a=0.07
+fhn2-25.mov : two components, a=0.25
+fhn2-35.mov : two components, a=0.35
+fhn3-07.mov : three components, a=0.07
+fhn3-25.mov : three components, a=0.25
+fhn3-35.mov : three components, a=0.35

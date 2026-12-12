@@ -1,0 +1,112 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<!--Converted with LaTeX2HTML 96.1 (Feb 5, 1996) by Nikos Drakos (nikos@cbl.leeds.ac.uk), CBLU, University of Leeds -->
+<HTML>
+<HEAD>
+<TITLE>Discussion</TITLE>
+<META NAME="description" CONTENT="Discussion">
+<META NAME="keywords" CONTENT="chaos">
+<META NAME="resource-type" CONTENT="document">
+<META NAME="distribution" CONTENT="global">
+<LINK REL=STYLESHEET HREF="chaos.css">
+</HEAD>
+<BODY LANG="EN">
+ <A NAME="tex2html103" HREF="node9.html"><IMG WIDTH=37 HEIGHT=24 ALIGN=BOTTOM ALT="next" SRC="http://cbl.leeds.ac.uk/nikos/figs/next_motif.gif"></A> <A NAME="tex2html101" HREF="chaos.html"><IMG WIDTH=26 HEIGHT=24 ALIGN=BOTTOM ALT="up" SRC="http://cbl.leeds.ac.uk/nikos/figs/up_motif.gif"></A> <A NAME="tex2html95" HREF="node7.html"><IMG WIDTH=63 HEIGHT=24 ALIGN=BOTTOM ALT="previous" SRC="http://cbl.leeds.ac.uk/nikos/figs/previous_motif.gif"></A>   <BR>
+<B> Next:</B> <A NAME="tex2html104" HREF="node9.html">Acknowledgements</A>
+<B>Up:</B> <A NAME="tex2html102" HREF="chaos.html">Re-entrant waves and their </A>
+<B> Previous:</B> <A NAME="tex2html96" HREF="node7.html">Defibrillation theory</A>
+<BR> <P>
+<H1><A NAME="SECTION00060000000000000000">Discussion</A></H1>
+<P>
+The results described above are all for homogeneous isotropic 2D
+models; the real ventricle is three-dimensional, with an anisotropic
+fibre architecture, and inhomogeneous, both in the sense of presence of
+inexcitable obstacles (such as blood vessels) that can act to pin
+reentrant sources [<A HREF="node10.html#Pertsov1994">42</A>], and with gradients in excitation
+properties, the transmural endo-to-epicardial differences described by
+Antzelevitch [<A HREF="node10.html#Antzelevitch1991">15</A>, <A HREF="node10.html#Antzelevitch1995">16</A>] and the
+base-to-apex differences that normally give the ventricular
+depolarisation and repolarisation the same polarity in the ECG. These
+anisotropies and inhomogeneities may mask the simple behaviours
+described above; in particular, the transmural rotational anisotropy
+cannot be be eliminated by a simple coordinate transformation.
+<P>
+In three-dimensional homogeneous media the generalisation of a spiral
+wave is a scroll wave, that can have an open linear or curved filament,
+or a closed filament that (in principal [<A HREF="node10.html#Winfree1983">43</A>], but almost
+certainly  not in the heart) can be knotted. Instead of considering
+motion of the spiral tip, we need to consider filament motion. The
+asymptotical approaches to the dynamics of the scroll filaments have
+been proposed [<A HREF="node10.html#Keener1988">44</A>, <A HREF="node10.html#PTRS94">45</A>]; up to now only for
+non-meandering scrolls.  Another approach to spiral and scroll waves
+motions comes from the application of the symmetries of the Euclidean
+group of transformations [<A HREF="node10.html#Nature">46</A>]; but this still has to be
+developed to account for curved scroll wave dynamics.
+<P>
+It is interesting that some important properties of scroll waves, for
+instance, the filament tension [<A HREF="node10.html#PTRS94">45</A>], that determines the
+stability of the scroll filament shape, can be found from 2D
+simulation, and so it is computationally feasible to approach this
+using the OGPV model.  The practical interest in this quantity is that if
+the tension is negative, then in thick enough medium, the scroll waves
+will tend to multiply, and this might provide yet another theoretical
+scheme for the development of fibrillation.
+<P>
+A striking feature about the anatomical organisation of the ventricular
+muscle is the spiral organisation of the orientation of the muscle fibres
+on the epicardial surface. At any one point on the ventricular wall, as
+one penetrates the wall, the fibre orientation changes; there is a
+transmural rotational anisotropy. This rotational anisotropy not only
+may contribute to the formation of a re-entrant scroll wave
+[<A HREF="node10.html#PanfilovKeener1993">47</A>], but can lead to spiral wave breakdown of a scroll
+wave [<A HREF="node10.html#PanfilovKeener1995">48</A>]. This provides a resolution to the paradox
+[<A HREF="node10.html#Winfree1994">49</A>] that numerical solutions, and experimental
+observations on thin ventricular slice preparations 
+[<A HREF="node10.html#Davidenko1992">50</A>]
+demonstrate stable spiral while ventricular fibrillation is believed to
+be due to drift and breakdown of spirals
+[<A HREF="node10.html#Jalife1998">51</A>].
+<P>
+<P><A NAME="561">&#160;</A><A NAME="rotanis">&#160;</A> <IMG WIDTH=889 HEIGHT=166 ALIGN=BOTTOM ALT="figure557" SRC="img117.gif"  > <BR>
+<STRONG>Figure 12:</STRONG> 
+  Spiral wave in the OGPV model in thee dimensions with rotational
+  anisotropy of 3:1 velocity ratio and total rotation angle  <IMG WIDTH=40 HEIGHT=17 ALIGN=BOTTOM ALT="tex2html_wrap_inline2303" SRC="img118.gif"  > ,
+  size of preparation  <IMG WIDTH=154 HEIGHT=31 ALIGN=MIDDLE ALT="tex2html_wrap_inline2305" SRC="img119.gif"  > .
+<BR>
+<P>
+
+<P>
+Reproducing propagation in three-dimensional, biophysically realistic
+cardiac wall models with rotational anisotropy is possible -- see
+Fig.&nbsp;<A HREF="node8.html#rotanis">12</A>, but a systematic investigation is in practice at
+the limits of available computing resources. Our preliminary approach
+is to use restructurable grid schemes for solving the full biophysical
+equations, with computations guided by phenomenology known from simpler
+FitzHugh-Nagumo like caricatures. Within such a three dimensional model
+it is possible, in principle, to incorporate transmural gradients in
+the parameters of the excitation equations, with little increase in
+computational load. Although we can simulate the transmural shape
+changes  in ventricular action potentials by scaling  <IMG WIDTH=23 HEIGHT=35 ALIGN=MIDDLE ALT="tex2html_wrap_inline2307" SRC="img120.gif"  >  [<A HREF="node10.html#Boyett1997">18</A>], the actual changes in ionic currents with position in the
+ventricle are still being investigated, and so detailed simulations are
+perhaps premature. What is feasible are preliminary computations that
+simulate rather than reconstruct the changes in action potential shape,
+to see if these changes in action potential shape, and their rate
+dependence, have significant effects on propagation.  Thus we are in a
+position to move into three-dimensional computations of propagation in
+currently realistic models of ventricular tissue, that include
+biophysical, anatomical and histological detail. The modelling of
+propagation phenomena in ventricular tissue and the whole ventricles is
+feasible. The real test of these computational investigations will be
+when they are validated against three dimensional visualisations of
+propagating activity in real hearts, obtained <I>via</I> laser-mapping  and
+multiple electrode recordings.
+<P>
+<HR><A NAME="tex2html103" HREF="node9.html"><IMG WIDTH=37 HEIGHT=24 ALIGN=BOTTOM ALT="next" SRC="http://cbl.leeds.ac.uk/nikos/figs/next_motif.gif"></A> <A NAME="tex2html101" HREF="chaos.html"><IMG WIDTH=26 HEIGHT=24 ALIGN=BOTTOM ALT="up" SRC="http://cbl.leeds.ac.uk/nikos/figs/up_motif.gif"></A> <A NAME="tex2html95" HREF="node7.html"><IMG WIDTH=63 HEIGHT=24 ALIGN=BOTTOM ALT="previous" SRC="http://cbl.leeds.ac.uk/nikos/figs/previous_motif.gif"></A>   <BR>
+<B> Next:</B> <A NAME="tex2html104" HREF="node9.html">Acknowledgements</A>
+<B>Up:</B> <A NAME="tex2html102" HREF="chaos.html">Re-entrant waves and their </A>
+<B> Previous:</B> <A NAME="tex2html96" HREF="node7.html">Defibrillation theory</A>
+<P><ADDRESS>
+<I>Vadim Biktashev <BR>
+Sun Sep 28 05:44:10 GMT 1997</I>
+</ADDRESS>
+</BODY>
+</HTML>

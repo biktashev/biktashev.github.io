@@ -1,0 +1,179 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<!--Converted with LaTeX2HTML 96.1 (Feb 5, 1996) by Nikos Drakos (nikos@cbl.leeds.ac.uk), CBLU, University of Leeds -->
+<HTML>
+<HEAD>
+<TITLE>Defibrillation theory</TITLE>
+<META NAME="description" CONTENT="Defibrillation theory">
+<META NAME="keywords" CONTENT="chaos">
+<META NAME="resource-type" CONTENT="document">
+<META NAME="distribution" CONTENT="global">
+<LINK REL=STYLESHEET HREF="chaos.css">
+</HEAD>
+<BODY LANG="EN">
+ <A NAME="tex2html93" HREF="node8.html"><IMG WIDTH=37 HEIGHT=24 ALIGN=BOTTOM ALT="next" SRC="http://cbl.leeds.ac.uk/nikos/figs/next_motif.gif"></A> <A NAME="tex2html91" HREF="node5.html"><IMG WIDTH=26 HEIGHT=24 ALIGN=BOTTOM ALT="up" SRC="http://cbl.leeds.ac.uk/nikos/figs/up_motif.gif"></A> <A NAME="tex2html87" HREF="node6.html"><IMG WIDTH=63 HEIGHT=24 ALIGN=BOTTOM ALT="previous" SRC="http://cbl.leeds.ac.uk/nikos/figs/previous_motif.gif"></A>   <BR>
+<B> Next:</B> <A NAME="tex2html94" HREF="node8.html">Discussion</A>
+<B>Up:</B> <A NAME="tex2html92" HREF="node5.html">Defibrillation</A>
+<B> Previous:</B> <A NAME="tex2html88" HREF="node6.html">Resonant drift</A>
+<BR> <P>
+<H2><A NAME="SECTION00052000000000000000">Defibrillation theory</A></H2>
+<P>
+ The above results about resonant drift were for external
+perturbations modelled as an additional current in the equation for the
+transmembrane potential, with an explicit time dependence.  This is
+easy for numerical simulation, but does not correspond to real
+situation, where the defibrillating voltage current is not applied
+across the membrane, but imposed extracellularly. Therefore, the above
+results are not directly comparable to experimental data. Specifically,
+this concerns the values of amplitudes of the stimuli, measured in
+ <IMG WIDTH=77 HEIGHT=36 ALIGN=MIDDLE ALT="tex2html_wrap_inline2203" SRC="img83.gif"  >  or  <IMG WIDTH=76 HEIGHT=36 ALIGN=MIDDLE ALT="tex2html_wrap_inline2205" SRC="img84.gif"  > , which have little and indirect relation to
+experimental values of  <IMG WIDTH=59 HEIGHT=36 ALIGN=MIDDLE ALT="tex2html_wrap_inline2207" SRC="img85.gif"  >  or  <IMG WIDTH=86 HEIGHT=37 ALIGN=MIDDLE ALT="tex2html_wrap_inline2209" SRC="img86.gif"  > . This is not a matter of
+mere rescaling, by estimating how much of the external current actually
+penetrates the cell membrane, but is a more fundamental difference in
+biophysical mechanisms of action of this current onto the cell, since
+the same current will cross the membrane of the same cell at the same
+time in different directions in different parts of the membrane, and
+thus will always have both depolarising and hyperpolarising actions on
+ the cell as a
+whole.  So, the amplitudes of the above numerical results may be interpreted, at
+most, only qualitatively and in  units relative to something that is
+also experimentally measurable, <I>e.g.</I> defibrillation threshold (DFT).  
+<P>
+An absolute quantitative estimation of DFT can be obtained by a  quantitative theory
+of the interaction of extracellular current with membrane excitation
+processes (see <I>e.g.</I> [<A HREF="node10.html#KrassowskaNeu1994">34</A>]) with a theory of
+defibrillation [<A HREF="node10.html#Pumir1996">35</A>, <A HREF="node10.html#Keener1996">36</A>, <A HREF="node10.html#Krinsky1998">37</A>]. This has
+been applied to the OGPV model in [<A HREF="node10.html#IJBC97">38</A>], and has led to
+the estimation which is, at least in the order of magnitude, comparable
+to experimental values.
+The basic idea of
+the description is that if the external current comes in through a part
+of the cell membrane in one direction, exactly the same current must
+come out through another part of the membrane. The resulting model can
+be written in the form
+<P><A NAME="external">&#160;</A> <IMG WIDTH=815 HEIGHT=163 ALIGN=BOTTOM ALT="eqnarray423" SRC="img87.gif"  > <P>
+where the notations are mainly the same as in (<A HREF="node2.html#pointwise">1</A>), (<A HREF="node2.html#PDE">2</A>),
+with the difference that <I>V</I> and  <IMG WIDTH=19 HEIGHT=11 ALIGN=BOTTOM ALT="tex2html_wrap_inline2213" SRC="img88.gif"  >  are average values over the
+cell,  <IMG WIDTH=33 HEIGHT=35 ALIGN=MIDDLE ALT="tex2html_wrap_inline2215" SRC="img89.gif"  >  external current flowing through the cell,  <IMG WIDTH=13 HEIGHT=10 ALIGN=BOTTOM ALT="tex2html_wrap_inline2217" SRC="img90.gif"  > 
+effective cell conductivity with respect to this current, and  <IMG WIDTH=26 HEIGHT=22 ALIGN=MIDDLE ALT="tex2html_wrap_inline2219" SRC="img91.gif"  >  are two vectors of faster
+gating variables, which behave significantly differently in the two
+membrane parts (these include `h', `d' and `f'). 
+The physical meaning of  <IMG WIDTH=33 HEIGHT=35 ALIGN=MIDDLE ALT="tex2html_wrap_inline2215" SRC="img89.gif"  >  and  <IMG WIDTH=13 HEIGHT=10 ALIGN=BOTTOM ALT="tex2html_wrap_inline2217" SRC="img90.gif"  >  is that
+ <IMG WIDTH=106 HEIGHT=36 ALIGN=MIDDLE ALT="tex2html_wrap_inline2225" SRC="img92.gif"  >  is additional transmembrane voltage produced
+by external current, which roughly corresponds to the external electric
+field magnitude times typical size of the cell. More accurate
+relationship with the external field requires solution of an elliptic
+problem depending on the cell geometry, external field direction and
+conductivity of intra- and extracellular liquids.
+The gating variables
+` <IMG WIDTH=32 HEIGHT=20 ALIGN=MIDDLE ALT="tex2html_wrap_inline2227" SRC="img93.gif"  > ' were not dynamic variables but fixed functions of
+the transmembrane voltages  <IMG WIDTH=136 HEIGHT=36 ALIGN=MIDDLE ALT="tex2html_wrap_inline2229" SRC="img94.gif"  > .  All the
+dynamic quantities <I>V</I>,  <IMG WIDTH=33 HEIGHT=35 ALIGN=MIDDLE ALT="tex2html_wrap_inline2215" SRC="img89.gif"  > ,  <IMG WIDTH=26 HEIGHT=22 ALIGN=MIDDLE ALT="tex2html_wrap_inline2219" SRC="img91.gif"  >  and  <IMG WIDTH=19 HEIGHT=11 ALIGN=BOTTOM ALT="tex2html_wrap_inline2213" SRC="img88.gif"  >  are
+functions of time and of the location of the cell in space;  <IMG WIDTH=33 HEIGHT=35 ALIGN=MIDDLE ALT="tex2html_wrap_inline2215" SRC="img89.gif"  > 
+has been considered as a function of time only, <I>i.e.</I> it was
+assumed that the current is uniform over the tissue.
+<P>
+The validity of this simple system of equations depends on several
+assumptions, including the separation of time scale of various
+processes and approximation of the cell body by just two compartments;
+these were verified by numerical tests in [<A HREF="node10.html#IJBC97">38</A>].
+<P>
+Typical responses of a spiral wave in this model to a  <IMG WIDTH=43 HEIGHT=16 ALIGN=BOTTOM ALT="tex2html_wrap_inline1833" SRC="img31.gif"  >  pulse of
+ <IMG WIDTH=33 HEIGHT=35 ALIGN=MIDDLE ALT="tex2html_wrap_inline2215" SRC="img89.gif"  >  are shown on figs.&nbsp;<A HREF="node7.html#snapshots">10</A> and <A HREF="node7.html#isochrones">11</A>.  The
+stimulus has both depolarising and repolarising effects, and in the
+region ahead of the front the depolarisation effect overbalances the
+hyperpolarisation, and the front jumps forwards. The later evolution
+depends on how far the wavefront jumped.  If the stimulus was above the
+threshold (see Fig.&nbsp;<A HREF="node7.html#snapshots">10</A>, upper row), the front advances to
+the region where the tissue has not recovered yet, and the antegrade
+propagation is not possible. Hence, the front retracts, <I>i.e.</I> begins to
+collapse backwards, and the excited region shrinks until it vanishes,
+as the depolarising wavefront moves backwards and the repolarisation
+waveback carries on moving forwards.
+<P>
+<P><A NAME="474">&#160;</A><A NAME="snapshots">&#160;</A> <IMG WIDTH=918 HEIGHT=459 ALIGN=BOTTOM ALT="figure470" SRC="img95.gif"  > <BR>
+<STRONG>Figure 10:</STRONG> 
+ Snapshots from movies of suprathreshold (above, with  <IMG WIDTH=114 HEIGHT=36 ALIGN=MIDDLE ALT="tex2html_wrap_inline2245" SRC="img96.gif"  > )
+ and subthreshold (below, with  <IMG WIDTH=114 HEIGHT=36 ALIGN=MIDDLE ALT="tex2html_wrap_inline2247" SRC="img97.gif"  > ) defibrillation by a
+ spatially uniform  <IMG WIDTH=43 HEIGHT=16 ALIGN=BOTTOM ALT="tex2html_wrap_inline1833" SRC="img31.gif"  >  depolarising current pulse  <IMG WIDTH=59 HEIGHT=36 ALIGN=MIDDLE ALT="tex2html_wrap_inline2251" SRC="img98.gif"  >  
+ of a spiral wave
+ shown on fig.&nbsp;<A HREF="node4.html#gray2d">3</A>. Time moments are chosen 0, 3, 40
+ and  <IMG WIDTH=54 HEIGHT=17 ALIGN=BOTTOM ALT="tex2html_wrap_inline2253" SRC="img99.gif"  >  (left to right) measured since the beginning of the
+ stimulus.
+<BR>
+<P>
+
+
+<P>
+<P><A NAME="492">&#160;</A><A NAME="isochrones">&#160;</A> <IMG WIDTH=924 HEIGHT=406 ALIGN=BOTTOM ALT="figure485" SRC="img100.gif"  > <BR>
+<STRONG>Figure 11:</STRONG> 
+ Wavefronts (solid lines) and wavebacks (dotted lines) visualised as
+  <IMG WIDTH=132 HEIGHT=33 ALIGN=MIDDLE ALT="tex2html_wrap_inline1957" SRC="img50.gif"  >  isolines every  <IMG WIDTH=53 HEIGHT=17 ALIGN=BOTTOM ALT="tex2html_wrap_inline1849" SRC="img39.gif"  >  during (left) the suprathreshold and
+ (right) subthreshold defibrillating shocks of
+ Fig.&nbsp;<A HREF="node7.html#snapshots">10</A>.  The first isoline (front shown by bold
+ line) is just before the defibrillating pulse was applied; the spiral
+ wave is rotating counterclockwise. Labels code the isolines'
+ type (letters b/f) and time in  <IMG WIDTH=28 HEIGHT=10 ALIGN=BOTTOM ALT="tex2html_wrap_inline1919" SRC="img64.gif"  >  since the shock application. 
+<BR>
+<P>
+
+A smaller (subthreshold) shock will produce a smaller advance in the 
+position of the front and thus allow the 
+possibility for it to recover its forward propagation.
+This possibility depends
+on two factors, the refractory state of the medium and the front
+curvature, which in turn depends on the geometry of the wavefront at
+the moment of the shock delivery. The lower row of Fig.&nbsp;<A HREF="node7.html#snapshots">10</A>
+shows the case when, after the shock, the propagation resumes not along
+the whole front, but only at the most concave segment of it, where the
+front curvature assist the propagation. This is sufficient to 
+resume the rotation of the spiral wave. So, from this example it can be
+seen that DFT measured in two dimensions should be usually higher than
+that in one dimension.
+<P>
+We have applied the theory of [<A HREF="node10.html#Pumir1996">35</A>] and [<A HREF="node10.html#Keener1996">36</A>]
+to calculate the one-dimensional DFT based on the properties of the
+single cell version of equations (<A HREF="node7.html#external">4</A>) and the restitution
+curve of original 1D model; this was found to be about  <IMG WIDTH=114 HEIGHT=36 ALIGN=MIDDLE ALT="tex2html_wrap_inline2259" SRC="img101.gif"  > . The
+numerically computed 1D DFT was approx.  <IMG WIDTH=114 HEIGHT=36 ALIGN=MIDDLE ALT="tex2html_wrap_inline2261" SRC="img102.gif"  > , and in 2D, approx.
+ <IMG WIDTH=114 HEIGHT=36 ALIGN=MIDDLE ALT="tex2html_wrap_inline2263" SRC="img103.gif"  > . These values are for the rectangular current pulses of
+ <IMG WIDTH=43 HEIGHT=16 ALIGN=BOTTOM ALT="tex2html_wrap_inline1833" SRC="img31.gif"  >  duration, and with  the intracellular conductance assumed  
+ <IMG WIDTH=97 HEIGHT=35 ALIGN=MIDDLE ALT="tex2html_wrap_inline2267" SRC="img104.gif"  > , which is, <I>e.g.</I>, the conductance of a  <IMG WIDTH=59 HEIGHT=33 ALIGN=MIDDLE ALT="tex2html_wrap_inline2269" SRC="img105.gif"  >  cube of 
+myoplasm with specific resistivity of  <IMG WIDTH=136 HEIGHT=18 ALIGN=BOTTOM ALT="tex2html_wrap_inline2271" SRC="img106.gif"  > .  
+(note that only the ratio of  <IMG WIDTH=60 HEIGHT=36 ALIGN=MIDDLE ALT="tex2html_wrap_inline2273" SRC="img107.gif"  >  is
+used in the model).  
+Assuming the orders of magnitude for 
+cell length  <IMG WIDTH=142 HEIGHT=37 ALIGN=MIDDLE ALT="tex2html_wrap_inline2275" SRC="img108.gif"  > , 
+cell cross-section  <IMG WIDTH=149 HEIGHT=37 ALIGN=MIDDLE ALT="tex2html_wrap_inline2277" SRC="img109.gif"  > 
+and heart cross-section  <IMG WIDTH=164 HEIGHT=37 ALIGN=MIDDLE ALT="tex2html_wrap_inline2279" SRC="img110.gif"  > , 
+the value of  <IMG WIDTH=33 HEIGHT=35 ALIGN=MIDDLE ALT="tex2html_wrap_inline2215" SRC="img89.gif"  >  of  <IMG WIDTH=125 HEIGHT=36 ALIGN=MIDDLE ALT="tex2html_wrap_inline2283" SRC="img111.gif"  >  corresponds
+to the electric field 
+ <IMG WIDTH=290 HEIGHT=36 ALIGN=MIDDLE ALT="tex2html_wrap_inline2285" SRC="img112.gif"  >  
+and the transcardiac current 
+ <IMG WIDTH=303 HEIGHT=36 ALIGN=MIDDLE ALT="tex2html_wrap_inline2287" SRC="img113.gif"  > 
+which quite agrees 
+with the experimental DFT  <IMG WIDTH=74 HEIGHT=36 ALIGN=MIDDLE ALT="tex2html_wrap_inline2289" SRC="img114.gif"  >  for electric field
+[<A HREF="node10.html#Witowski1990">39</A>] and  <IMG WIDTH=42 HEIGHT=18 ALIGN=BOTTOM ALT="tex2html_wrap_inline2291" SRC="img115.gif"  >  for transcardiac current 
+[<A HREF="node10.html#PlonseyBarr1986">40</A>]; as we mentioned above, the theory allows absolute
+comparison with experiment only in the order of magnitude.
+The close coincidence of 1D and 2D estimations of DFT shows that the
+2D effects are less important than other simplifications used. We
+believe that the crudest of the simplifications of that theory,
+after assumptions of uniformity of external current and tissue
+properties, is the use  of the Fife technique [<A HREF="node10.html#Fife">41</A>], considering the
+excitation wave propagation as trigger waves in bistable media with one
+fast variable (the transmembrane voltage), while the conditions of
+propagation are governed by slow and local evolutions. The evolution in
+the OGPV model is more complicated, as there are three other
+variables  <IMG WIDTH=13 HEIGHT=11 ALIGN=BOTTOM ALT="tex2html_wrap_inline2293" SRC="img116.gif"  >  of characteristic time scales roughly comparable to
+that of the transmembrane voltage.
+<P>
+<HR><A NAME="tex2html93" HREF="node8.html"><IMG WIDTH=37 HEIGHT=24 ALIGN=BOTTOM ALT="next" SRC="http://cbl.leeds.ac.uk/nikos/figs/next_motif.gif"></A> <A NAME="tex2html91" HREF="node5.html"><IMG WIDTH=26 HEIGHT=24 ALIGN=BOTTOM ALT="up" SRC="http://cbl.leeds.ac.uk/nikos/figs/up_motif.gif"></A> <A NAME="tex2html87" HREF="node6.html"><IMG WIDTH=63 HEIGHT=24 ALIGN=BOTTOM ALT="previous" SRC="http://cbl.leeds.ac.uk/nikos/figs/previous_motif.gif"></A>   <BR>
+<B> Next:</B> <A NAME="tex2html94" HREF="node8.html">Discussion</A>
+<B>Up:</B> <A NAME="tex2html92" HREF="node5.html">Defibrillation</A>
+<B> Previous:</B> <A NAME="tex2html88" HREF="node6.html">Resonant drift</A>
+<P><ADDRESS>
+<I>Vadim Biktashev <BR>
+Sun Sep 28 05:44:10 GMT 1997</I>
+</ADDRESS>
+</BODY>
+</HTML>

@@ -1,0 +1,133 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<!--Converted with LaTeX2HTML 96.1 (Feb 5, 1996) by Nikos Drakos (nikos@cbl.leeds.ac.uk), CBLU, University of Leeds -->
+<HTML>
+<HEAD>
+<TITLE>The numerical model</TITLE>
+<META NAME="description" CONTENT="The numerical model">
+<META NAME="keywords" CONTENT="chaos">
+<META NAME="resource-type" CONTENT="document">
+<META NAME="distribution" CONTENT="global">
+<LINK REL=STYLESHEET HREF="chaos.css">
+</HEAD>
+<BODY LANG="EN">
+ <A NAME="tex2html43" HREF="node3.html"><IMG WIDTH=37 HEIGHT=24 ALIGN=BOTTOM ALT="next" SRC="http://cbl.leeds.ac.uk/nikos/figs/next_motif.gif"></A> <A NAME="tex2html41" HREF="chaos.html"><IMG WIDTH=26 HEIGHT=24 ALIGN=BOTTOM ALT="up" SRC="http://cbl.leeds.ac.uk/nikos/figs/up_motif.gif"></A> <A NAME="tex2html35" HREF="node1.html"><IMG WIDTH=63 HEIGHT=24 ALIGN=BOTTOM ALT="previous" SRC="http://cbl.leeds.ac.uk/nikos/figs/previous_motif.gif"></A>   <BR>
+<B> Next:</B> <A NAME="tex2html44" HREF="node3.html">One dimensional vulnerability</A>
+<B>Up:</B> <A NAME="tex2html42" HREF="chaos.html">Re-entrant waves and their </A>
+<B> Previous:</B> <A NAME="tex2html36" HREF="node1.html">Introduction</A>
+<BR> <P>
+<H1><A NAME="SECTION00020000000000000000">The numerical model</A></H1>
+<P>
+The Oxsoft equations [<A HREF="node10.html#Noble1990">9</A>] summarise the results of
+extensive voltage clamp and ion flux investigations on mammalian
+ventricular tissue and cells, and provide a model for the membrane
+currents resulting from voltage-dependent gated, and leakage,
+conductances; active transmembrane exchanges; and intracellular ion
+concentration changes, and  <IMG WIDTH=48 HEIGHT=20 ALIGN=BOTTOM ALT="tex2html_wrap_inline1667" SRC="img6.gif"  >  release and sequestration from the
+sarcoplasmic reticulum in a  single ventricular
+myocyte. In this paper, we use the model of guinea pig ventricular cell
+from the Oxsoft family, the basic ideas of which can be found in
+[<A HREF="node10.html#Noble1991">10</A>], the OGPV model. The same model is  used in
+[<A HREF="node10.html#PRSB96">19</A>], where it is described in more detail.
+<P>
+For a single isopotential ventricular cell the model is in the
+form of a system of ordinary differential equations, which can be
+shortly written in the form
+<P><A NAME="pointwise">&#160;</A> <IMG WIDTH=570 HEIGHT=94 ALIGN=BOTTOM ALT="eqnarray39" SRC="img7.gif"  > <P>
+where <I>V</I>=<I>V</I>(<I>t</I>) is the transmembrane voltage, <I>C</I> is cell membrane
+capacitance, <I>f</I> is transmembrane current per cell, vector  <IMG WIDTH=85 HEIGHT=36 ALIGN=MIDDLE ALT="tex2html_wrap_inline1773" SRC="img8.gif"  >  describes the fast gating variables, and vector  <IMG WIDTH=96 HEIGHT=36 ALIGN=MIDDLE ALT="tex2html_wrap_inline1775" SRC="img9.gif"  >  comprises slow gating variables and intra- and
+extra-cellular ionic concentrations, and  <IMG WIDTH=12 HEIGHT=23 ALIGN=MIDDLE ALT="tex2html_wrap_inline1777" SRC="img10.gif"  >  and  <IMG WIDTH=13 HEIGHT=17 ALIGN=BOTTOM ALT="tex2html_wrap_inline1779" SRC="img11.gif"  > 
+describe their kinetics.  Action potential solutions of this model and
+their rate dependence are illustrated in Fig.&nbsp;<A HREF="node2.html#gpv">1</A>(a-c).
+<P>
+<P><A NAME="73">&#160;</A><A NAME="gpv">&#160;</A> <IMG WIDTH=867 HEIGHT=813 ALIGN=BOTTOM ALT="figure60" SRC="img12.gif"  > <BR>
+<STRONG>Figure 1:</STRONG> 
+The OGPV model.
+(a) Action potential for normal ( <IMG WIDTH=67 HEIGHT=17 ALIGN=BOTTOM ALT="tex2html_wrap_inline1781" SRC="img13.gif"  > , solid line) and high
+( <IMG WIDTH=65 HEIGHT=17 ALIGN=BOTTOM ALT="tex2html_wrap_inline1783" SRC="img14.gif"  > , dashed line) pacing rates.
+(b) Restitution curve, action potential duration vs diastolic interval,
+measured at 95% repolarisation ( <IMG WIDTH=81 HEIGHT=33 ALIGN=MIDDLE ALT="tex2html_wrap_inline1785" SRC="img15.gif"  > ).
+(c) Variations of APD during pacing with changing period (shown by
+arrows).  
+(d) Voltage profiles of propagating pulses, at normal ( <IMG WIDTH=67 HEIGHT=17 ALIGN=BOTTOM ALT="tex2html_wrap_inline1781" SRC="img13.gif"  > ,
+solid line) and high ( <IMG WIDTH=65 HEIGHT=17 ALIGN=BOTTOM ALT="tex2html_wrap_inline1783" SRC="img14.gif"  > , dashed line) pacing
+rates.
+<BR>
+<P>
+
+<P>
+This model was incorporated into a partial differential equation model
+for an excitable medium in the plane (<I>x</I>,<I>y</I>)
+<P><A NAME="PDE">&#160;</A> <IMG WIDTH=686 HEIGHT=95 ALIGN=BOTTOM ALT="eqnarray81" SRC="img16.gif"  > <P>
+where <I>D</I> is the diffusion coefficient for <I>V</I>,  <IMG WIDTH=26 HEIGHT=19 ALIGN=BOTTOM ALT="tex2html_wrap_inline1797" SRC="img17.gif"  >  is the
+Laplacian operator  <IMG WIDTH=89 HEIGHT=38 ALIGN=MIDDLE ALT="tex2html_wrap_inline1799" SRC="img18.gif"  >  and <I>F</I>(<I>x</I>,<I>y</I>,<I>t</I>) is a
+time and space dependent forcing that models external electric current
+applied to the tissue; as written in (<A HREF="node2.html#PDE">2</A>) it has the dimensionality
+of voltage over time, and can be rescaled to current units <I>via</I> the
+value of  <IMG WIDTH=109 HEIGHT=18 ALIGN=BOTTOM ALT="tex2html_wrap_inline1803" SRC="img19.gif"  > . This value of whole cell membrane
+capacitance is the value used in the OGPV model; assuming the specific
+membrane capacitance of  <IMG WIDTH=90 HEIGHT=37 ALIGN=MIDDLE ALT="tex2html_wrap_inline1805" SRC="img20.gif"  >  this corresponds to
+the membrane area of  <IMG WIDTH=90 HEIGHT=19 ALIGN=BOTTOM ALT="tex2html_wrap_inline1807" SRC="img21.gif"  > , which is about twice more than could be
+deduced from cell sizes assumed in the OGPV model, radius of 
+ <IMG WIDTH=58 HEIGHT=33 ALIGN=MIDDLE ALT="tex2html_wrap_inline1809" SRC="img22.gif"  > 
+and length of  <IMG WIDTH=59 HEIGHT=33 ALIGN=MIDDLE ALT="tex2html_wrap_inline1811" SRC="img23.gif"  >  if the cell is to be considered as a perfect
+cylinder.
+The diffusion coefficient  <IMG WIDTH=176 HEIGHT=37 ALIGN=MIDDLE ALT="tex2html_wrap_inline1813" SRC="img24.gif"  >  was chosen
+to give a conduction velocity for a solitary plane wave along one of
+the coordinate axes of  <IMG WIDTH=98 HEIGHT=36 ALIGN=MIDDLE ALT="tex2html_wrap_inline1815" SRC="img25.gif"  >  (there is a misprint in [<A HREF="node10.html#PRSB96">19</A>], where  <IMG WIDTH=176 HEIGHT=37 ALIGN=MIDDLE ALT="tex2html_wrap_inline1813" SRC="img24.gif"  >  was used, not 41.25 ). Canine ventricular conduction velocities range from
+140-250 (transverse) to 500-800 (longitudinal)  <IMG WIDTH=58 HEIGHT=36 ALIGN=MIDDLE ALT="tex2html_wrap_inline1821" SRC="img26.gif"  >  [<A HREF="node10.html#Presser1995">20</A>], so our value of <I>D</I> is in between longitudinal and transverse
+diffusion coefficients in real anisotropic myocardium.
+<P>
+Calculations were performed using the explicit Euler method (except the `m'
+gating variable which was calculated implicitly) with five-node
+approximation of the Laplacian on a rectangular grid of 200 <IMG WIDTH=11 HEIGHT=21 ALIGN=MIDDLE ALT="tex2html_wrap_inline1825" SRC="img27.gif"  > 200
+to 300 <IMG WIDTH=11 HEIGHT=21 ALIGN=MIDDLE ALT="tex2html_wrap_inline1825" SRC="img27.gif"  > 300 nodes with a time step of 0.01 to  <IMG WIDTH=72 HEIGHT=17 ALIGN=BOTTOM ALT="tex2html_wrap_inline1829" SRC="img28.gif"  >  and a
+space step of  <IMG WIDTH=72 HEIGHT=17 ALIGN=BOTTOM ALT="tex2html_wrap_inline1831" SRC="img29.gif"  > , with impermeable boundaries
+<P><A NAME="BC">&#160;</A> <IMG WIDTH=644 HEIGHT=24 ALIGN=BOTTOM ALT="equation115" SRC="img30.gif"  > <P>
+<P>
+Spiral waves were initiated in one of three ways: by a cut wavefront,
+twin pulse protocol, or a phase distribution method.  A plane wave was
+initiated at one edge of the medium by a  <IMG WIDTH=43 HEIGHT=16 ALIGN=BOTTOM ALT="tex2html_wrap_inline1833" SRC="img31.gif"  >  duration stimulation of a
+strip  <IMG WIDTH=71 HEIGHT=17 ALIGN=BOTTOM ALT="tex2html_wrap_inline1835" SRC="img32.gif"  >  wide, by a current <I>F</I>(<I>x</I>,<I>y</I>,<I>t</I>) that gave a  <IMG WIDTH=61 HEIGHT=36 ALIGN=MIDDLE ALT="tex2html_wrap_inline1715" SRC="img33.gif"  >  of
+ <IMG WIDTH=103 HEIGHT=36 ALIGN=MIDDLE ALT="tex2html_wrap_inline1839" SRC="img34.gif"  >  (which corresponds to the additional
+transmembrane current of  <IMG WIDTH=363 HEIGHT=36 ALIGN=MIDDLE ALT="tex2html_wrap_inline1841" SRC="img35.gif"  > ,
+where  <IMG WIDTH=157 HEIGHT=36 ALIGN=MIDDLE ALT="tex2html_wrap_inline1843" SRC="img36.gif"  >  is the capacitance of the membrane of one cell)
+and the excitation was allowed to propagate to the
+centre of the medium. The wavefront was then cut, and all the variables
+on one side of the cut reset to their equilibrium values. This
+numerically convenient but artificial method allows spirals to be
+initiated in a  <IMG WIDTH=118 HEIGHT=31 ALIGN=MIDDLE ALT="tex2html_wrap_inline1845" SRC="img37.gif"  >  medium. The twin pulse protocol
+[<A HREF="node10.html#Frazier1989">21</A>], also known as the cross field technique, or 
+cross-stimulation [<A HREF="node10.html#Pertsov1993">22</A>, <A HREF="node10.html#Roth1998">23</A>]
+requires a larger ( <IMG WIDTH=118 HEIGHT=31 ALIGN=MIDDLE ALT="tex2html_wrap_inline1847" SRC="img38.gif"  > )
+medium, in which a plane wave is initiated at the lower border by 
+ <IMG WIDTH=53 HEIGHT=17 ALIGN=BOTTOM ALT="tex2html_wrap_inline1849" SRC="img39.gif"  > 
+stimulation of  <IMG WIDTH=103 HEIGHT=36 ALIGN=MIDDLE ALT="tex2html_wrap_inline1839" SRC="img34.gif"  >  ( <IMG WIDTH=101 HEIGHT=36 ALIGN=MIDDLE ALT="tex2html_wrap_inline1853" SRC="img40.gif"  > ) of a 2 mm strip, and 
+ <IMG WIDTH=65 HEIGHT=17 ALIGN=BOTTOM ALT="tex2html_wrap_inline1855" SRC="img41.gif"  > 
+later (after the wavefront has propagated through the medium,
+establishing a gradient in refractoriness) the second stimulus is
+applied: a  <IMG WIDTH=44 HEIGHT=16 ALIGN=BOTTOM ALT="tex2html_wrap_inline1857" SRC="img42.gif"  >  stimulation of  <IMG WIDTH=104 HEIGHT=36 ALIGN=MIDDLE ALT="tex2html_wrap_inline1859" SRC="img43.gif"  >  ( <IMG WIDTH=90 HEIGHT=36 ALIGN=MIDDLE ALT="tex2html_wrap_inline1861" SRC="img44.gif"  > ) over the left
+ <IMG WIDTH=118 HEIGHT=31 ALIGN=MIDDLE ALT="tex2html_wrap_inline1863" SRC="img45.gif"  >  area of the medium.
+<P>
+The phase distribution method used one-dimensional calculations to
+record values of all dynamical variables in a plane periodic wave of a
+high frequency, thus expressing all the 17 variables as functions of
+single scalar variable, the phase. To create initial conditions, a
+distribution of the phase over the plane, corresponding to an
+Archimedean spiral with an appropriate wavelength, has been used to
+specify the distribution of the dynamic variables <I>via</I> these
+functions.  This highly artificial method is convenient to produce
+spiral wave at a prescribed location. However, it still requires large
+enough medium to initiate (we used  <IMG WIDTH=118 HEIGHT=31 ALIGN=MIDDLE ALT="tex2html_wrap_inline1845" SRC="img37.gif"  > ), as the larger core
+in the first few revolutions of the spiral is determined not only by the
+initiation procedure, but by internal properties of the medium.
+<P>
+<HR><A NAME="tex2html43" HREF="node3.html"><IMG WIDTH=37 HEIGHT=24 ALIGN=BOTTOM ALT="next" SRC="http://cbl.leeds.ac.uk/nikos/figs/next_motif.gif"></A> <A NAME="tex2html41" HREF="chaos.html"><IMG WIDTH=26 HEIGHT=24 ALIGN=BOTTOM ALT="up" SRC="http://cbl.leeds.ac.uk/nikos/figs/up_motif.gif"></A> <A NAME="tex2html35" HREF="node1.html"><IMG WIDTH=63 HEIGHT=24 ALIGN=BOTTOM ALT="previous" SRC="http://cbl.leeds.ac.uk/nikos/figs/previous_motif.gif"></A>   <BR>
+<B> Next:</B> <A NAME="tex2html44" HREF="node3.html">One dimensional vulnerability</A>
+<B>Up:</B> <A NAME="tex2html42" HREF="chaos.html">Re-entrant waves and their </A>
+<B> Previous:</B> <A NAME="tex2html36" HREF="node1.html">Introduction</A>
+<P><ADDRESS>
+<I>Vadim Biktashev <BR>
+Sun Sep 28 05:44:10 GMT 1997</I>
+</ADDRESS>
+</BODY>
+</HTML>

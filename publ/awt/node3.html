@@ -1,0 +1,143 @@
+<HTML>
+<HEAD>
+   <META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=iso-8859-1">
+   <META NAME="description" CONTENT="Dynamics of Vortex Filaments with Negative Tension">
+   <META NAME="keywords" CONTENT="awt">
+   <META NAME="resource-type" CONTENT="document">
+   <META NAME="distribution" CONTENT="global">
+   <META NAME="GENERATOR" CONTENT="Mozilla/4.04 [en] (X11; I; IRIX 5.3 IP22) [Netscape]">
+   <TITLE>Dynamics of Vortex Filaments with Negative Tension</TITLE>
+<!--Converted with LaTeX2HTML 96.1 (Feb 5, 1996) by Nikos Drakos (nikos@cbl.leeds.ac.uk), CBLU, University of Leeds -->
+<LINK REL=STYLESHEET HREF="awt.css">
+</HEAD>
+<BODY LANG="EN">
+<A NAME="tex2html41" HREF="node4.html"></A><A HREF="node4.html" NAME="tex2html41"><IMG SRC="next_motif.gif" ALT="next" HEIGHT=24 WIDTH=37 ALIGN=BOTTOM></A>&nbsp;<A NAME="tex2html39" HREF="awt.html"></A><A HREF="awt.html" NAME="tex2html39"><IMG SRC="up_motif.gif" ALT="up" HEIGHT=24 WIDTH=26 ALIGN=BOTTOM></A>&nbsp;<A NAME="tex2html33" HREF="node2.html"></A><A HREF="node2.html" NAME="tex2html33"><IMG SRC="previous_motif.gif" ALT="previous" HEIGHT=24 WIDTH=63 ALIGN=BOTTOM></A>
+<BR><B>Next:</B>&nbsp;<A NAME="tex2html42" HREF="node4.html"></A><A HREF="node4.html" NAME="tex2html42">Discussion</A>
+<B>Up:</B>&nbsp;<A NAME="tex2html40" HREF="awt.html"></A><A HREF="awt.html" NAME="tex2html40">A
+Three-Dimensional Autowave Turbulence</A> <B>Previous:</B>&nbsp;<A NAME="tex2html34" HREF="node2.html"></A><A HREF="node2.html" NAME="tex2html34">Scroll
+Waves and Their</A>
+<H1>
+<A NAME="SECTION00030000000000000000"></A>Dynamics of Vortex Filaments
+with Negative Tension</H1>
+We simulated PDE system (<A HREF="node1.html#FHN">2</A>) in cubic domains
+with impermeable boundaries, for sufficiently long time intervals. We have
+chosen medium parameters&nbsp;<IMG SRC="img23.gif" ALT="tex2html_wrap_inline562" HEIGHT=17 WIDTH=68 ALIGN=BOTTOM>
+,&nbsp;<IMG SRC="img24.gif" ALT="tex2html_wrap_inline564" HEIGHT=35 WIDTH=85 ALIGN=CENTER>
+and&nbsp;<IMG SRC="img25.gif" ALT="tex2html_wrap_inline566" HEIGHT=33 WIDTH=73 ALIGN=CENTER>
+. 2-D spirals at these parameter values are stationary (not meandering),
+and 3-D scrolls have negative but relatively small filament tension. In
+different experiments, we kept the parameters fixed and varied only size
+of the medium. We used explicit Euler (first-order forward time) differencing,
+with the simplest 7-point approximation of the 3-D Laplacian operator.
+Time step (t.s.) was fixed to be 0.03 time units (t.u.), <I>i.e.</I> math
+units of time of Eq. (<A HREF="node1.html#FHN">2</A>), and space step (s.s.)
+was fixed to be 0.5 space units (s.u.).
+
+<P>If the size of the medium is just large enough to contain the scroll
+wave but too small to let the filament instability to evolve, then the
+simple scroll wave persists, purely independent on one of the spatial variables.
+Fig. <A HREF="node2.html#fscroll">2</A> shows such a scroll wave in the
+medium&nbsp;<IMG SRC="img12.gif" ALT="tex2html_wrap_inline522" HEIGHT=19 WIDTH=30 ALIGN=BOTTOM>&nbsp;
+s.s. large. Its straight form is stabilised by its short length and also
+by interaction with boundary, the farther one in the figure. Due to this
+interaction, the rotation is not rigid but modulated by a rather slow motion,
+as it is seen in Fig. <A HREF="node3.html#fspectra">5</A> below, the drift
+along the boundary. As this solution does not depend on the vertical coordinate,
+it is the well known purely 2-D phenomenon, described by Ermakova &amp;
+Pertsov [<A HREF="node6.html#EP86">1986</A>].
+
+<P>Increasing the size of the medium just by one space step in each direction,
+up to&nbsp;<IMG SRC="img26.gif" ALT="tex2html_wrap_inline570" HEIGHT=19 WIDTH=30 ALIGN=BOTTOM>&nbsp;
+s.s., makes the simple scroll wave unstable. Its intermediate evolution
+involves curving the filament, touching the boundaries and annihilation
+of a piece of it, leading to its doubling, which eventually leads to the
+pattern shown in Fig. <A HREF="node3.html#fdouble">3</A>.
+
+<P><A NAME="105"></A>&nbsp;<A NAME="fdouble"></A>&nbsp;&nbsp;<IMG SRC="img27.gif" ALT="figure100" HEIGHT=344 WIDTH=459 ALIGN=BOTTOM>
+<BR><B>Figure 3:</B>&nbsp; Double scroll wave, in the medium of&nbsp;<IMG SRC="img26.gif" ALT="tex2html_wrap_inline570" HEIGHT=19 WIDTH=30 ALIGN=BOTTOM>&nbsp;
+s.s. large. Notations are the same as in Fig. <A HREF="node2.html#fscroll">2</A>.
+The two filaments exhibit irregular dynamics but always remain only two,
+<I>i.e.</I> do not split, annihilate or join.&nbsp;
+<HR WIDTH="100%">
+
+<P>It is a double scroll, in each orthogonal cross-section looking as a
+pair of likewise rotating spirals, or a two-armed spiral. This rotation
+is by no means stationary, and is clearly different in different cross-sections.
+The evolution looks like a competition between inherent instability of
+shape of each filament, and their stabilisation by mutual attraction. This
+attraction is, apparently, of the same nature as that observed in 2-D experiments
+by Ermakova <I>et al.</I> [<A HREF="node6.html#EPS89">1989</A>]. Its dynamics
+are apparently chaotic rather than biperiodic (see Fig. <A HREF="node3.html#fspectra">5</A>
+below). However, after this double-scroll configuration has been reached,
+the dynamics are only curving of the two filaments, but not multiplications
+or annihilations.
+
+<P>Further increase in medium size makes any persistent structures unstable
+very soon, and dynamics become highly complicated and visually disordered.
+Figure <A HREF="node3.html#fturb">4</A> shows two snapshots of wavefronts
+in a medium&nbsp;<IMG SRC="img28.gif" ALT="tex2html_wrap_inline574" HEIGHT=19 WIDTH=41 ALIGN=BOTTOM>&nbsp;
+s.s. large, made at different time moments. One of the snapshots shows
+four vortex filaments, another shows six; in general, their number `oscillates'
+between two and seven. Careful visual analysis of `movie' of pictures like
+Fig. <A HREF="node3.html#fturb">4</A> shows relatively long-living (actually,
+just a few rotations) structures like pairs of twisted helicoidal filaments;
+one of them can be seen in Fig. <A HREF="node3.html#fturb">4</A>(<I>a</I>).
+This is, however, just a visual observation, and has not been tested by
+any objective method.
+
+<P><A NAME="132"></A>&nbsp;<A NAME="fturb"></A>&nbsp;&nbsp;<IMG SRC="img29.gif" ALT="figure117" HEIGHT=362 WIDTH=918 ALIGN=BOTTOM>
+<BR><B>Figure 4:</B> Multiple scroll waves, in the medium of&nbsp;<IMG SRC="img28.gif" ALT="tex2html_wrap_inline574" HEIGHT=19 WIDTH=41 ALIGN=BOTTOM>&nbsp;
+s.s. large. Notations are the same as in Fig. <A HREF="node2.html#fscroll">2</A>.
+(<I>a</I>) 4 filaments can be seen. (<I>b</I>) 2460 t.s. (73.8 t.u. or
+about two periods) later, 6 filaments can be seen.&nbsp;
+<HR WIDTH="100%">
+
+<P>Scalar time series were recorded for all the three cases illustrated
+above; the Fourier spectra of the series are shown in Fig. <A HREF="node3.html#fspectra">5</A>.
+There is a clear distinction in spectra of the nearly periodic activity
+in the&nbsp;<IMG SRC="img12.gif" ALT="tex2html_wrap_inline522" HEIGHT=19 WIDTH=30 ALIGN=BOTTOM>
+medium and apparently chaotic one in bigger media. It is interesting, however,
+that spectra of&nbsp;<IMG SRC="img26.gif" ALT="tex2html_wrap_inline570" HEIGHT=19 WIDTH=30 ALIGN=BOTTOM>
+and&nbsp;<IMG SRC="img28.gif" ALT="tex2html_wrap_inline574" HEIGHT=19 WIDTH=41 ALIGN=BOTTOM>
+media look similar, despite the evolution of the filaments is drastically
+different. This shows that the scalar time series are not an adequate tool
+for analysis of this complex spatio-temporal activity. Attempts to estimate
+correlation dimension of the attractors in&nbsp;<IMG SRC="img26.gif" ALT="tex2html_wrap_inline570" HEIGHT=19 WIDTH=30 ALIGN=BOTTOM>
+and&nbsp;<IMG SRC="img28.gif" ALT="tex2html_wrap_inline574" HEIGHT=19 WIDTH=41 ALIGN=BOTTOM>
+media with the method of Rosenstein <I>et al.</I> [<A HREF="node6.html#RCL93">1993</A>]
+showed no saturation in embedding dimensions of up to 9.
+
+<P><A NAME="160"></A>&nbsp;<A NAME="fspectra"></A>&nbsp;&nbsp;<IMG SRC="img30.gif" ALT="figure141" HEIGHT=255 WIDTH=863 ALIGN=BOTTOM>
+<BR><B>Figure 5:&nbsp; </B>Magnitude spectra of time series recorded in
+the numerics illustrated by Figs <A HREF="node2.html#fscroll">2</A>-<A HREF="node3.html#fturb">4</A>,
+respectively. Time series were 8192 values of&nbsp;<IMG SRC="img31.gif" ALT="tex2html_wrap_inline588" HEIGHT=36 WIDTH=202 ALIGN=CENTER>
+over a half of the medium, recorded in every 10 t.s.=0.3 t.u. The horizontal
+scale in all three graphs is 1024 harmonics, which corresponds to 4.17
+t.u.&nbsp;<IMG SRC="img32.gif" ALT="tex2html_wrap_inline590" HEIGHT=10 WIDTH=19 ALIGN=BOTTOM>
+. Spectrum (<I>a</I>) shows nearly periodic dynamics; higher harmonics
+are slightly split due to the slow motion of the scroll along the boundary.
+Spectra (<I>b,c</I>) are qualitatively the same and show irregular dynamics,
+with the main peak corresponding to the rotating frequency. The main frequency
+in (<I>b,c</I>) is different from that of (<I>a</I>); this reveals strong
+interaction of vortices with each other and hence inapplicability of the
+asymptotic theory.&nbsp;
+<HR WIDTH="100%">
+
+<P>Low-dimensional chaotic attractors may be possible in smaller media.
+However, as example of Fig. <A HREF="node2.html#fscroll">2</A> shows, such
+an attractor would not be the only one in the system, and so studying it
+will require choice of appropriate initial conditions, which we failed
+to find so far. Perhaps, double scroll would be a helpful heuristics here.
+
+<P>
+<HR><A NAME="tex2html41" HREF="node4.html"></A><A HREF="node4.html" NAME="tex2html41"><IMG SRC="next_motif.gif" ALT="next" HEIGHT=24 WIDTH=37 ALIGN=BOTTOM></A>&nbsp;<A NAME="tex2html39" HREF="awt.html"></A><A HREF="awt.html" NAME="tex2html39"><IMG SRC="up_motif.gif" ALT="up" HEIGHT=24 WIDTH=26 ALIGN=BOTTOM></A>&nbsp;<A NAME="tex2html33" HREF="node2.html"></A><A HREF="node2.html" NAME="tex2html33"><IMG SRC="previous_motif.gif" ALT="previous" HEIGHT=24 WIDTH=63 ALIGN=BOTTOM></A>
+<BR><B>Next:</B>&nbsp;<A NAME="tex2html42" HREF="node4.html"></A><A HREF="node4.html" NAME="tex2html42">Discussion</A>
+<B>Up:</B>&nbsp;<A NAME="tex2html40" HREF="awt.html"></A><A HREF="awt.html" NAME="tex2html40">A
+Three-Dimensional Autowave Turbulence</A> <B>Previous:</B>&nbsp;<A NAME="tex2html34" HREF="node2.html"></A><A HREF="node2.html" NAME="tex2html34">Scroll
+Waves and Their</A>
+<ADDRESS>
+<I>Vadim Biktashev</I></ADDRESS>
+
+<BR><I>Fri Mar 20 12:57:08 GMT 1998</I>
+</BODY>
+</HTML>

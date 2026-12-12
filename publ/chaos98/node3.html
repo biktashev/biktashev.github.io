@@ -1,0 +1,91 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<!--Converted with LaTeX2HTML 96.1 (Feb 5, 1996) by Nikos Drakos (nikos@cbl.leeds.ac.uk), CBLU, University of Leeds -->
+<HTML>
+<HEAD>
+<TITLE>One dimensional vulnerability</TITLE>
+<META NAME="description" CONTENT="One dimensional vulnerability">
+<META NAME="keywords" CONTENT="chaos">
+<META NAME="resource-type" CONTENT="document">
+<META NAME="distribution" CONTENT="global">
+<LINK REL=STYLESHEET HREF="chaos.css">
+</HEAD>
+<BODY LANG="EN">
+ <A NAME="tex2html53" HREF="node4.html"><IMG WIDTH=37 HEIGHT=24 ALIGN=BOTTOM ALT="next" SRC="http://cbl.leeds.ac.uk/nikos/figs/next_motif.gif"></A> <A NAME="tex2html51" HREF="chaos.html"><IMG WIDTH=26 HEIGHT=24 ALIGN=BOTTOM ALT="up" SRC="http://cbl.leeds.ac.uk/nikos/figs/up_motif.gif"></A> <A NAME="tex2html45" HREF="node2.html"><IMG WIDTH=63 HEIGHT=24 ALIGN=BOTTOM ALT="previous" SRC="http://cbl.leeds.ac.uk/nikos/figs/previous_motif.gif"></A>   <BR>
+<B> Next:</B> <A NAME="tex2html54" HREF="node4.html">Two dimensional phenomena</A>
+<B>Up:</B> <A NAME="tex2html52" HREF="chaos.html">Re-entrant waves and their </A>
+<B> Previous:</B> <A NAME="tex2html46" HREF="node2.html">The numerical model</A>
+<BR> <P>
+<H1><A NAME="SECTION00030000000000000000">One dimensional vulnerability</A></H1>
+<P>
+The reaction-diffusion equation (<A HREF="node2.html#PDE">2</A>) in one dimension  has a
+spatially uniform solution, corresponding to resting tissue, and can
+support solitary wave and wave train solutions. The solitary travelling
+wave solution propagates at a velocity proportional to the square
+root of the
+diffusion coefficient, and so the diffusion coefficient can be chosen
+to give appropriate length and velocity scaling. Fig.&nbsp;<A HREF="node2.html#gpv">1</A>(d)
+illustrates travelling wave train solutions; at the higher rate the
+action potential duration is shortened, and the action potential
+velocity is reduced, and the spatial extent (the ``wavelength'', say
+measured at 95% repolarisation) is shortened. Thus although there may
+not be enough room in the heart for more than one action potential at
+low rates, as rate is increased the shorter wavelength may allow more
+than one action potential.
+<P>
+Two travelling wave solutions  meeting head on collide and annihilate
+each other; this destructive interference results from the refractory
+period of the travelling waves. Supra-threshold stimulation at a point
+in a uniformly resting one-dimensional model produces a pair of
+travelling wave solutions that propagate away from the initiation site.
+The initiation of a single solitary wave in a one-dimensional ring
+provides a computationally simple model for re-entry; such
+unidirectional propagation  can only be produced in a homogeneous
+one-dimensional medium if the symmetry is broken, say by a preceding
+action potential. Fig.&nbsp;<A HREF="node3.html#vulnerability">2</A>(a-c) illustrate the
+responses of a one dimensional ventricular tissue model to stimulation
+at different times in the wake of an action potential. The vulnerable
+window is the period after a preceding action potential during which a
+unidirectional wave in a one dimensional medium can be initiated;
+stimulation during the vulnerable period in the wake of a plane wave in
+a two-dimensional medium would initiate a pair of spiral waves. Thus
+the test pulse in Fig.&nbsp;<A HREF="node3.html#vulnerability">2</A>(b) falls into the
+vulnerable window.
+<P>
+<P><A NAME="178">&#160;</A><A NAME="vulnerability">&#160;</A> <IMG WIDTH=877 HEIGHT=567 ALIGN=BOTTOM ALT="figure165" SRC="img46.gif"  > <BR>
+<STRONG>Figure 2:</STRONG> 
+1-D vulnerability in the OGPV model. Two conditioning pulses with the
+interval of  <IMG WIDTH=67 HEIGHT=17 ALIGN=BOTTOM ALT="tex2html_wrap_inline1781" SRC="img13.gif"  >  passed through the medium rightwards, then the test
+pulse was delivered in the wake of the last conditioning wave.
+(a)-(c) shows no, uni- and bi-directional responses to the test
+stimuli of the same amplitude  <IMG WIDTH=181 HEIGHT=36 ALIGN=MIDDLE ALT="tex2html_wrap_inline1887" SRC="img47.gif"  >  of the
+same  <IMG WIDTH=54 HEIGHT=16 ALIGN=BOTTOM ALT="tex2html_wrap_inline1889" SRC="img48.gif"  >  piece of the medium, but delivered at different time
+moments.  (d) shows vulnerable window (ordinate, earliest and latest
+time delay after the start of the last conditioning wave) for
+unidirectional response, as function of electrode size (abscissa) and
+stimulus amplitude (shown as label on each line, mV/ms), with center of
+the stimulated region fixed.
+<BR>
+<P>
+
+<P>
+Starmer <I>et al.</I> [<A HREF="node10.html#Starmer1993">24</A>] have characterised the vulnerable
+window for Beeler-Reuter and FitzHugh-Nagumo models. The numerical
+results of Fig.&nbsp;<A HREF="node3.html#vulnerability">2</A>(d) show the expected increase
+in the vulnerable window with stimulus intensity and with the length of
+the stimulated tissue (the electrode size). If the effects of
+pharmacological agents or pathological processes (ischemia, acidosis)
+can be expressed as changes in the excitation system (<A HREF="node2.html#pointwise">1</A>)
+then repeating the computations of Fig.&nbsp;<A HREF="node3.html#vulnerability">2</A> provides a
+means of quantifying the pro- or anti-arrhythmogenic effects of these
+changes.
+<P>
+<HR><A NAME="tex2html53" HREF="node4.html"><IMG WIDTH=37 HEIGHT=24 ALIGN=BOTTOM ALT="next" SRC="http://cbl.leeds.ac.uk/nikos/figs/next_motif.gif"></A> <A NAME="tex2html51" HREF="chaos.html"><IMG WIDTH=26 HEIGHT=24 ALIGN=BOTTOM ALT="up" SRC="http://cbl.leeds.ac.uk/nikos/figs/up_motif.gif"></A> <A NAME="tex2html45" HREF="node2.html"><IMG WIDTH=63 HEIGHT=24 ALIGN=BOTTOM ALT="previous" SRC="http://cbl.leeds.ac.uk/nikos/figs/previous_motif.gif"></A>   <BR>
+<B> Next:</B> <A NAME="tex2html54" HREF="node4.html">Two dimensional phenomena</A>
+<B>Up:</B> <A NAME="tex2html52" HREF="chaos.html">Re-entrant waves and their </A>
+<B> Previous:</B> <A NAME="tex2html46" HREF="node2.html">The numerical model</A>
+<P><ADDRESS>
+<I>Vadim Biktashev <BR>
+Sun Sep 28 05:44:10 GMT 1997</I>
+</ADDRESS>
+</BODY>
+</HTML>

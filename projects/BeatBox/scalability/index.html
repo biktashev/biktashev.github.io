@@ -1,0 +1,34 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML//EN">
+<html> <head>
+<title>Beatbox scalability study (an example)</title>
+</head>
+
+<body>
+<h1>Beatbox scalability study (an example)</h1>
+
+<p>
+The job is defined by the script: 
+<a href="bigbox_scaling_crn.bbs">bigbox_scaling_crn.bbs</a>
+</p>
+
+<p>
+This has a big box 302x302x302 cells with bio-physically realistic
+Courtmanche kinetics (22 ODE per cell) and NO output: see only diff
+and euler devices there - so convenient for pure scaling purpose.
+The graph shows the speedup for Beatbox 
+compiled with the <code>mpicc</code> compiler option
+<code>-O3</code> ("optimised"), and with <code>-O0 -g</code> compiler
+option ("non-optimized").
+<!-- ; the optimized code was of course a bit -->
+<!-- faster than the non-optimized one in all cases.  -->
+</p>
+
+<p>
+<img src="box3D-scaling-crn.png" alt="the graph" align=center>
+</p>
+
+
+<hr>
+<address>Mario Antonioletti, Vadim Biktashev, Irina Biktasheva</address>
+<!-- hhmts start -->Last modified: Sat Nov 30 17:40:42 GMT 2013 <!-- hhmts end -->
+</body> </html>

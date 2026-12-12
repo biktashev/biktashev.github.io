@@ -1,0 +1,11 @@
+Introduction: Early experiments on defibrillation revealed that it is
+sometimes possible to achieve defibrillation by lower voltage pulses,
+if they are applied several times and are properly timed [1]. In this
+chapter we review some ideas about detailed mechanisms how this method
+may work. Most of these ideas are theoretical and tested only in
+numerical simulations, or in "chemical model" of the cardiac tissue,
+the Belousov-Zhabotinsky (BZ) reaction medium; only in some cases
+experimentalists have attempted a direct verification in cardiac
+preparations. The literature on the sub ject is vast; as the space
+allocated for this review is limited, we shall focus on a few
+"cornerstone" ideas and somewhat arbitrarily selected examples.
