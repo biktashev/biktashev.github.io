@@ -1,0 +1,17 @@
+Barkley
+3                   		number of parameters
+0.7				parameter a
+0.01				parameter b
+0.025				parameter c
+2                   		number of species
+1.0				Du 
+0.0				Dv
+64				nt (number of gridpoints in the angular direction)
+80				nr (number of gridpoints in the radial direction not counting origin)
+7.5				R
+0				nsteps
+1				binary_write
+3				verbose
+1e-3				newton_necc
+0				newton_suff
+50				newton_maxit

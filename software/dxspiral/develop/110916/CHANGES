@@ -1,0 +1,17 @@
+Changes compared to version 1.0 of 2010/09/17, excepting trivial comments etc, most recent first: 
+
+2011/09/16 dxcrop.c : Rmax is now the last parameter in the command line
+	   Several minor corrections to code and user guide
+
+2011/09/15 dxlin.c and others: xi and eta are now user defined. For eta=0, use shift-inverse instead of Cayley. 
+	   dxnon.c and others: upin or jpin pinning parameters may be omitted and then selected automatically. 
+	   Adjusting test examples to new task file formats. 
+	   General tidying up of the code and documentation.
+
+2011/09/09 dxcrop.c : crop given solution to a smaller radius
+
+2011/06/22 dxnon.c and others: pinning parameters now user-defined. Implies change of nonlinear task files format
+
+2011/06/17 dxint.c : error corrected in calculation of Keener's a1 = Dierckx's a0 coefficient
+
+2011/04/22 dxint.c : calculation of Dierckx's b0 coefficient, later named f1 in Keener's registry

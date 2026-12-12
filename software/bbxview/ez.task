@@ -1,0 +1,27 @@
+ez
+eztest/%06d.dat
+80,8,176		mmin, mstep, mmax: set of admissible frame numbers m
+61, 61, 61		nx,ny,nz (Number of gridpoints in each direction) 
+1, 1 			normal resolution, rotation resolution
+0, 0.0, 1.0, 0.5	ulayer,umin,umax,uc
+1, 0.2, 0.8, 0.5	vlayer,vmin,vmax,vc
+1, 0.2, 0.8, 0.5	wlayer,wmin,wmax,wc
+1, 0.2, 0.7		color_mode, alphamin, alphamax
+-40, 60			theta, phi: initial view
+
+0			back elimination initially
+0			clipping plane initially
+1			show surface initially
+0			show filaments initially
+0			write images initially
+0  			write filaments initially
+0  			write to history file initially
+20,20,20		(i,j,k) history point.   
+
+1.0,1.0			grid_h, dt: space and time quanta for dimensional output
+
+1   			verbose: Level of diagnostics:
+				 0 for none except fatal errors
+				 1 for normal
+				 2 for detailed
+				 3 for all kinds of stuff

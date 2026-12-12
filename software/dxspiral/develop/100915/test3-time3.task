@@ -1,0 +1,16 @@
+FitzHugh-Nagumo
+3                   		number of parameters
+0.3                 		alpha
+0.68                		beta
+0.5                 		gamma
+2                   		number of species
+1.0                   		D1
+0.0                   		D2
+64                  		ntheta
+48                  		nr
+4.8				R
+20000				nsteps
+2e-3				ts
+200				ngraph
+1				binary_write
+2				verbose

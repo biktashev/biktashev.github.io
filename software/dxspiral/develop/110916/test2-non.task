@@ -1,0 +1,22 @@
+FitzHugh-Nagumo
+3                   		number of parameters
+0.3                 		alpha
+0.68                		beta
+0.5                 		gamma
+2                   		number of species
+1.0                   		D1
+0.0                   		D2
+64                  		ntheta
+80                  		nr
+12.8				R
+0.1				upin
+78				ipin
+*				jpin
+1				kpin
+10				nsteps
+1				binary_write
+3				verbose
+1e-3				newton_necc
+0				newton_suff
+50				newton_maxit
+

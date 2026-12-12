@@ -1,0 +1,34 @@
+0.7,			FHN parameter: beta 
+0.5, 			FHN parameter: gamma
+0.2,			FHN parameter: epsilon
+20.			parameter Lx  (Box length in x-direction)
+0. 			parameter Dv  (Ratio of diffusion coefficients)
+1			Initial boundary conditions: 0 for Dirichlet, 1 for Neumann
+
+61,61   		nx,ny    (Number of gridpoints in each direction) 
+0.05			ts       (Timestep as fraction of diffusion stability limit)
+0.0			delta
+
+0,15			x,y shifts in initial conditions (if no ic.dat is used)
+
+0,20,0			initial_ride and x_inc,y_inc: vector from centre of box for second pinning point
+
+0,0.0,0.0		perturb_on,Au,AV: if perturbation is initially on, and its amplitude by components
+
+15841			number of time steps = 12 png images + 1 t.s. = 2*(12-1) = 22 t.u. + 1.t.s.
+180 			time steps per plot and computing tip, = 0.25 t.u.
+0			time steps per png image generation, = 8 plot_steps = 2 t.u.
+0,10,5 			time steps per write to history file (0 = no write), (i,j) history point.   
+1			write_tip: if nonzero then write tip data
+0	 		write_quot: if nonzero then write to quot data
+
+2   			field shown initially: 0 for u, 1 for v, 2 for "phase"
+1               	show tip initially
+1			output type: 0 for ascii, else binary
+
+1			autostart if nonzero, or window starts in paused mode if zero
+1   			verbose: Level of diagnostics: 0 for none
+                                               1 for normal
+                                               2 for detailed
+                                               3 for all kinds of stuff
+

@@ -1,0 +1,41 @@
+BeatBox geometries
+==================
+
+This directory is for geometries used by Beatbox. 
+
+These data are associated with BeatBox, but are distributed separately, to make the distribution tarballs smaller.
+
+To obtain the bbg files, please visist  
+http://empslocal.ex.ac.uk/people/staff/vnb262/software/BeatBox/geometry/
+
+Currently, the freely distributed geometries are: 
+
+================================
+ffr.bbg: rabbit ventricular geometry. 
+Size: 12556921 bytes (full), 3093479 (gzipped)
+Bounding box: [13:129]x[11:117]x[11:139] 
+
+Data from A.McCulloch, National Biomedical Computation Resource,
+National Institutes of Health Grant P41 RR-08605 [F. J. Vetter,
+A. D. McCulloch, Three-dimensional analysis of regional cardiac
+function: a model of rabbit ventricular anatomy,
+Prog. Biophys. Mol. Biol. 69, 157-183, 1998].
+
+Cartesian format: courtesy of Elizabeth M. Cherry and Flavio H. Fenton.
+
+================================
+ffr_slice.bbg: a 2D slice of the same.
+Size: 4588 bytes (full), 120646 bytes (gzipped)
+Bounding box: [25:116]x[15:132]x[50:50]
+
+Data from A.McCulloch, National Biomedical Computation Resource,
+National Institutes of Health Grant P41 RR-08605 [F. J. Vetter,
+A. D. McCulloch, Three-dimensional analysis of regional cardiac
+function: a model of rabbit ventricular anatomy,
+Prog. Biophys. Mol. Biol. 69, 157-183, 1998].
+
+Cartesian format: courtesy of Elizabeth M. Cherry and Flavio H. Fenton.
+
+================================
+Please refer to the BeatBox manual (doc/beatbox.html in the BeatBox
+distribution) for how to use the bbg files.

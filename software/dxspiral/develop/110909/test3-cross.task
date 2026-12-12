@@ -1,0 +1,15 @@
+FitzHugh-Nagumo
+3                   		number of parameters
+0.3                 		alpha
+0.68                		beta
+0.5                 		gamma
+2                   		number of species
+1                   		D1
+0                   		D2
+64                  		ntheta
+320                  		nr
+25				R
+-2 2 2 -2			u values by quadrants
+0.5 0.5 -0.5 -0.5		v values by quadrants
+1				binary_write
+3				verbose

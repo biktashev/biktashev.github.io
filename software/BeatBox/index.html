@@ -1,0 +1,287 @@
+<!doctype html>
+<html>
+<head>
+<title>Beatbox Home Page</title>
+</head>
+<body>
+
+<link rel="stylesheet" type="text/css" href="docstyle.css"/>
+
+<table cellspacing=0 border=0 cellpadding="5%">
+  <tr>
+    <td valign="top"  width="20%" align=left valign="center">
+      <img src="bbx-logo.png" alt="BeatBox logo" width="100%">
+    </td>
+    <td width="65%" align="center" valign="center">
+      <h1>
+      BeatBox - HPC Environment for Biophysically and Anatomically Realistic Cardiac Simulations
+      </h1>
+    </td>
+  </tr>
+</table>
+
+<h2>What is BeatBox?</h2>
+
+<p>
+BeatBox is a unified cardiac simulation environment that can be used
+to perform biophysically and anatomically realistic cardiac
+simulations. BeatBox provides:
+</p>
+
+<ul>
+<li>
+  A script interpreter to allow flexibility in setting up numerical
+  experiments, thus eliminating the requirement to manipulate low level
+  code and lengthy recompilations each time the simulation
+  schedule is altered or a new simulation is constructed;
+</li>
+<li>
+  Serial and parallel (MPI) simulations;
+</li>
+<li>
+  A collection of ODE solvers (Euler, RK4);
+</li>
+<li>
+  A collection of finite differences PDE solvers for isotropic and anisotropic
+  tissue models on regular and irregular boundary domains;
+</li>
+<li>
+  A major selection of CellML cardiac models and other excitable media models;
+</li>
+<li>
+  Multiscale tissue modelling: 0-dimensional individual cell
+  simulation, 1-dimensional fibre, 2-dimensional sheet and
+  3-dimensional slab of tissue, up to anatomically realistic whole
+  heart simulations using the provided tissue model repository.
+</li>
+<li>
+  Run time measurements including tip tracing, filament tracing, ECG,
+  samples of any variables;
+</li>
+<li>
+   Extensibility: You can easily plug in your own solvers as well as
+   cell kinetics models and tissue models (e.g. MRI finite difference
+   meshes) into BeatBox's highly structured code.
+</li>
+</ul>
+
+<p>
+BeatBox is free software and is distributed under version 3 (or later)
+of the GNU public licence.
+</p>
+
+
+<h2>BeatBox requirements</h2>
+
+<p>
+BeatBox is written in C language and can be run on Unix
+systems. Once compiled you will not be required to access the C code
+unless you intend to extend the functionality of BeatBox
+itself. Instead, you will be able to use BeatBox scripts. Examples and
+instructions on how to use and write these are included in the
+documentation bundled in with the distribution.
+</p>
+
+<p>
+BeatBox will work on Macs (tested on Leopard and Snow Leopard OS X)
+and standard Linux: tested on Fedora and Red Hat Linux, though any
+Linux should work. It also works on HECTOR (UK national HPC facility)
+and has been tested on a number of other European HPC facilities. 
+The instructions below are given on the assumption
+that <code>bash</code> is used; modify them accordingly if you are
+using a different command-line shell.
+</p>
+
+<p>
+To compile BeatBox you will require:
+</p>
+<ul>
+  <li>
+  <code>autoconf</code> package to configure BeatBox for your
+  computer (only if you need to change the code substantially).
+  </li>
+  <li>
+  A <code>gcc</code> compiler for the sequential version.
+  </li>
+  <li>
+  An <code>mpicc</code> (MPI parallel)
+  compiler as provided
+  by <a href="http://www.mcs.anl.gov/research/projects/mpich2/">MPICH</a>
+  or <a href="http://www.open-mpi.org/">OpenMPI</a>
+  for the parallel version. 
+  </li>
+  <li>
+  Standard C libraries.
+  </li>
+  <li>
+  X11 and OpenGL libraries for run-time visualization (currently available for the
+  sequential version only). 
+  </li>
+</ul>
+
+<h2>Obtaining BeatBox Source Code and Examples</h2>
+
+<p>
+In order to use BeatBox for your system you will have to download and
+compile the distribution but this follows a fairly standard
+installation procedure assuming your computer satisfies the previously
+stated requirements.
+</p>
+
+<p>
+You can download one of the following distributions:
+</p>
+
+<ul>
+<li><strong>Current distribution (Caveat: v. 2.X differs slightly in
+  the script language):</strong>
+</p>
+<ul>
+<li> <a href="beatbox-2.2.tgz">beatbox-2.2.tgz</a></li>
+</ul>
+<p/>
+</li>
+<li><strong>Older distributions (v. 1.X, starting with 1.16 and later) are "posthumous",
+done in parallel with v. 2.X, mostly to fix found errors, rather than
+add new features):</strong>
+</p>
+<ul>
+<li> <a href="beatbox-2.1.tgz">beatbox-2.1.tgz</a></li>
+<li> <a href="beatbox-2.0.tgz">beatbox-2.0.tgz</a></li>
+<li> <a href="beatbox-1.16.tgz">beatbox-1.16.tgz</a></li>
+<li> <a href="beatbox-1.15.tgz">beatbox-1.15.tgz</a></li>
+<li> <a href="beatbox-1.14.tgz">beatbox-1.14.tgz</a></li>
+<li> <a href="beatbox-1.13.tgz">beatbox-1.13.tgz</a></li>
+<li> <a href="beatbox-1.12.tgz">beatbox-1.12.tgz</a></li>
+<li> <a href="beatbox-1.11.1052.tgz">beatbox-1.11.1052.tgz</a></li>
+<li> <a href="beatbox-1.10.1044.tgz">beatbox-1.10.1044.tgz</a></li>
+<li> <a href="beatbox-1.9.1012.tgz">beatbox-1.9.1012.tgz</a></li>
+<li> <a href="beatbox-1.8.998.tgz">beatbox-1.8.998.tgz</a></li>
+<li> <a href="beatbox-1.7.978.tgz">beatbox-1.7.978.tgz</a></li>
+<li> <a href="beatbox-1.6.954.tgz">beatbox-1.6.954.tgz</a></li>
+<li> <a href="beatbox-1.5.831.tgz">beatbox-1.5.831.tgz</a></li>
+<li> <a href="beatbox-1.4.818.tgz">beatbox-1.4.818.tgz </a></li>
+<li> <a href="beatbox-1.3.567.tar.gz">beatbox-1.3.567.tar.gz </a></li>
+<li> <a href="beatbox-1.2.484.tar.gz">beatbox-1.2.484.tar.gz</a></li>
+<li> <a href="beatbox-1.2.tar.gz">beatbox-1.2.tar.gz</a></li>
+<li> <a href="beatbox-1.1.tar.gz">beatbox-1.1.tar.gz</a></li>
+<li> <a href="beatbox-1.0.313.tar.gz">beatbox-1.0.313.tar.gz</a></li>
+</ul>
+<p/>
+</li>
+<li><strong>Unofficial current (less tested)</strong> can be accessed
+via
+<a href="https://github.com/beatbox-heart/bb2-public">github</a>
+</li>
+</ul>
+
+<p> 
+A online version of the  <a href="beatbox2.html">more detailed user
+manual</a> is available, and concurrent version can also be found in
+<code>doc/beatbox.html</code> in each distribution. These give a more detailed description of
+BeatBox and its functionality. For reference, the most up-to-date
+<a href="beatbox.html">user manual for BeatBox 1.XX</a> is also
+provided online. 
+</p>
+
+
+<p> 
+A <a href="beatbox2.html">more detailed user manual</a> can be found
+in the distribution bundle as
+<code>doc/beatbox.html</code> which has a more detailed description of
+BeatBox and its functionality.
+</p>
+
+
+
+<p>
+Unpack this file, say by command
+<pre>
+tar xvfz beatbox-1.2.tar.gz
+</pre>
+(if it is version 1.2 you have downloaded)
+and follow the instructions in <code>README</code> in the resulting
+directory (<code>beatbox-1.2</code> in this example). 
+</p>
+
+<p>
+<strong>Geometries</strong> are to be downloaded separately:
+<a href="geometry.tgz">geometry.tgz</a>
+</p>
+
+<p>
+Please let us know how you get on with compiling and running 
+the code and if there are any other improvements we could make
+to the code to make it easier to use.
+</p>
+
+<p>
+If you produce any publications based on the BeatBox code we would 
+be grateful if you could include the following acknowledgement:
+<p>
+
+<cite>
+M. Antonioletti, V. N. Biktashev, A. Jackson, S. R. Kharche, T. Stary,
+I. V. Biktasheva, "BeatBox -- HPC Simulation Environment for
+Biophysically and Anatomically Realistic Cardiac Electrophysiology",
+PLoS ONE 12(5): e0172292, 2017, DOI: 0.1371/journal.pone.0172292
+</cite>
+
+<h2>Documentation and support</h2>
+
+<p>
+A <a href="beatbox_quickstart.html">quick start guide</a> can be
+found also in the the distrbibution bundle as
+<code>doc/beatbox_quickstart.html</code>. This contains instructions
+on compiling, installing and running the software. There is also a
+description of a few simple tests, which can be run without going into
+all details of the BeatBox functionality, and which can be used as
+templates for other simple simulations.
+</p>
+
+
+<p>
+BeatBox is under active developments, and certainly contains many
+errors and things to improve. We would be very interested to receive
+any comments and suggestions from the users. 
+</p>
+
+<!-- <p> There is BeatBox users mailing list, for the purpose of -->
+<!-- notification of users of any news from the developers, for feedback from users to the -->
+<!-- developers and for any Beatbox related discussions. Subscription is -->
+<!-- free and carries no obligations. -->
+<!-- You can subscribe by sending an email to <a -->
+<!--  href="mailto:listserv@jiscmail.ac.uk">listserv@jiscmail.ac.uk</a> -->
+<!-- with an empty subject line and with contents of two lines, -->
+<!-- <pre> -->
+<!-- subscribe BEATBOX-USERS Joe Bloggs -->
+<!-- </pre> -->
+<!-- (don't forget to substitute your name for Joe Bloggs's!)  -->
+<!-- or online, via -->
+<!-- <pre> -->
+<!-- <a href="https://www.jiscmail.ac.uk/BEATBOX-USERS">https://www.jiscmail.ac.uk/BEATBOX-USERS </a> -->
+<!-- </pre> -->
+<!-- --- click there on "Subscribe or Unsubscribe" under "Options".  -->
+<!-- </p> -->
+
+
+<p>
+See also the 
+<a href="../../projects/BeatBox/workshop/">
+BeatBox Users Workshop
+</a>
+materials
+</p>
+
+
+<p> You can also contact the developers directly: </p>
+<address>
+Vadim Biktashev: V dot N dot Biktashev at exeter dot ac dot uk
+<br />
+Irina Biktasheva: I dot Biktasheva 2 at exeter dot ac dot uk
+</address>
+<hr WIDTH="100%">
+
+
+</body>
+</html>

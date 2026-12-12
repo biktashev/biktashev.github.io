@@ -1,0 +1,9 @@
+Changes compared to version 1.0 of 2010/09/17, excepting trivial comments etc, most recent first: 
+
+2011/09/09 dxcrop.c : crop given solution to a smaller radius
+
+2011/06/22 dxnon.c and others: pinning parameters now user-defined. Implies change of nonlinear task files format
+
+2011/06/17 dxint.c : correct error in calculation of Keener's a1 = Dierckx's a0 coefficient
+
+2011/04/22 dxint.c : calculation of Dierckx's b0 coefficient

@@ -1,0 +1,2 @@
+#!/bin/sh
+rsync -vazu --safe-links --exclude $0 --exclude '*.html.[0-9]*'   --exclude '*-[0-9]*.html' --exclude '*~'  --exclude '\#*'  --exclude '.space.dat*' /Volumes/staff/vb262/ ./
