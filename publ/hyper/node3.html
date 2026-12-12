@@ -1,0 +1,88 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<!--Converted with LaTeX2HTML 96.1 (Feb 5, 1996) by Nikos Drakos (nikos@cbl.leeds.ac.uk), CBLU, University of Leeds -->
+<HTML>
+<HEAD>
+<TITLE>Mathematical background</TITLE>
+<META NAME="description" CONTENT="Mathematical background">
+<META NAME="keywords" CONTENT="hyper">
+<META NAME="resource-type" CONTENT="document">
+<META NAME="distribution" CONTENT="global">
+<LINK REL=STYLESHEET HREF="hyper.css">
+</HEAD>
+<BODY LANG="EN">
+ <A NAME="tex2html51" HREF="node4.html"><IMG WIDTH=37 HEIGHT=24 ALIGN=BOTTOM ALT="next" SRC="http://cbl.leeds.ac.uk/nikos/figs/next_motif.gif"></A> <A NAME="tex2html49" HREF="node2.html"><IMG WIDTH=26 HEIGHT=24 ALIGN=BOTTOM ALT="up" SRC="http://cbl.leeds.ac.uk/nikos/figs/up_motif.gif"></A> <A NAME="tex2html43" HREF="node2.html"><IMG WIDTH=63 HEIGHT=24 ALIGN=BOTTOM ALT="previous" SRC="http://cbl.leeds.ac.uk/nikos/figs/previous_motif.gif"></A>   <BR>
+<B> Next:</B> <A NAME="tex2html52" HREF="node4.html">Example: deterministic diffusion in </A>
+<B>Up:</B> <A NAME="tex2html50" HREF="node2.html">Deterministic Brownian motion</A>
+<B> Previous:</B> <A NAME="tex2html44" HREF="node2.html">Deterministic Brownian motion</A>
+<BR> <P>
+<H2><A NAME="SECTION00021000000000000000">Mathematical background</A></H2>
+<P>
+The classical theory of Brownian motion considers it as a stochastic
+process, <I>i.e.</I> as a motion driven by a random force that results from
+the superposition of a large number of independent collisions.
+Deterministic chaos has similar effects to a stochastic process, and
+motion driven by a force depending on single low-dimensional chaotic
+process can exhibit properties similar to those of stochastic Brownian
+motion, <I>e.g.</I> mean walking distance  <IMG WIDTH=51 HEIGHT=19 ALIGN=BOTTOM ALT="tex2html_wrap_inline838" SRC="img26.gif"  > , and is then called
+deterministic Brownian motion or deterministic diffusion. A well
+studied class of such processes, starting from the work [<A HREF="node9.html#geisel">10</A>],
+are chaotic and periodic iterated maps; there the possibility of
+macroscopic `diffusion' motion is provided by a noncompact discrete
+group of translations. Here we deal with a continuous symmetry group
+and continuous time, and will use a continuous version of corresponding
+statements:
+<P>
+<B>Theorem 1</B> <I>Let a semi-flow  <IMG WIDTH=20 HEIGHT=17 ALIGN=BOTTOM ALT="tex2html_wrap_inline840" SRC="img27.gif"  >  in a Banach space  <IMG WIDTH=13 HEIGHT=15 ALIGN=BOTTOM ALT="tex2html_wrap_inline842" SRC="img28.gif"  >  
+<P> <IMG WIDTH=373 HEIGHT=22 ALIGN=BOTTOM ALT="displaymath77" SRC="img29.gif"  > <P>
+be ergodic with an invariant measure  <IMG WIDTH=11 HEIGHT=20 ALIGN=MIDDLE ALT="tex2html_wrap_inline844" SRC="img30.gif"  > ,  <IMG WIDTH=74 HEIGHT=32 ALIGN=MIDDLE ALT="tex2html_wrap_inline846" SRC="img31.gif"  > . Suppose a
+function  <IMG WIDTH=121 HEIGHT=30 ALIGN=MIDDLE ALT="tex2html_wrap_inline848" SRC="img32.gif"  >  has a zero mean value in
+ <IMG WIDTH=11 HEIGHT=20 ALIGN=MIDDLE ALT="tex2html_wrap_inline844" SRC="img30.gif"  > ,
+<P> <IMG WIDTH=347 HEIGHT=44 ALIGN=BOTTOM ALT="displaymath83" SRC="img33.gif"  > <P>
+and its autocorrelation function
+<P><A NAME="autocorr">&#160;</A> <IMG WIDTH=500 HEIGHT=44 ALIGN=BOTTOM ALT="equation88" SRC="img34.gif"  > <P>
+quickly decays; more precisely,
+<P><A NAME="quickly">&#160;</A> <IMG WIDTH=500 HEIGHT=69 ALIGN=BOTTOM ALT="equation95" SRC="img35.gif"  > <P>
+<P>
+Consider a point with coordinate  <IMG WIDTH=50 HEIGHT=29 ALIGN=MIDDLE ALT="tex2html_wrap_inline852" SRC="img36.gif"  >  moving with the velocity
+<I>V</I>,
+<P><A NAME="moving">&#160;</A> <IMG WIDTH=500 HEIGHT=24 ALIGN=BOTTOM ALT="equation104" SRC="img37.gif"  > <P>
+Then the mean squared displacement of the point in a given time
+interval <I>t</I>,
+<P> <IMG WIDTH=447 HEIGHT=70 ALIGN=BOTTOM ALT="displaymath107" SRC="img38.gif"  > <P>
+grows linearly at large <I>t</I>,
+<P><A NAME="growth">&#160;</A> <IMG WIDTH=500 HEIGHT=20 ALIGN=BOTTOM ALT="equation116" SRC="img39.gif"  > <P>
+for almost all <I>u</I> with respect to  <IMG WIDTH=11 HEIGHT=20 ALIGN=MIDDLE ALT="tex2html_wrap_inline844" SRC="img30.gif"  > .
+<P>
+If a stronger condition on the autocorrelation function is fulfilled,
+<P><A NAME="autocorr1">&#160;</A> <IMG WIDTH=500 HEIGHT=68 ALIGN=BOTTOM ALT="equation119" SRC="img40.gif"  > <P>
+then this estimation can be strengthened:
+<P><A NAME="growth1">&#160;</A> <IMG WIDTH=510 HEIGHT=20 ALIGN=BOTTOM ALT="equation126" SRC="img41.gif"  > <P>
+<P>
+</I>
+<P>
+We did not find a proof of this statement in literature, and so we
+present it in the Appendix.
+<P>
+We assume that the invariant measure, ergodicity and quickly
+decaying correlation function are consequences of a chaotic attractor
+of the semiflow  <IMG WIDTH=20 HEIGHT=17 ALIGN=BOTTOM ALT="tex2html_wrap_inline840" SRC="img27.gif"  > , though detailed specification of suitable
+attractors would lead us away from the main subject.
+<P>
+Naturally, in case of nonzero  <IMG WIDTH=18 HEIGHT=28 ALIGN=MIDDLE ALT="tex2html_wrap_inline866" SRC="img42.gif"  > , the mean square of the displacement
+grows as  <IMG WIDTH=50 HEIGHT=34 ALIGN=MIDDLE ALT="tex2html_wrap_inline868" SRC="img43.gif"  > , <I>i.e.</I> there is a directed drift with velocity
+ <IMG WIDTH=18 HEIGHT=28 ALIGN=MIDDLE ALT="tex2html_wrap_inline866" SRC="img42.gif"  >  rather than Brownian walk. However, it is easy to see that if
+other conditions of the Theorem are fulfilled, in the frame of
+reference moving with velocity  <IMG WIDTH=18 HEIGHT=28 ALIGN=MIDDLE ALT="tex2html_wrap_inline866" SRC="img42.gif"  >  we shall observe Brownian walk
+again. In other words, in general case there is a superposition of the
+directed and Brownian motions.
+<P>
+<HR><A NAME="tex2html51" HREF="node4.html"><IMG WIDTH=37 HEIGHT=24 ALIGN=BOTTOM ALT="next" SRC="http://cbl.leeds.ac.uk/nikos/figs/next_motif.gif"></A> <A NAME="tex2html49" HREF="node2.html"><IMG WIDTH=26 HEIGHT=24 ALIGN=BOTTOM ALT="up" SRC="http://cbl.leeds.ac.uk/nikos/figs/up_motif.gif"></A> <A NAME="tex2html43" HREF="node2.html"><IMG WIDTH=63 HEIGHT=24 ALIGN=BOTTOM ALT="previous" SRC="http://cbl.leeds.ac.uk/nikos/figs/previous_motif.gif"></A>   <BR>
+<B> Next:</B> <A NAME="tex2html52" HREF="node4.html">Example: deterministic diffusion in </A>
+<B>Up:</B> <A NAME="tex2html50" HREF="node2.html">Deterministic Brownian motion</A>
+<B> Previous:</B> <A NAME="tex2html44" HREF="node2.html">Deterministic Brownian motion</A>
+<P><ADDRESS>
+<I>Vadim Biktashev <BR>
+Tue Nov 25 16:48:21 GMT 1997</I>
+</ADDRESS>
+</BODY>
+</HTML>

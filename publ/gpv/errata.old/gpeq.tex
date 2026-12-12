@@ -1,0 +1,353 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage{a4wide}
+\usepackage{color}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Corrected on 1997/04/29,
+% to bring into correspondence with actual gpcell code
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%%%%
+%  NOTATIONS   %
+%%%%%%%%%%%%%%%%
+
+% INDEXED VARIABLES
+
+% Concentrations
+\newcommand{\K}{[{\rm K}^{+}]}
+\newcommand{\Ko}{\K_{\rm o}}
+\newcommand{\Ki}{\K_{\rm i}}
+\newcommand{\Na}{[{\rm Na}^{+}]}
+\newcommand{\Nao}{\Na_{\rm o}}
+\newcommand{\Nai}{\Na_{\rm i}}
+\newcommand{\Ca}{[{\rm Ca}^{2+}]}
+\newcommand{\Cao}{{\Ca}_{\rm o}}  	
+\newcommand{\Cai}{{\Ca}_{\rm i}}
+\newcommand{\Caup}{{\Ca}_{\rm up}}
+\newcommand{\Carel}{{\Ca}_{\rm rel}}
+\newcommand{\Catrop}{{\Ca}_{\rm trop}}
+\newcommand{\Cacalmod}{{\Ca}_{\rm calmod}}
+
+% Currents
+\newcommand{\IbCa}{I_{\rm bCa}}
+\newcommand{\IbK}{I_{\rm bK}}
+\newcommand{\IbNa}{I_{\rm bNa}}
+\newcommand{\IK}{I_{\rm K}}
+\newcommand{\IKi}{I_{\rm K1}}
+\newcommand{\IKx}{I_{\rm Kmax}}
+\newcommand{\INa}{I_{\rm Na}}
+\newcommand{\INaK}{I_{\rm NaK}}
+\newcommand{\INaKx}{I_{\rm NaKmax}}
+\newcommand{\INaCa}{I_{\rm NaCa}}
+\newcommand{\IsiCa}{I_{\rm siCa}}
+\newcommand{\IsiK}{I_{\rm siK}}
+\newcommand{\IsiNa}{I_{\rm siNa}}
+\newcommand{\Iup}{I_{\rm up}}
+\newcommand{\Irel}{I_{\rm rel}}
+\newcommand{\Itr}{I_{\rm tr}}
+\newcommand{\Ito}{I_{\rm to}}
+
+% Others
+%\newcommand{\Cm}{C_{\rm m}}
+\newcommand{\Cm}{C}
+\newcommand{\GbCa}{G_{\rm bCa}}
+\newcommand{\GbK}{G_{\rm bK}}
+\newcommand{\GbNa}{G_{\rm bNa}}
+\newcommand{\GKi}{G_{\rm K1}}
+\newcommand{\GNa}{G_{\rm Na}}
+\newcommand{\Gto}{G_{\rm to}}
+\newcommand{\ECa}{E_{\rm Ca}}
+\newcommand{\EK}{E_{\rm K}}
+\newcommand{\Emh}{E_{\rm mh}}
+\newcommand{\ENa}{E_{\rm Na}}
+\newcommand{\fact}{f_{\rm act}}
+\newcommand{\fprod}{f_{\rm prod}}
+\newcommand{\kmCa}{k_{\rm mCa}}
+\newcommand{\kmCad}{k_{\rm mCa2}}
+\newcommand{\kmK}{k_{\rm mK}}
+\newcommand{\kmKi}{k_{\rm mK1}}
+\newcommand{\kmNa}{k_{\rm mNa}}
+\newcommand{\kNaCa}{k_{\rm NaCa}}
+\newcommand{\kcyca}{k_{\rm cyca}}
+\newcommand{\ksrca}{k_{\rm srca}}
+\newcommand{\kxcs}{k_{\rm xcs}}
+\newcommand{\PCa}{P_{\rm Ca}}
+\newcommand{\PCaK}{P_{\rm CaK}}
+\newcommand{\PCaNa}{P_{\rm CaNa}}
+\newcommand{\Vsh}{V_{\rm shift}}
+\newcommand{\Vi}{V_{\rm i}}
+\newcommand{\Vcell}{V_{\rm cell}}
+\newcommand{\Vsrup}{V_{\rm SRup}}
+\newcommand{\Vrel}{V_{\rm rel}}
+\newcommand{\Vup}{V_{\rm up}}
+\newcommand{\Vecs}{V_{\rm ecs}}
+\newcommand{\Mtrop}{M_{\rm trop}}
+\newcommand{\Ctrop}{C_{\rm trop}}
+\newcommand{\dNaCa}{d_{\rm NaCa}}
+\newcommand{\tIsiCa}{\theta(\IsiCa)}
+
+% UNITS
+
+\newcommand{\Kel}{^{\circ}{\rm K}}
+\newcommand{\uS}{\mu{\rm S}}
+\newcommand{\uF}{\mu{\rm F}}
+\newcommand{\um}{\mu{\rm m}}
+\newcommand{\uL}{\mu{\rm l}}
+\newcommand{\nA}{\rm nA}
+\newcommand{\mV}{\rm mV}
+\newcommand{\mM}{\rm mM}
+\newcommand{\nAmM}{\nA / \mM}
+\newcommand{\mol}{\rm mol}
+\newcommand{\Coul}{\rm C}
+\newcommand{\mJ}{\rm mJ}
+
+% Decimal exponent
+%\newcommand{\D}[1]{(10)^{#1}}
+\newcommand{\D}[1]{\cdot 10^{#1}}
+
+% Euler exponent
+%\newcommand\Exp[1]{\exp\left[#1\right]}
+
+% d/dt
+\newcommand{\ddt}{\frac{{\rm d}}{{\rm d}t}}
+
+% Corrections
+%\newcommand{\CtoTEX}[1]{#1}				% mistakes made in translating C to TeX and then corrected
+%\newcommand{\CtoTEX}[1]{{\color{red}{#1}}} 		% mistakes made in translating C to TeX and then corrected
+\newcommand{\CtoTEX}[1]{\colorbox{yellow}{\ensuremath{#1}}}	 	% mistakes made in translating C to TeX and then corrected
+%\newcommand{\TEXtoPAPER}[1]{#1}			% mistakes made by the publisher
+\newcommand{\TEXtoPAPER}[1]{{\colorbox{yellow}{\ensuremath{#1}}}}	% mistakes made by the publisher
+
+%%%%%%%%%%%%%%%%%%%%%%%%%
+% BEGINNING OF THE TEXT %
+%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{document}
+
+\title{Errata}
+\author{}\date{}\maketitle{}
+
+V.N. Biktashev \& A.V. Holden ``Re-entrant activity and its control by
+resonant drift in a two-dimensional model of isotropic homogeneous
+ventricular tissue'' {\it Proc Roy Soc London B}{\bf 263}: 1373--1382,
+1996
+
+This is the list of equations we actually used in our numerics. Differences
+from the printed version are marked by colour.
+
+\appendix
+
+\section{Appendix. Equations of Excitability of a Single Guinea Pig Ventricular Cell}
+
+\subsection{Units}
+\begin{tabular}{lll}
+${\rm s}$&	second		&	time			\\
+$\um	$&	micrometer	&	space			\\
+$\uL	$&	microlitre	&	volume			\\
+$\mJ	$&	millijoule	&	energy			\\
+$\Coul	$&	coulomb		&	electric charge 	\\
+$\mV	$&	millivolt 	&	potential		\\
+$\nA	$&	nanoampere	&	current			\\
+$\Kel	$&	kelvin		&	temperature		\\
+$\uS	$&	microsiemen	& 	conductance		\\
+$\uF	$&	microfarad	& 	capacitance		\\
+$\mol	$&	mole		&	amount of substance	\\
+$\mM	$&	mole per litre	&	concentration		
+\label{units}
+\end{tabular}
+
+\subsection{Independent Dynamic Variables}
+
+\begin{itemize}
+\item $V$ - transmembrane voltage, \mV 
+
+\item $m$, $h$, $d$, $x$, $f$, $q$, $r$, $\fact$, $\fprod$ - gating
+variables, 0 \dots 1
+
+\item $\Nai$, $\Ki$, $\Cai$ - intracellular ion concentrations, \mM
+
+\item $\Caup$, $\Carel$, $\Cacalmod$, $\Catrop$ - intracellular partial $\Ca$ 
+concentrations, \mM
+\end{itemize}
+
+\subsection{Differential equations}
+
+\begin{eqnarray*}
+\dot{V} &=& \frac{-1}{\Cm }(\IK  +\IKi +\Ito +
+\IsiK +\IbK +\INaK +\INa +\IbNa + 				\nonumber\\
+& & \IsiNa +\INaCa +\IsiCa +\IbCa )				\label{dV}\\
+%
+\dot{m} &=& \frac{200(V+41)}{1-\exp\left[{-0.1(V+41)}\right]} (1 - m) -
+8000 \exp\left[{-0.056(V+66)}\right] m				\label{dm}\\
+%
+\dot{h} &=& 20\exp\left[{-0.125(V+75)}\right] (1 - h) -
+\frac{2000}{1+320\exp\left[{-0.1(V+75)}\right]} h		\label{dh}\\
+%
+\dot{d} &=& \frac{90(V+19)}{1-\exp\left[{-(V+19)/4}\right]} (1 - d) -
+\frac{36(V+19)}{\exp\left[{(V+19)/10}\right] - 1} d		\label{dd}\\
+%
+\dot{x} &=& \frac{0.5 \exp\left[{0.0826(V+50)}\right]}{1 + \exp\left[{0.057(V+50)}\right]} (1 - x) -
+\frac{1.3 \exp\left[{-0.06(V+20)}\right]}{1 + \exp\left[{-0.04(V+20)}\right]} x
+								\label{dx}\\
+%
+\dot{f} &=& \frac{3.125 (V+34)}{\exp\left[{(V+34)/4}\right] - 1} (1 - f) -
+\frac{25}{1 + \exp\left[{-(V+34)/4}\right]} f			\label{df}\\
+%
+\dot{q} &=& 333 (\frac{1}{1+\exp\left[{-(V+4)/5}\right]} -  q )	\label{dq}\\
+%
+\dot{r} &=& 0.033\exp\left[{-V/17}\right](1 - r) -
+\frac{33}{1 + \exp\left[{-(V+10)/8}\right]} r			\label{dr}\\
+\end{eqnarray*}
+
+\begin{eqnarray*}
+\dot{\Nai} &=& \frac{-1}{\Vi  F}(
+\INa  + \IbNa  \frac{\Nao}{140} + 3 \INaK  +
+3 \INaCa  + \IsiNa )						\label{dNai}\\
+%
+\dot{\Ki} &=& \frac{-1}{\Vi  F}(
+\IK  + \IKi  + \IsiK  + \IbK  + \Ito  - 2 \INaK )		\label{dKi}\\
+%
+\dot{\Cai} &=& \frac{-1}{2\Vi F}
+(\IsiCa  + \IbCa  - 2 \INaCa )
+-\Iup  + \Irel \frac{\Vsrup \Vrel }{\Vi \Vup } 			\nonumber\\
+& & - \TEXtoPAPER{\ddt}\Cacalmod - \TEXtoPAPER{\ddt}\Catrop	\label{dCai}\\
+\end{eqnarray*}
+
+\begin{eqnarray*}
+\dot{\Caup} &=& \frac{\Vi }{\Vsrup }\Iup  - \Itr 		\label{dCaup}\\
+%
+\dot{\Carel} &=& \frac{\Vup }{\Vrel }\Itr  - \Irel 		\label{dCarel}\\
+%
+\dot{\Cacalmod } &=& 10^5 (\Mtrop -\Cacalmod ) \Cai  - 50 \Cacalmod
+								\label{dCacmd}\\
+%
+\dot\Catrop  &=&  10^5 (\Ctrop -\Catrop) \TEXtoPAPER{\Cai}  - 200 \Catrop
+								\label{dCatrop}\\
+\end{eqnarray*}
+
+\begin{eqnarray*}
+\dot{\fact } &=& (1 - \fact  - \fprod )
+(500(\frac{\Cai }{\Cai +\kmCa\CtoTEX{\tIsiCa}})^2) 		\nonumber \\
+& & - \fact (500(\frac{\Cai }{\Cai +\kmCa\CtoTEX{\tIsiCa} })^2 + 60)
+								\label{dfact}\\
+%
+\dot{\fprod } &=& \fact  (500(\frac{\Cai }{\Cai +\kmCa\CtoTEX{\tIsiCa} })^2 + 60)
+- \fprod
+								\label{dfprod}\\
+\end{eqnarray*}
+
+
+where
+
+\begin{eqnarray*}
+\colorbox{yellow}{$
+    \tIsiCa =\left\{\begin{array}{ll}
+	    1   & \mbox{if $\IsiCa > -0.5$}\\
+	    0.1 & \mbox{otherwise}
+    \end{array}\right.%}
+$}
+							\label{tIsiCa}
+\end{eqnarray*}
+
+
+\subsection{Dependent Quantities - Functions of Dynamic Variables}
+
+\subsubsection{Channel Transmembrane Currents}
+
+\begin{eqnarray*}
+\IK    &=& \frac{x \IKx }{140} (\Ki - \Ko \exp\left[{\frac{-V}{RT/F}}\right])
+							\label{EHN-IK}\\
+%
+\IKi   &=& \GKi \frac{\Ko}{\Ko + \kmKi }
+	   (\frac{V - \EK }{1 + \exp\left[{\frac{V-\EK +10-\Vsh }{RT/2F}}\right]})
+							\label{EHN-Ik1}\\
+%
+\Ito   &=&  \Gto  (V - \EK ) q r			\label{EHN-Ito}\\
+%
+\IbK   &=& \GbK (V - \EK ) 				\label{EHN-Ibk}\\
+%
+\INa   &=&  \GNa  (V - \Emh ) m^3 h 			\label{EHN-Ina}\\
+%
+\IbNa  &=&  \GbNa (V - \ENa ) 				\label{EHN-Ibna}\\
+%
+\IsiCa &=&  4 \PCa d f
+	    \frac{\frac{V-50}{RT/F}}{1 - \exp\left[{\frac{-(V-50)}{RT/2F}}\right]}
+	    [ \Cai  \exp\left[{\frac{50}{RT/2F}}\right] - \Cao \exp\left[{\frac{-(V-50)}{RT/2F}}\right] ]
+							\label{EHN-Isica}\\
+%
+\IsiK  &=& \PCaK \PCa d f
+	   \frac{\frac{V-50}{RT/F}}{1 - \exp\left[{\frac{-(V-50)}{RT/F}}\right]} \nonumber \\
+       & & [\Ki \exp\left[{\frac{50}{RT/F}}\right] - \Ko \exp\left[{\frac{-(V-50)}{RT/F}}\right] ]
+							\label{EHN-Isik}\\
+%
+\IsiNa &=& \PCaNa \PCa d f
+	   \frac{\frac{V-50}{RT/F}}{1 - \exp\left[{\frac{-(V-50)}{RT/F}}\right]} \nonumber \\
+       & & [\Nai  \exp\left[{\frac{50}{RT/F}}\right] - \Nao \exp\left[{\frac{-(V-50)}{RT/F}}\right] ]
+							\label{EHN-Isina} \\
+%
+\IbCa  &=& \GbCa (V - \ECa ) 				\label{EHN-Ibca} \\
+%
+\end{eqnarray*}
+
+\subsubsection{Pump/Exchanger Transmembrane Currents}
+
+\begin{eqnarray*}
+%
+\INaK  &=& \INaKx \frac{\Ko}{\Ko + \kmK } \frac{\Nai }{\Nai  + \kmNa }
+							\label{EHN-Inak}\\
+%
+\INaCa &=& \kNaCa \frac{\exp\left[{\gamma\frac{V}{RT/F}}\right] {\Nai}^3\Cao
+	   - \TEXtoPAPER{\exp\left[{-(1-\gamma)\frac{V}{RT/F}}\right]} \Nao^3\Cai }
+	   {1 + \dNaCa (\Cai {\Nao}^3 + \Cao {\Nai}^3)},
+							\label{EHN-INaCa}\\
+\end{eqnarray*}
+
+\subsubsection{$\Ca$ Sequestration Flows}
+
+\begin{eqnarray*}
+\Iup   &=& \frac{\CtoTEX{0.4}\Cai - \CtoTEX{0.03}\Caup \frac{\kcyca \kxcs }{\ksrca }}
+	   {\Cai + \Caup\frac{\kcyca \kxcs}{\ksrca}+ \kcyca \kxcs + \kcyca}
+							\label{EHN-Iup}\\
+%
+\Itr   &=& 50 (\Caup - \Carel ) 			\label{EHN-Itr}\\
+%
+\Irel   &=& (\frac{\fact}{\fact +0.25})^2 \kmCad \Carel \label{EHN-Irel}\\
+\end{eqnarray*}
+
+\subsubsection{Reversal potentials}
+
+\begin{eqnarray*}
+\ENa    &=&  \frac{RT}{F} \log(\frac{\Nao}{\Nai }) \\
+\EK     &=&  \frac{RT}{F} \log(\frac{\Ko}{\Ki}) \\
+\ECa    &=&  \frac{RT}{2F}\log(\frac{\Cao}{\Cai } ) \\
+\Emh    &=&  \frac{RT}{F} \log(\frac{\Nao + 0.12\Ko}{\Nai+0.12\Ki})
+\end{eqnarray*}
+
+\newpage
+\subsection{Standard Parameter Values}
+
+\begin{tabular}{|lr|lr|}
+\hline
+$\Cm	$&$ 200\D{-6}	\uF	$&$ \kNaCa	$&$ 5\D{-4} nA	$\\
+$\IKx	$&$ 1.0 	\nA	$&$ \dNaCa   	$&$ 0.0 	$\\
+$\kmKi	$&$ 10 		\mM	$&$ \gamma	$&$ \frac{1}{2}	$\\
+$\kmK	$&$ 1 		\mM	$&$ \kcyca	$&$ 3\D{-4} \mM	$\\
+$\kmNa	$&$ 40 		\mM	$&$ \kxcs	$&$ 0.4 \mM	$\\
+$\kmCa  $&$ \CtoTEX{5}\D{-4}\mM	$&$ \ksrca	$&$ 0.5 \mM	$\\
+$\Vsh   $&$ 20.0 	\mV    	$&$ F       	$&$ 96485 \Coul/\mol $\\
+$\INaKx	$&$ 0.7 	\nA	$&$ R		$&$ 8314.41 \mJ/(\mol \Kel) $\\
+$\GNa	$&$ 2.5 	\uS	$&$ T       	$&$ 310 \Kel	$\\
+$\Gto	$&$ 0.005 	\uS	$&$ \Vecs	$&$ 0.4   	$\\
+$\GbK	$&$ 0.0006 	\uS	$&$ radius  	$&$ 15 \um	$\\
+$\GKi	$&$ 1.0 	\uS	$&$ length  	$&$ 80 \um	$\\
+$\GbNa	$&$ \TEXtoPAPER{0.0006}\uS$&$ \Vcell	$&$ \pi\ radius^2 length \D{-9}, \uL $\\
+$\GbCa	$&$ 0.00025 	\uS	$&$ \Vi		$&$ (1-\Vecs-\Vup-\Vrel)\Vcell, \uL$\\
+$\PCa	$&$ 0.25 	\nAmM	$&$ \Vup	$&$ 0.01	$\\
+$\PCaK	$&$ 0.002		$&$ \Vrel	$&$ 0.1		$\\
+$\PCaNa	$&$ 0.002		$&$ \Vsrup	$&$ \Vcell \Vup \uL $\\
+$\Cao	$&$ 2 		\mM	$&$ \kmCad	$&$ \CtoTEX{250} \nAmM $\\
+$\Ko 	$&$ 4 		\mM	$&$ \Mtrop	$&$ 0.02 \mM	$\\
+$\Nao	$&$ 140 	\mM	$&$ \Ctrop	$&$ 0.05 \mM	$\\
+\hline
+\end{tabular}
+
+\end{document}

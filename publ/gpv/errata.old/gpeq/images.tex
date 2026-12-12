@@ -1,0 +1,507 @@
+\batchmode
+\documentclass[12pt,a4paper]{article}
+\makeatletter
+\usepackage{a4wide}
+\usepackage{color}
+
+
+
+
+
+
+
+
+
+
+
+  	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	 		
+
+\newcommand {\K}{[{\rm K}^{+}]}
+
+\newcommand {\Ko}{\K_{\rm o}}
+
+\newcommand {\Ki}{\K_{\rm i}}
+
+\newcommand {\Na}{[{\rm Na}^{+}]}
+
+\newcommand {\Nao}{\Na_{\rm o}}
+
+\newcommand {\Nai}{\Na_{\rm i}}
+
+\newcommand {\Ca}{[{\rm Ca}^{2+}]}
+
+\newcommand {\Cao}{{\Ca}_{\rm o}}
+
+\newcommand {\Cai}{{\Ca}_{\rm i}}
+
+\newcommand {\Caup}{{\Ca}_{\rm up}}
+
+\newcommand {\Carel}{{\Ca}_{\rm rel}}
+
+\newcommand {\Catrop}{{\Ca}_{\rm trop}}
+
+\newcommand {\Cacalmod}{{\Ca}_{\rm calmod}}
+
+\newcommand {\IbCa}{I_{\rm bCa}}
+
+\newcommand {\IbK}{I_{\rm bK}}
+
+\newcommand {\IbNa}{I_{\rm bNa}}
+
+\newcommand {\IK}{I_{\rm K}}
+
+\newcommand {\IKi}{I_{\rm K1}}
+
+\newcommand {\IKx}{I_{\rm Kmax}}
+
+\newcommand {\INa}{I_{\rm Na}}
+
+\newcommand {\INaK}{I_{\rm NaK}}
+
+\newcommand {\INaKx}{I_{\rm NaKmax}}
+
+\newcommand {\INaCa}{I_{\rm NaCa}}
+
+\newcommand {\IsiCa}{I_{\rm siCa}}
+
+\newcommand {\IsiK}{I_{\rm siK}}
+
+\newcommand {\IsiNa}{I_{\rm siNa}}
+
+\newcommand {\Iup}{I_{\rm up}}
+
+\newcommand {\Irel}{I_{\rm rel}}
+
+\newcommand {\Itr}{I_{\rm tr}}
+
+\newcommand {\Ito}{I_{\rm to}}
+
+\newcommand {\Cm}{C}
+
+\newcommand {\GbCa}{G_{\rm bCa}}
+
+\newcommand {\GbK}{G_{\rm bK}}
+
+\newcommand {\GbNa}{G_{\rm bNa}}
+
+\newcommand {\GKi}{G_{\rm K1}}
+
+\newcommand {\GNa}{G_{\rm Na}}
+
+\newcommand {\Gto}{G_{\rm to}}
+
+\newcommand {\ECa}{E_{\rm Ca}}
+
+\newcommand {\EK}{E_{\rm K}}
+
+\newcommand {\Emh}{E_{\rm mh}}
+
+\newcommand {\ENa}{E_{\rm Na}}
+
+\newcommand {\fact}{f_{\rm act}}
+
+\newcommand {\fprod}{f_{\rm prod}}
+
+\newcommand {\kmCa}{k_{\rm mCa}}
+
+\newcommand {\kmCad}{k_{\rm mCa2}}
+
+\newcommand {\kmK}{k_{\rm mK}}
+
+\newcommand {\kmKi}{k_{\rm mK1}}
+
+\newcommand {\kmNa}{k_{\rm mNa}}
+
+\newcommand {\kNaCa}{k_{\rm NaCa}}
+
+\newcommand {\kcyca}{k_{\rm cyca}}
+
+\newcommand {\ksrca}{k_{\rm srca}}
+
+\newcommand {\kxcs}{k_{\rm xcs}}
+
+\newcommand {\PCa}{P_{\rm Ca}}
+
+\newcommand {\PCaK}{P_{\rm CaK}}
+
+\newcommand {\PCaNa}{P_{\rm CaNa}}
+
+\newcommand {\Vsh}{V_{\rm shift}}
+
+\newcommand {\Vi}{V_{\rm i}}
+
+\newcommand {\Vcell}{V_{\rm cell}}
+
+\newcommand {\Vsrup}{V_{\rm SRup}}
+
+\newcommand {\Vrel}{V_{\rm rel}}
+
+\newcommand {\Vup}{V_{\rm up}}
+
+\newcommand {\Vecs}{V_{\rm ecs}}
+
+\newcommand {\Mtrop}{M_{\rm trop}}
+
+\newcommand {\Ctrop}{C_{\rm trop}}
+
+\newcommand {\dNaCa}{d_{\rm NaCa}}
+
+\newcommand {\tIsiCa}{\theta(\IsiCa)}
+
+\newcommand {\Kel}{^{\circ}{\rm K}}
+
+\newcommand {\uS}{\mu{\rm S}}
+
+\newcommand {\uF}{\mu{\rm F}}
+
+\newcommand {\um}{\mu{\rm m}}
+
+\newcommand {\uL}{\mu{\rm l}}
+
+\newcommand {\nA}{\rm nA}
+
+\newcommand {\mV}{\rm mV}
+
+\newcommand {\mM}{\rm mM}
+
+\newcommand {\nAmM}{\nA / \mM}
+
+\newcommand {\mol}{\rm mol}
+
+\newcommand {\Coul}{\rm C}
+
+\newcommand {\mJ}{\rm mJ}
+
+\newcommand {\D}[1]{\cdot 10^{#1}}
+
+\newcommand {\ddt}{\frac{{\rm d}}{{\rm d}t}}
+
+\newcommand {\CtoTEX}[1]{\colorbox{yellow}{\ensuremath{#1}}}
+
+\newcommand {\TEXtoPAPER}[1]{{\colorbox{yellow}{\ensuremath{#1}}}}
+
+\makeatother
+\newenvironment{tex2html_wrap}{}{}
+\newwrite\lthtmlwrite
+\def\lthtmltypeout#1{{\let\protect\string\immediate\write\lthtmlwrite{#1}}}%
+\newbox\sizebox
+\begin{document}
+\pagestyle{empty}
+\appendix
+\stepcounter{section}
+\stepcounter{subsection}
+{\newpage
+\clearpage
+\samepage \begin{tabular}{lll}
+${\rm s}$&	second		&	time			\\ 
+$\mu{\rm m}	$&	micrometer	&	space			\\ 
+$\mu{\rm l}	$&	microlitre	&	volume			\\ 
+$\rm mJ	$&	millijoule	&	energy			\\ 
+$\rm C	$&	coulomb		&	electric charge 	\\ 
+$\rm mV	$&	millivolt 	&	potential		\\ 
+$\rm nA	$&	nanoampere	&	current			\\ 
+$^{\circ}{\rm K}	$&	kelvin		&	temperature		\\ 
+$\mu{\rm S}	$&	microsiemen	& 	conductance		\\ 
+$\mu{\rm F}	$&	microfarad	& 	capacitance		\\ 
+$\rm mol	$&	mole		&	amount of substance	\\ 
+$\rm mM	$&	mole per litre	&	concentration		
+\label{units}
+\end{tabular}
+}
+
+\stepcounter{subsection}
+{\newpage
+\clearpage
+\samepage \setbox\sizebox=\hbox{$f_{\rm act}$}\lthtmltypeout{latex2htmlSize :tex2html_wrap_inline998: \the\ht\sizebox::\the\dp\sizebox.}\box\sizebox
+}
+
+{\newpage
+\clearpage
+\samepage \setbox\sizebox=\hbox{$f_{\rm prod}$}\lthtmltypeout{latex2htmlSize :tex2html_wrap_inline1000: \the\ht\sizebox::\the\dp\sizebox.}\box\sizebox
+}
+
+{\newpage
+\clearpage
+\samepage \setbox\sizebox=\hbox{$\Na_{\rm i}$}\lthtmltypeout{latex2htmlSize :tex2html_wrap_inline1002: \the\ht\sizebox::\the\dp\sizebox.}\box\sizebox
+}
+
+{\newpage
+\clearpage
+\samepage \setbox\sizebox=\hbox{$\K_{\rm i}$}\lthtmltypeout{latex2htmlSize :tex2html_wrap_inline1004: \the\ht\sizebox::\the\dp\sizebox.}\box\sizebox
+}
+
+{\newpage
+\clearpage
+\samepage \setbox\sizebox=\hbox{${[{\rm Ca}^{2+}] }_{\rm i}$}\lthtmltypeout{latex2htmlSize :tex2html_wrap_inline1006: \the\ht\sizebox::\the\dp\sizebox.}\box\sizebox
+}
+
+{\newpage
+\clearpage
+\samepage \setbox\sizebox=\hbox{${[{\rm Ca}^{2+}] }_{\rm up}$}\lthtmltypeout{latex2htmlSize :tex2html_wrap_inline1008: \the\ht\sizebox::\the\dp\sizebox.}\box\sizebox
+}
+
+{\newpage
+\clearpage
+\samepage \setbox\sizebox=\hbox{${[{\rm Ca}^{2+}] }_{\rm rel}$}\lthtmltypeout{latex2htmlSize :tex2html_wrap_inline1010: \the\ht\sizebox::\the\dp\sizebox.}\box\sizebox
+}
+
+{\newpage
+\clearpage
+\samepage \setbox\sizebox=\hbox{${[{\rm Ca}^{2+}] }_{\rm calmod}$}\lthtmltypeout{latex2htmlSize :tex2html_wrap_inline1012: \the\ht\sizebox::\the\dp\sizebox.}\box\sizebox
+}
+
+{\newpage
+\clearpage
+\samepage \setbox\sizebox=\hbox{${[{\rm Ca}^{2+}] }_{\rm trop}$}\lthtmltypeout{latex2htmlSize :tex2html_wrap_inline1014: \the\ht\sizebox::\the\dp\sizebox.}\box\sizebox
+}
+
+{\newpage
+\clearpage
+\samepage \setbox\sizebox=\hbox{$[{\rm Ca}^{2+}]$}\lthtmltypeout{latex2htmlSize :tex2html_wrap_inline1016: \the\ht\sizebox::\the\dp\sizebox.}\box\sizebox
+}
+
+\stepcounter{subsection}
+{\newpage
+\clearpage
+\samepage \begin{eqnarray*}\dot{V} &=& \frac{-1}{C }(I_{\rm K}  +I_{\rm K1} +I_{\rm to} +
+I_{\rm siK} +I_{\rm bK} +I_{\rm NaK} +I_{\rm Na} +I_{\rm bNa} + 				\nonumber\\ 
+& & I_{\rm siNa} +I_{\rm NaCa} +I_{\rm siCa} +I_{\rm bCa} )				\label{dV}\\ 
+\dot{m} &=& \frac{200(V+41)}{1-\exp\left[{-0.1(V+41)}\right]} (1 - m) -
+8000 \exp\left[{-0.056(V+66)}\right] m				\label{dm}\\ 
+\dot{h} &=& 20\exp\left[{-0.125(V+75)}\right] (1 - h) -
+\frac{2000}{1+320\exp\left[{-0.1(V+75)}\right]} h		\label{dh}\\ 
+\dot{d} &=& \frac{90(V+19)}{1-\exp\left[{-(V+19)/4}\right]} (1 - d) -
+\frac{36(V+19)}{\exp\left[{(V+19)/10}\right] - 1} d		\label{dd}\\ 
+\dot{x} &=& \frac{0.5 \exp\left[{0.0826(V+50)}\right]}{1 + \exp\left[{0.057(V+50)}\right]} (1 - x) -
+\frac{1.3 \exp\left[{-0.06(V+20)}\right]}{1 + \exp\left[{-0.04(V+20)}\right]} x
+								\label{dx}\\ 
+\dot{f} &=& \frac{3.125 (V+34)}{\exp\left[{(V+34)/4}\right] - 1} (1 - f) -
+\frac{25}{1 + \exp\left[{-(V+34)/4}\right]} f			\label{df}\\ 
+\dot{q} &=& 333 (\frac{1}{1+\exp\left[{-(V+4)/5}\right]} -  q )	\label{dq}\\ 
+\dot{r} &=& 0.033\exp\left[{-V/17}\right](1 - r) -
+\frac{33}{1 + \exp\left[{-(V+10)/8}\right]} r			\label{dr}\\ 
+\end{eqnarray*}
+}
+
+{\newpage
+\clearpage
+\samepage \begin{eqnarray*}\dot{\Na_{\rm i}} &=& \frac{-1}{V_{\rm i}  F}(
+I_{\rm Na}  + I_{\rm bNa}  \frac{\Na_{\rm o}}{140} + 3 I_{\rm NaK}  +
+3 I_{\rm NaCa}  + I_{\rm siNa} )						\label{dNai}\\ 
+\dot{\K_{\rm i}} &=& \frac{-1}{V_{\rm i}  F}(
+I_{\rm K}  + I_{\rm K1}  + I_{\rm siK}  + I_{\rm bK}  + I_{\rm to}  - 2 I_{\rm NaK} )		\label{dKi}\\ 
+\dot{{[{\rm Ca}^{2+}] }_{\rm i}} &=& \frac{-1}{2V_{\rm i} F}
+(I_{\rm siCa}  + I_{\rm bCa}  - 2 I_{\rm NaCa} )
+-I_{\rm up}  + I_{\rm rel} \frac{V_{\rm SRup} V_{\rm rel} }{V_{\rm i} V_{\rm up} } 			\nonumber\\ 
+& & - {\colorbox{yellow}{\ensuremath{\frac{{\rm d}}{{\rm d}t}}}}{[{\rm Ca}^{2+}] }_{\rm calmod} - {\colorbox{yellow}{\ensuremath{\frac{{\rm d}}{{\rm d}t}}}}{[{\rm Ca}^{2+}] }_{\rm trop}	\label{dCai}\\ 
+\end{eqnarray*}
+}
+
+{\newpage
+\clearpage
+\samepage \begin{eqnarray*}\dot{{[{\rm Ca}^{2+}] }_{\rm up}} &=& \frac{V_{\rm i} }{V_{\rm SRup} }I_{\rm up}  - I_{\rm tr} 		\label{dCaup}\\ 
+\dot{{[{\rm Ca}^{2+}] }_{\rm rel}} &=& \frac{V_{\rm up} }{V_{\rm rel} }I_{\rm tr}  - I_{\rm rel} 		\label{dCarel}\\ 
+\dot{{[{\rm Ca}^{2+}] }_{\rm calmod} } &=& 10^5 (M_{\rm trop} -{[{\rm Ca}^{2+}] }_{\rm calmod} ) {[{\rm Ca}^{2+}] }_{\rm i}  - 50 {[{\rm Ca}^{2+}] }_{\rm calmod}
+								\label{dCacmd}\\ 
+\dot{[{\rm Ca}^{2+}] }_{\rm trop}  &=&  10^5 (C_{\rm trop} -{[{\rm Ca}^{2+}] }_{\rm trop}) {\colorbox{yellow}{\ensuremath{{[{\rm Ca}^{2+}] }_{\rm i}}}}  - 200 {[{\rm Ca}^{2+}] }_{\rm trop}
+								\label{dCatrop}\\ 
+\end{eqnarray*}
+}
+
+{\newpage
+\clearpage
+\samepage \begin{eqnarray*}\dot{f_{\rm act} } &=& (1 - f_{\rm act}  - f_{\rm prod} )
+(500(\frac{{[{\rm Ca}^{2+}] }_{\rm i} }{{[{\rm Ca}^{2+}] }_{\rm i} +k_{\rm mCa}\CtoTEX {\theta(I_{\rm siCa} )}})^2) 		\nonumber \\ 
+& & - f_{\rm act} (500(\frac{{[{\rm Ca}^{2+}] }_{\rm i} }{{[{\rm Ca}^{2+}] }_{\rm i} +k_{\rm mCa}\CtoTEX {\theta(I_{\rm siCa} )} })^2 + 60)
+								\label{dfact}\\ 
+\dot{f_{\rm prod} } &=& f_{\rm act}  (500(\frac{{[{\rm Ca}^{2+}] }_{\rm i} }{{[{\rm Ca}^{2+}] }_{\rm i} +k_{\rm mCa}\CtoTEX {\theta(I_{\rm siCa} )} })^2 + 60)
+- f_{\rm prod}
+								\label{dfprod}\\ 
+\end{eqnarray*}
+}
+
+{\newpage
+\clearpage
+\samepage \begin{eqnarray*}\colorbox{yellow}{$
+    \theta(I_{\rm siCa} ) =\left\{\begin{array}{ll}
+	    1   & \mbox{if $I_{\rm siCa} > -0.5$}\\ 
+	    0.1 & \mbox{otherwise}
+    \end{array}\right.$}
+							\label{tIsiCa}
+\end{eqnarray*}
+}
+
+\stepcounter{subsection}
+\stepcounter{subsubsection}
+{\newpage
+\clearpage
+\samepage \begin{eqnarray*}I_{\rm K}    &=& \frac{x I_{\rm Kmax} }{140} (\K_{\rm i} - \K_{\rm o} \exp\left[{\frac{-V}{RT/F}}\right])
+							\label{EHN-IK}\\ 
+I_{\rm K1}   &=& G_{\rm K1} \frac{\K_{\rm o}}{\K_{\rm o} + k_{\rm mK1} }
+	   (\frac{V - E_{\rm K} }{1 + \exp\left[{\frac{V-E_{\rm K} +10-V_{\rm shift} }{RT/2F}}\right]})
+							\label{EHN-Ik1}\\ 
+I_{\rm to}   &=&  G_{\rm to}  (V - E_{\rm K} ) q r			\label{EHN-Ito}\\ 
+I_{\rm bK}   &=& G_{\rm bK} (V - E_{\rm K} ) 				\label{EHN-Ibk}\\ 
+I_{\rm Na}   &=&  G_{\rm Na}  (V - E_{\rm mh} ) m^3 h 			\label{EHN-Ina}\\ 
+I_{\rm bNa}  &=&  G_{\rm bNa} (V - E_{\rm Na} ) 				\label{EHN-Ibna}\\ 
+I_{\rm siCa} &=&  4 P_{\rm Ca} d f
+	    \frac{\frac{V-50}{RT/F}}{1 - \exp\left[{\frac{-(V-50)}{RT/2F}}\right]}
+	    [ {[{\rm Ca}^{2+}] }_{\rm i}  \exp\left[{\frac{50}{RT/2F}}\right] - {[{\rm Ca}^{2+}] }_{\rm o} \exp\left[{\frac{-(V-50)}{RT/2F}}\right] ]
+							\label{EHN-Isica}\\ 
+I_{\rm siK}  &=& P_{\rm CaK} P_{\rm Ca} d f
+	   \frac{\frac{V-50}{RT/F}}{1 - \exp\left[{\frac{-(V-50)}{RT/F}}\right]} \nonumber \\ 
+       & & [\K_{\rm i} \exp\left[{\frac{50}{RT/F}}\right] - \K_{\rm o} \exp\left[{\frac{-(V-50)}{RT/F}}\right] ]
+							\label{EHN-Isik}\\ 
+I_{\rm siNa} &=& P_{\rm CaNa} P_{\rm Ca} d f
+	   \frac{\frac{V-50}{RT/F}}{1 - \exp\left[{\frac{-(V-50)}{RT/F}}\right]} \nonumber \\ 
+       & & [\Na_{\rm i}  \exp\left[{\frac{50}{RT/F}}\right] - \Na_{\rm o} \exp\left[{\frac{-(V-50)}{RT/F}}\right] ]
+							\label{EHN-Isina} \\ 
+I_{\rm bCa}  &=& G_{\rm bCa} (V - E_{\rm Ca} ) 				\label{EHN-Ibca} \\ 
+\end{eqnarray*}
+}
+
+\stepcounter{subsubsection}
+{\newpage
+\clearpage
+\samepage \begin{eqnarray*}I_{\rm NaK}  &=& I_{\rm NaKmax} \frac{\K_{\rm o}}{\K_{\rm o} + k_{\rm mK} } \frac{\Na_{\rm i} }{\Na_{\rm i}  + k_{\rm mNa} }
+							\label{EHN-Inak}\\ 
+I_{\rm NaCa} &=& k_{\rm NaCa} \frac{\exp\left[{\gamma\frac{V}{RT/F}}\right] {\Na_{\rm i}}^3{[{\rm Ca}^{2+}] }_{\rm o}
+	   - {\colorbox{yellow}{\ensuremath{\exp\left[{-(1-\gamma)\frac{V}{RT/F}}\right]}}} \Nao^3{[{\rm Ca}^{2+}] }_{\rm i} }
+	   {1 + d_{\rm NaCa} ({[{\rm Ca}^{2+}] }_{\rm i} {\Na_{\rm o}}^3 + {[{\rm Ca}^{2+}] }_{\rm o} {\Na_{\rm i}}^3)},
+							\label{EHN-INaCa}\\ 
+\end{eqnarray*}
+}
+
+\stepcounter{subsubsection}
+{\newpage
+\clearpage
+\samepage \begin{eqnarray*}I_{\rm up}   &=& \frac{\colorbox{yellow}{\ensuremath{0.4}}{[{\rm Ca}^{2+}] }_{\rm i} - \colorbox{yellow}{\ensuremath{0.03}}{[{\rm Ca}^{2+}] }_{\rm up} \frac{k_{\rm cyca} k_{\rm xcs} }{k_{\rm srca} }}
+	   {{[{\rm Ca}^{2+}] }_{\rm i} + {[{\rm Ca}^{2+}] }_{\rm up}\frac{k_{\rm cyca} k_{\rm xcs}}{k_{\rm srca}}+ k_{\rm cyca} k_{\rm xcs} + k_{\rm cyca}}
+							\label{EHN-Iup}\\ 
+I_{\rm tr}   &=& 50 ({[{\rm Ca}^{2+}] }_{\rm up} - {[{\rm Ca}^{2+}] }_{\rm rel} ) 			\label{EHN-Itr}\\ 
+I_{\rm rel}   &=& (\frac{f_{\rm act}}{f_{\rm act} +0.25})^2 k_{\rm mCa2} {[{\rm Ca}^{2+}] }_{\rm rel} \label{EHN-Irel}\\ 
+\end{eqnarray*}
+}
+
+\stepcounter{subsubsection}
+{\newpage
+\clearpage
+\samepage \begin{eqnarray*}E_{\rm Na}    &=&  \frac{RT}{F} \log(\frac{\Na_{\rm o}}{\Na_{\rm i} }) \\ 
+E_{\rm K}     &=&  \frac{RT}{F} \log(\frac{\K_{\rm o}}{\K_{\rm i}}) \\ 
+E_{\rm Ca}    &=&  \frac{RT}{2F}\log(\frac{{[{\rm Ca}^{2+}] }_{\rm o}}{{[{\rm Ca}^{2+}] }_{\rm i} } ) \\ 
+E_{\rm mh}    &=&  \frac{RT}{F} \log(\frac{\Na_{\rm o} + 0.12\K_{\rm o}}{\Nai+0.12\K_{\rm i}})
+\end{eqnarray*}
+}
+
+\stepcounter{subsection}
+{\newpage
+\clearpage
+\samepage \begin{tabular}{|lr|lr|}
+\hline
+$C	$&$ 200\cdot 10^{-6}	\mu{\rm F}	$&$ k_{\rm NaCa}	$&$ 5\cdot 10^{-4} nA	$\\ 
+$I_{\rm Kmax}	$&$ 1.0 	\rm nA	$&$ d_{\rm NaCa}   	$&$ 0.0 	$\\ 
+$k_{\rm mK1}	$&$ 10 		\rm mM	$&$ \gamma	$&$ \frac{1}{2}	$\\ 
+$k_{\rm mK}	$&$ 1 		\rm mM	$&$ k_{\rm cyca}	$&$ 3\cdot 10^{-4} \rm mM	$\\ 
+$k_{\rm mNa}	$&$ 40 		\rm mM	$&$ k_{\rm xcs}	$&$ 0.4 \rm mM	$\\ 
+$k_{\rm mCa}    $&$ \colorbox{yellow}{\ensuremath{5}}\cdot 10^{-4}\rm mM	$&$ k_{\rm srca}	$&$ 0.5 \rm mM	$\\ 
+$V_{\rm shift}     $&$ 20.0 	\rm mV    	$&$ F       	$&$ 96485 \rm C/\rm mol   $\\ 
+$I_{\rm NaKmax}	$&$ 0.7 	\rm nA	$&$ R		$&$ 8314.41 \rm mJ/(\rm mol ^{\circ}{\rm K}) $\\ 
+$G_{\rm Na}	$&$ 2.5 	\mu{\rm S}	$&$ T       	$&$ 310 ^{\circ}{\rm K}	$\\ 
+$G_{\rm to}	$&$ 0.005 	\mu{\rm S}	$&$ V_{\rm ecs}	$&$ 0.4   	$\\ 
+$G_{\rm bK}	$&$ 0.0006 	\mu{\rm S}	$&$ radius  	$&$ 15 \mu{\rm m}	$\\ 
+$G_{\rm K1}	$&$ 1.0 	\mu{\rm S}	$&$ length  	$&$ 80 \mu{\rm m}	$\\ 
+$G_{\rm bNa}	$&$ {\colorbox{yellow}{\ensuremath{0.0006}}}\mu{\rm S}$&$ V_{\rm cell}	$&$ \pi\ radius^2 length \cdot 10^{-9}, \mu{\rm l}   $\\ 
+$G_{\rm bCa}	$&$ 0.00025 	\mu{\rm S}	$&$ V_{\rm i}		$&$ (1-V_{\rm ecs}-V_{\rm up}-V_{\rm rel})V_{\rm cell}, \mu{\rm l}$\\ 
+$P_{\rm Ca}	$&$ 0.25 	\rm nA  / \rm mM   	$&$ V_{\rm up}	$&$ 0.01	$\\ 
+$P_{\rm CaK}	$&$ 0.002		$&$ V_{\rm rel}	$&$ 0.1		$\\ 
+$P_{\rm CaNa}	$&$ 0.002		$&$ V_{\rm SRup}	$&$ V_{\rm cell} V_{\rm up} \mu{\rm l}   $\\ 
+${[{\rm Ca}^{2+}] }_{\rm o}	$&$ 2 		\rm mM	$&$ k_{\rm mCa2}	$&$ \colorbox{yellow}{\ensuremath{250}} \rm nA  / \rm mM      $\\ 
+$\K_{\rm o} 	$&$ 4 		\rm mM	$&$ M_{\rm trop}	$&$ 0.02 \rm mM	$\\ 
+$\Na_{\rm o}	$&$ 140 	\rm mM	$&$ C_{\rm trop}	$&$ 0.05 \rm mM	$\\ 
+\hline
+\end{tabular}
+}
+
+
+\end{document}

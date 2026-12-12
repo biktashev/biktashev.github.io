@@ -1,0 +1,94 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<!--Converted with LaTeX2HTML 96.1 (Feb 5, 1996) by Nikos Drakos (nikos@cbl.leeds.ac.uk), CBLU, University of Leeds -->
+<HTML>
+<HEAD>
+<TITLE> Action onto a Single Cell</TITLE>
+<META NAME="description" CONTENT=" Action onto a Single Cell">
+<META NAME="keywords" CONTENT="defib">
+<META NAME="resource-type" CONTENT="document">
+<META NAME="distribution" CONTENT="global">
+<LINK REL=STYLESHEET HREF="defib.css">
+</HEAD>
+<BODY LANG="EN">
+ <A NAME="tex2html78" HREF="node7.html"><IMG WIDTH=37 HEIGHT=24 ALIGN=BOTTOM ALT="next" SRC="http://cbl.leeds.ac.uk/nikos/figs/next_motif.gif"></A> <A NAME="tex2html76" HREF="defib.html"><IMG WIDTH=26 HEIGHT=24 ALIGN=BOTTOM ALT="up" SRC="http://cbl.leeds.ac.uk/nikos/figs/up_motif.gif"></A> <A NAME="tex2html70" HREF="node5.html"><IMG WIDTH=63 HEIGHT=24 ALIGN=BOTTOM ALT="previous" SRC="http://cbl.leeds.ac.uk/nikos/figs/previous_motif.gif"></A>   <BR>
+<B> Next:</B> <A NAME="tex2html79" HREF="node7.html">Action onto an Excitable </A>
+<B>Up:</B> <A NAME="tex2html77" HREF="defib.html">A model for the </A>
+<B> Previous:</B> <A NAME="tex2html71" HREF="node5.html">Quasi-Stationary Approximation</A>
+<BR> <P>
+<A NAME="zerodim">&#160;</A><H1><A NAME="SECTION00060000000000000000"> Action onto a Single Cell</A></H1>
+<P>
+First we verify the quasi-stationary exclusion of the small parameter
+in transforming from (<A HREF="node4.html#simplified">15</A>) to (<A HREF="node5.html#simple">19</A>) by studying
+the excitation processes in these two systems, and accuracy of the
+two-point approximation in (<A HREF="node5.html#Lebesgueintegrated">21</A>) by comparision
+with the results of the five-compartment model (<A HREF="node5.html#fivepoint">22</A>). The
+kinetics <I>f</I>(), <I>g</I>() and <I>h</I>() were described by guinea pig ventricle
+myocyte model of Noble <I>et al.</I> [<A HREF="node11.html#N90">1990</A>], that has 17 kinetic variables.
+ <IMG WIDTH=10 HEIGHT=8 ALIGN=BOTTOM ALT="tex2html_wrap_inline965" SRC="img47.gif"  >  was 10 <IMG WIDTH=9 HEIGHT=17 ALIGN=MIDDLE ALT="tex2html_wrap_inline977" SRC="img52.gif"  > &nbsp;S, which is consistent with data of Plonsey &amp; 
+and Barr [<A HREF="node11.html#PB86">1986</A>].  In the vector <I>v</I> we included the three fastest gating
+variables `h', `d' and `f'; gate `m' was not a dynamic variable but a
+fixed function of <I>u</I>. Thus, model (<A HREF="node5.html#simple">19</A>) contained 20 ODEs, as
+opposed to 34 ODEs and large values of the parameters  <IMG WIDTH=10 HEIGHT=8 ALIGN=BOTTOM ALT="tex2html_wrap_inline965" SRC="img47.gif"  >  and
+ <IMG WIDTH=26 HEIGHT=25 ALIGN=MIDDLE ALT="tex2html_wrap_inline1003" SRC="img60.gif"  >  in (<A HREF="node4.html#simplified">15</A>), and 29 ODEs in the five-compartment
+version (<A HREF="node5.html#fivepoint">22</A>).
+<P>
+<P><A NAME="270">&#160;</A><A NAME="AD">&#160;</A> <IMG WIDTH=692 HEIGHT=427 ALIGN=BOTTOM ALT="figure266" SRC="img76.gif"  > <BR>
+<STRONG>Figure 1:</STRONG> 
+Strength-duration curve for a single isolated cell excited by an
+extracellular current pulse.   <IMG WIDTH=13 HEIGHT=15 ALIGN=BOTTOM
+ALT="tex2html_wrap_inline1057" SRC="img77.gif"  > &nbsp;:&nbsp;computed
+with two-point evaluation of integral, model (<A
+HREF="node4.html#simplified">15</A>).  +&nbsp;:&nbsp;quasi-stationary
+model (<A HREF="node5.html#simple">19</A>),  <IMG WIDTH=11 HEIGHT=11
+ALIGN=BOTTOM ALT="tex2html_wrap_inline1061" SRC="img78.gif"  >
+&nbsp;:&nbsp;computed with five-point evaluation of integral, model (<A
+HREF="node5.html#fivepoint">22</A>).
+<BR>
+<P>
+We obtained the strength-duration curve -- the threshold external
+current  <IMG WIDTH=26 HEIGHT=25 ALIGN=MIDDLE
+ALT="tex2html_wrap_inline1003" SRC="img60.gif"  >  as a function of
+stimulus duration (Fig.&nbsp;<A HREF="node6.html#AD">1</A>).
+The results obtained for the three models (<A HREF="node4.html#simplified">15</A>), 
+(<A HREF="node5.html#simple">19</A>) and (<A HREF="node5.html#fivepoint">22</A>) coincide with a good precision.  Thus
+ <IMG WIDTH=10 HEIGHT=8 ALIGN=BOTTOM ALT="tex2html_wrap_inline965" SRC="img47.gif"  >  is large enough for the quasi-stationary approximation to be
+valid, and two-point evaluation of the surface integral gives
+reasonable accuracy, and in all other numerical experiments we used
+only model (<A HREF="node5.html#simple">19</A>).
+<P>
+<P><A NAME="286">&#160;</A><A NAME="AT">&#160;</A> <IMG WIDTH=682 HEIGHT=434 ALIGN=BOTTOM ALT="figure282" SRC="img79.gif"  > <BR>
+<STRONG>Figure 2:</STRONG> 
+Excitation threshold of a single cell excited by an extracellular
+current pulse  of 2&nbsp;ms duration computed using model (<A
+HREF="node5.html#simple">19</A>), as a function of time since the
+beginning of the last conditioning action potential, in model (<A
+HREF="node5.html#simple">19</A>).  To ensure that the state variables
+were close to those found during re-entry, the cell was conditioned by
+a train of action potentials obtained from a re-entrant spiral
+solution; the inter-wave interval is the interval between the minimum
+of <I>u</I> of the previous excitable gap, to the start of the current
+pulse.
+<BR>
+<P>
+The threshold current was also determined at a stimulus duration
+of 2&nbsp;ms and different intervals after a preceding action potential. The
+excitability of the biophysical excitation equations for cardiac tissue
+is highly dependent on the history of the cell activity.  Intervals
+between action potentials as short as those in Fig.&nbsp;<A HREF="node6.html#AT">2</A> cannot be
+achieved by a pair of stimuli applied to a resting cell, as they are
+less than the standard (from rest) action potential duration.  Since we
+are specially interested in the defibrillation threshold, the cell has
+been preconditioned by an excitation sequence identical to that of a
+point in a developing spiral wave during first 14 rotations; in this
+model, the average period of the spiral wave is around 102&nbsp;ms.
+<P>
+<HR><A NAME="tex2html78" HREF="node7.html"><IMG WIDTH=37 HEIGHT=24 ALIGN=BOTTOM ALT="next" SRC="http://cbl.leeds.ac.uk/nikos/figs/next_motif.gif"></A> <A NAME="tex2html76" HREF="defib.html"><IMG WIDTH=26 HEIGHT=24 ALIGN=BOTTOM ALT="up" SRC="http://cbl.leeds.ac.uk/nikos/figs/up_motif.gif"></A> <A NAME="tex2html70" HREF="node5.html"><IMG WIDTH=63 HEIGHT=24 ALIGN=BOTTOM ALT="previous" SRC="http://cbl.leeds.ac.uk/nikos/figs/previous_motif.gif"></A>   <BR>
+<B> Next:</B> <A NAME="tex2html79" HREF="node7.html">Action onto an Excitable </A>
+<B>Up:</B> <A NAME="tex2html77" HREF="defib.html">A model for the </A>
+<B> Previous:</B> <A NAME="tex2html71" HREF="node5.html">Quasi-Stationary Approximation</A>
+<P><ADDRESS>
+<I>Vadim Biktashev <BR>
+Fri Mar 28 21:26:28 GMT 1997</I>
+</ADDRESS>
+</BODY>
+</HTML>

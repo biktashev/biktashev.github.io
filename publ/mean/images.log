@@ -1,0 +1,448 @@
+This is TeX, Version 3.141 (C version d) (format=latex 96.6.6)  27 MAR 1997 18:28
+**&latex2e images.tex
+(images.tex
+LaTeX2e <1995/12/01> patch level 2
+
+(/usr/local/tex/inputs/article.cls
+Document Class: article 1995/12/20 v1.3q Standard LaTeX document class
+(/usr/local/tex/inputs/size12.clo
+File: size12.clo 1995/12/20 v1.3q Standard LaTeX file (size option)
+)
+\c@part=\count79
+\c@section=\count80
+\c@subsection=\count81
+\c@subsubsection=\count82
+\c@paragraph=\count83
+\c@subparagraph=\count84
+\c@figure=\count85
+\c@table=\count86
+\abovecaptionskip=\skip41
+\belowcaptionskip=\skip42
+\bibindent=\dimen102
+) (/usr/local/tex/inputs/graphics.sty
+Package: graphics 1995/12/06 v0.7g Standard LaTeX Graphics (DPC,SPQR)
+(/usr/local/tex/inputs/trig.sty
+Package: trig 1994/10/16 v1.08 sin cos tan (DPC)
+) (/usr/local/tex/inputs/graphics.cfg)
+Package graphics Info: Driver file: dvips.def on input line 82.
+(/usr/local/tex/inputs/dvips.def
+File: dvips.def 1995/12/04 v2.14 Driver-dependant file (DPC,SPQR)
+))
+\lthtmlwrite=\write3
+\sizebox=\box26
+(images.aux)
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 22.
+LaTeX Font Info:    ... okay on input line 22.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 22.
+LaTeX Font Info:    ... okay on input line 22.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 22.
+LaTeX Font Info:    ... okay on input line 22.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 22.
+LaTeX Font Info:    ... okay on input line 22.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 22.
+LaTeX Font Info:    ... okay on input line 22.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 22.
+LaTeX Font Info:    ... okay on input line 22.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <12> on input line 26.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <8> on input line 26.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <6> on input line 26.
+latex2htmlSize :tex2html_wrap_inline808: 9.18808pt::3.0pt.
+[1
+
+
+]
+latex2htmlSize :tex2html_wrap_inline810: 8.19998pt::0.0pt.
+[2
+
+]
+latex2htmlSize :tex2html_wrap_inline812: 8.19998pt::0.0pt.
+[3
+
+]
+latex2htmlSize :tex2html_wrap_inline814: 8.19998pt::1.16667pt.
+[4
+
+]
+latex2htmlSize :tex2html_wrap_inline816: 8.79916pt::2.33331pt.
+[5
+
+]
+latex2htmlSize :tex2html_wrap_inline818: 8.79916pt::2.33331pt.
+[6
+
+]
+latex2htmlSize :tex2html_wrap_inline820: 8.79916pt::2.33331pt.
+[7
+
+]
+latex2htmlSize :tex2html_wrap_inline822: 9.0pt::3.0pt.
+[8
+
+]
+latex2htmlSize :tex2html_wrap_inline824: 5.16667pt::1.79999pt.
+[9
+
+]
+latex2htmlSize :tex2html_wrap_inline826: 5.16667pt::1.79999pt.
+[10
+
+]
+latex2htmlSize :tex2html_wrap_inline834: 8.33331pt::2.33331pt.
+[11
+
+]
+latex2htmlSize :tex2html_wrap_inline838: 8.2pt::0.0pt.
+[12
+
+]
+latex2htmlSize :tex2html_wrap_inline842: 9.51027pt::0.0pt.
+[13
+
+]
+latex2htmlSize :tex2html_wrap_inline844: 9.51027pt::0.0pt.
+[14
+
+]
+latex2htmlSize :tex2html_wrap_inline846: 9.51027pt::0.0pt.
+[15
+
+]
+latex2htmlSize :tex2html_wrap_inline848: 9.51027pt::0.0pt.
+[16
+
+]
+latex2htmlSize :tex2html_wrap_inline852: 8.07693pt::0.0pt.
+[17
+
+]
+File: meanderlongwhiteblue.eps Graphic file (type eps)
+<meanderlongwhiteblue.eps> [18
+
+]
+latex2htmlSize :tex2html_wrap_inline856: 10.3547pt::0.0pt.
+[19
+
+] [20
+
+]
+latex2htmlSize :tex2html_wrap_inline862: 9.91026pt::3.0pt.
+[21
+
+]
+latex2htmlSize :tex2html_wrap_inline864: 8.33331pt::1.63165pt.
+[22
+
+]
+latex2htmlSize :tex2html_wrap_inline866: 9.51027pt::3.0pt.
+[23
+
+]
+latex2htmlSize :tex2html_wrap_inline868: 9.51027pt::0.0pt.
+[24
+
+]
+latex2htmlSize :tex2html_wrap_inline872: 9.0pt::3.0pt.
+[25
+
+]
+latex2htmlSize :tex2html_wrap_inline874: 9.0pt::3.0pt.
+[26
+
+]
+latex2htmlSize :tex2html_wrap_inline876: 9.0pt::3.0pt.
+[27
+
+] [28
+
+] [29
+
+] [30
+
+]
+latex2htmlSize :tex2html_wrap_inline890: 8.33331pt::1.16667pt.
+[31
+
+]
+latex2htmlSize :tex2html_wrap_inline892: 5.16666pt::0.0pt.
+[32
+
+] [33
+
+]
+latex2htmlSize :tex2html_wrap_inline894: 8.2pt::0.46916pt.
+[34
+
+]
+latex2htmlSize :tex2html_wrap_inline896: 8.2pt::2.33331pt.
+[35
+
+]
+File: decomp.eps Graphic file (type eps)
+<decomp.eps> [36
+
+]
+latex2htmlSize :tex2html_wrap_inline918: 8.19998pt::0.46916pt.
+[37
+
+]
+latex2htmlSize :tex2html_wrap_inline924: 8.19998pt::1.16667pt.
+[38
+
+] [39
+
+]
+latex2htmlSize :tex2html_wrap_inline928: 8.19998pt::0.0pt.
+[40
+
+] [41
+
+]
+latex2htmlSize :tex2html_wrap_inline932: 9.0pt::3.5pt.
+[42
+
+]
+latex2htmlSize :tex2html_wrap_inline938: 9.0pt::4.27779pt.
+[43
+
+] [44
+
+] [45
+
+] [46
+
+]
+latex2htmlSize :tex2html_wrap_inline972: 8.19998pt::1.16667pt.
+[47
+
+]
+latex2htmlSize :tex2html_wrap_inline976: 9.0pt::3.0pt.
+[48
+
+]
+latex2htmlSize :tex2html_wrap_inline984: 9.91026pt::3.0pt.
+[49
+
+]
+latex2htmlSize :tex2html_wrap_inline986: 9.91026pt::3.0pt.
+[50
+
+]
+latex2htmlSize :tex2html_wrap_inline994: 9.0pt::3.0pt.
+[51
+
+] [52
+
+]
+latex2htmlSize :tex2html_wrap_inline996: 5.16667pt::1.79999pt.
+[53
+
+]
+latex2htmlSize :tex2html_wrap_inline998: 5.16667pt::1.79999pt.
+[54
+
+]
+latex2htmlSize :tex2html_wrap_inline1000: 5.16667pt::1.79999pt.
+[55
+
+]
+latex2htmlSize :tex2html_wrap_inline1002: 9.0pt::3.0pt.
+[56
+
+]
+latex2htmlSize :tex2html_wrap_inline1006: 8.33331pt::1.79999pt.
+[57
+
+]
+latex2htmlSize :tex2html_wrap_inline1008: 8.33331pt::3.35555pt.
+[58
+
+]
+latex2htmlSize :tex2html_wrap_inline1010: 8.33331pt::3.35555pt.
+[59
+
+] [60
+
+] [61
+
+]
+latex2htmlSize :tex2html_wrap_inline1020: 9.0pt::3.35555pt.
+[62
+
+]
+latex2htmlSize :tex2html_wrap_inline1022: 9.0pt::3.0pt.
+[63
+
+]
+latex2htmlSize :tex2html_wrap_inline1024: 9.0pt::3.0pt.
+[64
+
+]
+latex2htmlSize :tex2html_wrap_inline1028: 5.33331pt::0.0pt.
+[65
+
+]
+latex2htmlSize :tex2html_wrap_inline1030: 5.16667pt::1.79999pt.
+[66
+
+]
+latex2htmlSize :tex2html_wrap_inline1032: 5.16667pt::3.35555pt.
+[67
+
+]
+latex2htmlSize :tex2html_wrap_inline1034: 5.16667pt::0.0pt.
+[68
+
+]
+latex2htmlSize :tex2html_wrap_inline1040: 9.51027pt::0.0pt.
+[69
+
+]
+latex2htmlSize :tex2html_wrap_inline1042: 8.2pt::0.0pt.
+[70
+
+]
+latex2htmlSize :tex2html_wrap_inline1044: 8.2pt::1.79999pt.
+[71
+
+]
+latex2htmlSize :tex2html_wrap_inline1048: 9.0pt::3.0pt.
+[72
+
+]
+latex2htmlSize :tex2html_wrap_inline1052: 9.0pt::3.0pt.
+[73
+
+] [74
+
+]
+latex2htmlSize :tex2html_wrap_inline1056: 8.2pt::0.91663pt.
+[75
+
+]
+latex2htmlSize :tex2html_wrap_inline1058: 9.0pt::3.0pt.
+[76
+
+]
+latex2htmlSize :tex2html_wrap_inline1060: 9.0pt::3.0pt.
+[77
+
+]
+latex2htmlSize :tex2html_wrap_inline1062: 9.0pt::3.0pt.
+[78
+
+] [79
+
+] [80
+
+]
+latex2htmlSize :tex2html_wrap_inline1070: 7.86708pt::3.35555pt.
+[81
+
+] [82
+
+]
+latex2htmlSize :tex2html_wrap_inline1072: 9.0pt::3.0pt.
+[83
+
+]
+latex2htmlSize :tex2html_wrap_inline1076: 5.16667pt::1.79999pt.
+[84
+
+]
+latex2htmlSize :tex2html_wrap_inline1082: 9.0pt::3.0pt.
+[85
+
+]
+latex2htmlSize :tex2html_wrap_inline1084: 9.0pt::3.0pt.
+[86
+
+]
+latex2htmlSize :tex2html_wrap_inline1086: 9.51027pt::3.0pt.
+[87
+
+]
+latex2htmlSize :tex2html_wrap_inline1094: 5.16667pt::1.79999pt.
+[88
+
+]
+File: frames.eps Graphic file (type eps)
+<frames.eps> [89
+
+]
+latex2htmlSize :tex2html_wrap_inline1118: 5.16667pt::2.33331pt.
+[90
+
+] [91
+
+]
+latex2htmlSize :tex2html_wrap_inline1134: 9.0pt::3.0pt.
+[92
+
+] [93
+
+]
+latex2htmlSize :tex2html_wrap_inline1136: 9.0pt::3.0pt.
+[94
+
+] [95
+
+]
+latex2htmlSize :tex2html_wrap_inline1142: 9.0pt::3.0pt.
+[96
+
+]
+latex2htmlSize :tex2html_wrap_inline1148: 9.0pt::3.0pt.
+[97
+
+]
+latex2htmlSize :tex2html_wrap_inline1150: 8.2pt::0.46916pt.
+[98
+
+]
+latex2htmlSize :tex2html_wrap_inline1152: 8.2pt::0.0pt.
+[99
+
+] [100
+
+]
+latex2htmlSize :tex2html_wrap_inline1160: 10.99763pt::0.0pt.
+[101
+
+]
+latex2htmlSize :tex2html_wrap_inline1162: 5.16667pt::1.79999pt.
+[102
+
+]
+latex2htmlSize :tex2html_wrap_inline1164: 5.16667pt::1.79999pt.
+[103
+
+] [104
+
+] [105
+
+]
+latex2htmlSize :tex2html_wrap_inline1174: 9.0pt::3.0pt.
+[106
+
+]
+latex2htmlSize :tex2html_wrap_inline1178: 10.3547pt::3.0pt.
+[107
+
+] (images.aux)
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+ ) 
+Here is how much of TeX's memory you used:
+ 523 strings out of 10947
+ 4931 string characters out of 73494
+ 48208 words of memory out of 262141
+ 3396 multiletter control sequences out of 9500
+ 7304 words of font info for 26 fonts, out of 100000 for 255
+ 14 hyphenation exceptions out of 607
+ 22i,6n,21p,832b,293s stack positions out of 300i,40n,60p,3000b,4000s
+
+Output written on images.dvi (107 pages, 15388 bytes).

@@ -1,0 +1,128 @@
+#!/usr/bin/perl -w
+
+sub fromfile;
+sub filelink;
+
+foreach $dir (@ARGV) {
+  chdir($dir) or warn "no directory $dir; skipping\n", next;
+  $title=join ' ',fromfile("title");
+  $authors=join ', ',fromfile("authors");
+  $date=join '. ',fromfile("date");
+  $abstract=join "\n",fromfile("abstract");
+  $doi=join ' ', fromfile("doi");
+  $thedoi=$doi?"<a href='http://dx.doi.org/$doi'>DOI: $doi</a>\n":"";
+  $issn=join ' ', fromfile("issn");
+  $theissn=$issn?"<p>ISSN $issn</p>\n":"";
+#  $issn=-e "issn"?("<p>ISSN ".(fromfile("issn"))."</p>\n"):"";  
+  $comment=-e "comment"?join "\n",fromfile("comment"):"";
+  -e "index.html" and system("version index.html")
+    and warn "couldnot save old version of index.html: $!, skipping $dir\n", next;
+  open(HTML,"> index.html");
+  print HTML "<!DOCTYPE HTML PUBLIC '-//W3C//DTD HTML 4.01 Transitional//EN'>
+<html>
+  <head>
+    <title>
+      $title
+    </title>
+  </head>
+
+  <body>
+    <h1 align='center'>
+      $title
+    </h1>
+
+<p align='center'>
+  $authors
+</p>
+
+<p align='center'><em>
+  $date
+</em></p>
+
+
+<p>
+$abstract
+</p>
+
+$thedoi
+$theissn
+";
+
+  
+  if (-e "links") {
+    foreach (fromfile("links")) {
+      m/^\s*$/ and next;
+      m/http/ or warn "line '$_' in 'links' does not look like a web link\n";
+      chomp;
+      s|(https?:\/\/[\S]*)|<a href='$1'>$1\</a\>|g;
+      warn "link line: '$_'\n";
+      print HTML "<p>$_</p>\n";
+    }
+  }
+
+  print HTML "<p> Preprint and/or other related files:</p>\n";
+
+  if (-e "files") {
+    foreach (fromfile("files")) {
+      warn "processing line:\"$_\"\n";
+      ($filename,$description)=split /:\s+/; # this excludes http://...
+      warn "filename=$filename description=$description\n";
+      $filename=~s/^\s+//;
+      $filename=~s/\s+$//;
+      warn "trimmed filename is now \"$filename\"\n";
+      filelink($description,$filename) or next;
+    }
+  } else {
+    warn "making file links in directory $dir\n";
+    -e "$dir.html" and print HTML "<a href=$dir.html>HTML</a> (sectionwise)<br />\n";
+    #  filelink("postscript","$dir.ps") or next;
+    filelink("PDF","$dir.pdf") or filelink("postscript.gz","$dir.ps.gz");
+    #  filelink("postscript.gz","$dir.ps.gz") or next;
+    #  filelink("PDF.gz","$dir.pdf.gz");
+  }
+  
+  
+  print HTML "
+$comment
+<hr />
+<a href='../index.html'>
+Back to Vadim Biktashev's list of publications
+</a>
+</body>
+</html>
+";
+  close(HTML);
+} # for each $dir
+
+sub fromfile {
+  my $file=shift;
+  @text=`cat $file`;
+  $? and warn "error reading from file $file in $dir: $!\n";
+  chomp @text;
+  return @text;
+} # sub fromfile
+
+sub filelink {
+  my ($descr,$file)=@_;
+  # warn "filelink: descr=$descr; dir=$file; ext=$ext\n";
+  # warn "looking about file $file\n";
+  if ($file=~/^http:/) {
+    $sizedescr="";
+  } else {
+    warn("making link for file $file\n");
+    if (not -e $file) { (warn "no file $file in $dir ('$!'); skipping\n") and return 0; }
+    # warn "$file found\n";g
+    $size=-s $file;
+    # warn "size is $size\n";
+    $K=$size/1024;
+    # warn "or $K K\n";
+    $M=$K/1024.0;
+    # warn "or $M M\n";
+    $sizedescr=($M>1.0)?(sprintf "(%.1fM)",$M):(sprintf "(%dK)",$K);
+    # warn "that is $sizedescr\n";
+  }
+  print HTML "<a href='$file'> $descr $sizedescr</a> <br />\n";
+  # warn "written to the output\n";
+  return 1;
+} # sub filelink
+

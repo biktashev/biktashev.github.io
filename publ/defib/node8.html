@@ -1,0 +1,212 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<!--Converted with LaTeX2HTML 96.1 (Feb 5, 1996) by Nikos Drakos (nikos@cbl.leeds.ac.uk), CBLU, University of Leeds -->
+<HTML>
+<HEAD>
+<TITLE>On the Asymptotic Theory of Defibrillation</TITLE>
+<META NAME="description" CONTENT="On the Asymptotic Theory of Defibrillation">
+<META NAME="keywords" CONTENT="defib">
+<META NAME="resource-type" CONTENT="document">
+<META NAME="distribution" CONTENT="global">
+<LINK REL=STYLESHEET HREF="defib.css">
+</HEAD>
+<BODY LANG="EN">
+ <A NAME="tex2html98" HREF="node9.html"><IMG WIDTH=37 HEIGHT=24 ALIGN=BOTTOM ALT="next" SRC="http://cbl.leeds.ac.uk/nikos/figs/next_motif.gif"></A> <A NAME="tex2html96" HREF="defib.html"><IMG WIDTH=26 HEIGHT=24 ALIGN=BOTTOM ALT="up" SRC="http://cbl.leeds.ac.uk/nikos/figs/up_motif.gif"></A> <A NAME="tex2html90" HREF="node7.html"><IMG WIDTH=63 HEIGHT=24 ALIGN=BOTTOM ALT="previous" SRC="http://cbl.leeds.ac.uk/nikos/figs/previous_motif.gif"></A>   <BR>
+<B> Next:</B> <A NAME="tex2html99" HREF="node9.html">Discussion</A>
+<B>Up:</B> <A NAME="tex2html97" HREF="defib.html">A model for the </A>
+<B> Previous:</B> <A NAME="tex2html91" HREF="node7.html">Action onto an Excitable </A>
+<BR> <P>
+<A NAME="defibrillation">&#160;</A><H1><A NAME="SECTION00080000000000000000">On the Asymptotic Theory of Defibrillation</A></H1>
+<P>
+We now apply this approach to evaluate the defibrillation threshold for
+a tissue, <I>i.e.</I> the amplitude of an externally applied current pulse
+necessary to abolish all propagating waves, and compare it with the
+prediction of the asymptotic theory of defibrillation for our model.
+The theory was described by Pumir &amp; Krinsky [<A HREF="node11.html#PK96">1996</A>] and is based on
+separate consideration of the slow and fast processes during the
+process of propagation [Fife, <A HREF="node11.html#F76">1976</A>, Tyson
+&amp; Keener, <A HREF="node11.html#TK88">1988</A>]. During
+re-entrant activity and fibrillation, propagation in the whole heart is
+an irregular and changing pattern of waves and wavelets [Gray &amp;
+Jalife, <A HREF="node11.html#GJ96">1996</A>]. The asymptotic theory of defibrillation assumes that on
+the fast time scale the medium has two alternative stable equilibria,
+which depend on the slow variables. The propagation of the wavefront,
+in the fast time scale, is a trigger wave between the equilibria that
+is either ``antegrade'', when the excited region grows, or
+``retrograde'' propagation, when the excited region shrinks. The
+wavefront of a propagating pulse is an antegrade trigger wave, and its
+back a retrograde wave. In a resting medium, the upper, ``excited''
+equilibrium is more stable, so a suprathreshold perturbation produces
+an antegrade trigger wave, and the excited region expands. During the
+excited state, the evolution of the slow variables lowers the stability
+of the excited state while the stability of the resting state
+increases, until a retrograde trigger wave can propagate.
+<P>
+<P><A NAME="330">&#160;</A><A NAME="VXT">&#160;</A> <IMG WIDTH=692 HEIGHT=575 ALIGN=BOTTOM ALT="figure319" SRC="img83.gif"  > <BR>
+<STRONG>Figure 3:</STRONG> 
+(a) Subthreshold (600&nbsp;nA, 2&nbsp;ms) and (b) suprathreshold
+(800&nbsp;nA, 2&nbsp;ms) response of a re-entrant wave in
+one-dimensional ring to a defibrillating shock. In both cases the
+wavefront is initially advanced, in the suprathreshold case the
+wavefront collapses back to its position at the time the pulse was
+applied, and meets its waveback.  The circumference of the ring is
+60&nbsp;mm, and the membrane potential is displayed every 2&nbsp;ms,
+<I>i.e.</I> the conduction velocity of the wave before defibrillation
+was 300&nbsp;mm/s.
+<BR>
+<P>
+In this approximation a wavefront cannot spontaneously change direction of
+propagation. When a defibrillating shock is applied to the whole medium, if
+the intensity of the shock is high enough, then all the cells of the medium
+can be thrown into the excited state, and thereafter only retrograde waves
+will occur throughout the medium and these will trigger all the medium into
+the resting state. Driving all the medium into the excited state provides a
+simple understanding of defibrillation. However it is not necessarily exact.
+First, not all the cells may be excitable, <I>i.e</I>. have the alternative
+``upper equilibrium'' at the moment of shock delivery. Second, the
+requirement of all the excitable cells to be triggered into the excited
+state is excessive. Defibrillation requires that only retrograde waves are
+generated after it. To ensure this, it is only necessary to excite all those
+cells which have the resting state as the more stable state, and it is not
+necessary to excite those which have the excited state as the more stable.
+<P>
+The boundary between these classes of cells is in the state space of the
+slow variables, and corresponds to the values of these variables when the
+two equilibria are equally stable. If <I>u</I> is much faster than both
+<I>v</I> and <I>w</I>, this ``equal stability'' is represented by a
+``Maxwell rule'', for the right-hand side of the fast excitability equation:
+<P><A NAME="Maxwell">&#160;</A> <IMG WIDTH=500 HEIGHT=45 ALIGN=BOTTOM ALT="equation334" SRC="img84.gif"  > <P>
+<P>
+When there is only one slow variable <I>w</I>, as in the FitzHugh-Nagumo
+system considered by Pumir &amp; Krinsky [<A HREF="node11.html#PK96">1996</A>], this equality has a
+unique solution at the ``critical value''  <IMG WIDTH=24 HEIGHT=15 ALIGN=MIDDLE ALT="tex2html_wrap_inline1099" SRC="img85.gif"  > , and the
+defibrillation condition is then reduced to the requirement, that all
+cells with  <IMG WIDTH=63 HEIGHT=19 ALIGN=MIDDLE ALT="tex2html_wrap_inline1101" SRC="img86.gif"  >  should be excited. However,the ``Maxwell point''
+falls exactly at the centre of symmetry of the excitability model used
+by Pumir &amp; Krinsky [<A HREF="node11.html#PK96">1996</A>], <I>f</I>(<I>u</I>,<I>v</I>,<I>w</I>)=<I>F</I>(<I>u</I>)-<I>w</I> with a cubic <I>F</I>, and
+for this model, in the style of (<A HREF="node3.html#distributed">14</A>), a cell at the
+critical point cannot be excited by a uniform field of any magnitude.
+<P>
+<P><A NAME="348">&#160;</A><A NAME="CT">&#160;</A> <IMG WIDTH=682 HEIGHT=434 ALIGN=BOTTOM ALT="figure344" SRC="img87.gif"  > <BR>
+<STRONG>Figure 4:</STRONG> 
+ Velocities of forward fronts of excitation waves, mm/s, as functions of
+ interwave intervals, ms. 
+<BR>
+<P>
+In biophysical excitation equations there is no such symmetry and so
+the theory is applicable as long as the realistic ``slow processes''
+<I>v</I> and <I>w</I> are slow enough for the asymptotic approach to be valid.
+The margin (<A HREF="node8.html#Maxwell">24</A>) between preferably-excited and
+preferably-resting cells is a manifold of codimension 1, and so finding
+the exact defibrillation condition would imply finding the points with
+the highest threshold on this manifold. We do not need to search the
+whole space, only in a subset, corresponding to states of cells present
+in the tissue in the moment of defibrillation. Estimation of the
+defibrillation threshold requires a model of fibrillation, as well as a
+model for the defibrillation process. We estimated the velocities of
+propagation of wavefronts of excitation pulses driven at the highest
+possible frequencies,
+provided by a spiral wave solution. Since, as it was mentioned in
+Section <A HREF="node7.html#onedim">7</A>, the excitation properties are strongly
+influenced by the pre-history of excitations, we used here exactly the
+same pre-conditioning procedure as for Fig.&nbsp;<A HREF="node6.html#AT">2</A>.  The dependence
+of premature pulse propagation velocity on the coupling interval is
+shown in Fig.&nbsp;<A HREF="node8.html#CT">4</A>. A 1.5&nbsp;mm long one-dimensional model governed by
+(<A HREF="node7.html#simple1d">23</A>) without external current was integrated with boundary
+conditions  <IMG WIDTH=117 HEIGHT=29 ALIGN=MIDDLE ALT="tex2html_wrap_inline1111" SRC="img88.gif"  >  at one end, and non-flux condition on the
+other, where <I>U</I>(<I>t</I>) was the transmembrane voltage profile of a
+developing spiral wave solution recorded at a point far from the core
+(see Fig.&nbsp;2(b) in [Biktashev &amp; Holden <A HREF="node11.html#BH96">1996</A>], point `D').
+Thus, pulses propagated through the fibre in the same sequence as they
+typically do in 2D during development of a spiral wave. After 14 such
+pulses, the 15th one was initiated prematurely with a controlled
+advance in time, and its velocity was measured via crossing times at
+points distant 0.5 and 1.0&nbsp;mm from the boundary.  The smallest coupling
+interval we could obtain was 97&nbsp;ms.  Comparison with the
+threshold-interval plot (Fig.&nbsp;<A HREF="node6.html#AT">2</A>), gives the excitation threshold
+corresponding to this interval of 840&nbsp;nA, 
+and this provides the estimate of the defibrillation threshold. This
+theoretical estimate has been obtained from the threshold-interval
+relation for the ODE models including the models of external action
+(<A HREF="node4.html#simplified">15</A>), (<A HREF="node5.html#simple">19</A>) and (<A HREF="node5.html#fivepoint">22</A>), and from the
+velocity-period relation for one-dimensional experiments without any
+external action, connected by the asymptotic theory of defibrillation.
+An independent ``direct'' estimation of this threshold was made in
+experiments with model (<A HREF="node7.html#simple1d">23</A>), which is both spatially
+extended and involves external stimulation. For a one-dimensional fibre
+with periodic boundary conditions a uniform external field can
+extinguish a recirculating wave; the stimulus pulse forces the
+wavefront forward, and the wavefront then decays back to its position
+at the time of stimulation, while waveback continues to propagate
+(Fig.&nbsp;<A HREF="node8.html#VXT">3</A>).  All activity is extinguished when the waveback meets
+the wavefront. The resulting defibrillation threshold for these
+computations is 740&nbsp;nA, which is similar to the ``theoretical''
+estimation of 840&nbsp;nA.
+<P>
+<P><A NAME="367">&#160;</A><A NAME="movie">&#160;</A> <IMG WIDTH=733 HEIGHT=359 ALIGN=BOTTOM ALT="figure363" SRC="img89.gif"  > <BR>
+<STRONG>Figure 5:</STRONG> 
+Snapshots from movies of suprathreshold (above, with 800&nbsp;nA/cell)
+and subthreshold (below, with 650&nbsp;nA/cell) defibrillation by a
+spatially uniform 2&nbsp;ms depolarising current pulse of a spiral wave
+in a model of a  <IMG WIDTH=58 HEIGHT=25 ALIGN=MIDDLE
+ALT="tex2html_wrap_inline1115" SRC="img90.gif"  > &nbsp;mm slice of
+ventricular tisue, with  <IMG WIDTH=72 HEIGHT=15 ALIGN=BOTTOM
+ALT="tex2html_wrap_inline1117" SRC="img91.gif"  > &nbsp;ms and  <IMG
+WIDTH=66 HEIGHT=15 ALIGN=BOTTOM ALT="tex2html_wrap_inline1119"
+SRC="img92.gif"  > &nbsp;mm, and cellular excitability described by the
+Oxsoft guinea pig ventricular model [Noble <A
+HREF="node11.html#N90">1990</A>, Biktashev &amp; Holden <A
+HREF="node11.html#BH96">1996</A>].
+<BR>
+<P>
+<P><A NAME="376">&#160;</A><A NAME="isomap">&#160;</A> <IMG WIDTH=733 HEIGHT=391 ALIGN=BOTTOM ALT="figure372" SRC="img93.gif"  > <BR>
+<STRONG>Figure 6:</STRONG> 
+ Wavefronts and wavebacks visualised  as -10&nbsp;mV isolines every 10&nbsp;ms during (left) the
+suprathreshold and (right) subthreshold defibrillating shocks of
+Fig.&nbsp;<A HREF="node8.html#movie">5</A>. The red isoline is just before the defibrillating
+pulse was applied; the spiral wave is rotating counterclockwise.
+<BR>
+<P>
+For a spiral wave solution of the two-dimensional analogue of
+(<A HREF="node7.html#simple1d">23</A>), there is a narrow gap between between waveback of the
+spiral wave and the following wavefront. The response of such a
+counter-clockwise rotating re-entrant spiral (Fig.&nbsp;<A HREF="node8.html#movie">5</A>,
+<A HREF="node8.html#isomap">6</A>) to a brief defibrillating pulse is similar to that seen
+in the one-dimensional model: the wavefront is forced forward, and then
+relaxes back to its position at the time the shock was applied, while
+the waveback continues to rotate counter-clockwise. All activity is
+extinguished when the waveback reaches the wavefront.  The effect of
+the defibrillating pulse is mainly determined by the behaviour of the
+wavefront just after its application: if it was strong enough to make
+the front jump ahead into a region of refractory medium where it cannot
+propagate but instead retracts, then it continues to retract and so the
+defibrillation is successful as all activity is extinguished.  The
+predominance of the effect on the wavefront follows naturally from the
+fact that the wavefront is determined by the fast processes, with a
+time constant  <IMG WIDTH=14 HEIGHT=16 ALIGN=MIDDLE ALT="tex2html_wrap_inline973" SRC="img50.gif"  >  close to the duration of the defibrillating
+shock. In this particular model,  the defibrillation threshold was
+found to be 750&nbsp;nA.
+<P>
+Since the external currents occurring in our calculations are in nA
+per cell, we cannot directly compare these results with clinical or
+experimental data. However, the dimensionless ratio between the excitation
+and defibrillation thresholds can be compared. In our model, this ratio has
+been found to be about 1.5.
+<P>
+Real cardiac tissue is heterogeneous and so the experimental estimation
+of the excitation threshold gives the threshold for the most excitable
+tissue, while the experimental estimation of the defibrillation
+threshold gives the threshold for elimination of the activity in all
+the tissue. Thus the exprimental ratio will always be more than this
+theoretical value, -- <I>e.g.</I>, the ratio mentioned by Dillon [<A HREF="node11.html#D91">1991</A>] is
+about 10.
+<P>
+<HR><A NAME="tex2html98" HREF="node9.html"><IMG WIDTH=37 HEIGHT=24 ALIGN=BOTTOM ALT="next" SRC="http://cbl.leeds.ac.uk/nikos/figs/next_motif.gif"></A> <A NAME="tex2html96" HREF="defib.html"><IMG WIDTH=26 HEIGHT=24 ALIGN=BOTTOM ALT="up" SRC="http://cbl.leeds.ac.uk/nikos/figs/up_motif.gif"></A> <A NAME="tex2html90" HREF="node7.html"><IMG WIDTH=63 HEIGHT=24 ALIGN=BOTTOM ALT="previous" SRC="http://cbl.leeds.ac.uk/nikos/figs/previous_motif.gif"></A>   <BR>
+<B> Next:</B> <A NAME="tex2html99" HREF="node9.html">Discussion</A>
+<B>Up:</B> <A NAME="tex2html97" HREF="defib.html">A model for the </A>
+<B> Previous:</B> <A NAME="tex2html91" HREF="node7.html">Action onto an Excitable </A>
+<P><ADDRESS>
+<I>Vadim Biktashev <BR>
+Fri Mar 28 21:26:28 GMT 1997</I>
+</ADDRESS>
+</BODY>
+</HTML>

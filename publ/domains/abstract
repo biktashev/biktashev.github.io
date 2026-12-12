@@ -1,0 +1,17 @@
+Analysis of optically recorded irregular electrical wave activity on
+the surface of the heart during experimentally induced fibrillation
+reveals a strong local temporal periodicity. The spatial distribution
+of the dominant temporal frequencies of excitation has a domain
+organization. The domains are large ($\approx 1\,\textrm{cm}^2$) and they
+persist for minutes.  We demonstrate that these data can be reproduced
+in a two-dimensional excitable medium governed by the FitzHugh-Nagumo
+equations with a spatial inhomogeneity. We identified two potential
+mechanisms that may contribute to the observed experimental dynamics:
+coexistence of stable spiral waves with non-commensurate
+frequencies of rotation, and Wenckebach-like frequency division
+from a single spiral source due to inhomogeneity. The number of
+domains is \emph{not} an index of the number of wave sources. Both
+mechanisms reproduce the uniformity of the dominant frequency within
+individual domains and sharp boundaries between domains. The
+possibility of distinguishing between different mechanisms using
+Lissajous figures is discussed.

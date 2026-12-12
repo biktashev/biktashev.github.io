@@ -1,0 +1,60 @@
+# LaTeX2HTML 96.1 (Feb 5, 1996)
+# Associate internals original text with physical files.
+
+$key = q/Introduction/;
+$ref_files{$key} = 'node1.html'; 
+$key = q/compt/;
+$ref_files{$key} = 'node3.html'; 
+$key = q/his/;
+$ref_files{$key} = 'node6.html'; 
+$key = q/RDr/;
+$ref_files{$key} = 'node4.html'; 
+$key = q/explan/;
+$ref_files{$key} = 'node1.html'; 
+$key = q/ours/;
+$ref_files{$key} = 'node6.html'; 
+$key = q/Consequences/;
+$ref_files{$key} = 'node6.html'; 
+$key = q/inv/;
+$ref_files{$key} = 'node3.html'; 
+$key = q/RDnoninv/;
+$ref_files{$key} = 'node2.html'; 
+$key = q/comp/;
+$ref_files{$key} = 'node3.html'; 
+$key = q/rigid/;
+$ref_files{$key} = 'node6.html'; 
+$key = q/Problem/;
+$ref_files{$key} = 'node2.html'; 
+$key = q/form/;
+$ref_files{$key} = 'node6.html'; 
+$key = q/Abstract/;
+$ref_files{$key} = 'node3.html'; 
+$key = q/Application/;
+$ref_files{$key} = 'node4.html'; 
+$key = q/Visual/;
+$ref_files{$key} = 'node5.html'; 
+$key = q/RD/;
+$ref_files{$key} = 'node2.html'; 
+$key = q/TC/;
+$ref_files{$key} = 'node4.html'; 
+$key = q/DS/;
+$ref_files{$key} = 'node3.html'; 
+$key = q/decomp/;
+$ref_files{$key} = 'node3.html'; 
+$key = q/conditions/;
+$ref_files{$key} = 'node4.html'; 
+$key = q/agr/;
+$ref_files{$key} = 'node3.html'; 
+$key = q/aman/;
+$ref_files{$key} = 'node3.html'; 
+$key = q/frames/;
+$ref_files{$key} = 'node5.html'; 
+$key = q/action/;
+$ref_files{$key} = 'node2.html'; 
+$key = q/tipmov/;
+$ref_files{$key} = 'node4.html'; 
+$key = q/superp/;
+$ref_files{$key} = 'node3.html'; 
+
+1;
+

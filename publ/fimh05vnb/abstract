@@ -1,0 +1,15 @@
+Numerical simulations of re-entrant waves in detailed ionic models
+reveal a phenomenon that is impossible in traditional simplified
+mathematical models of FitzHugh-Nagumo type: dissipation of the
+excitation front (DEF).  We have analysed the structure of three
+selected ionic models, identified the small parameters that appear
+in non-standard ways, and developed an asymptotic approach based on
+those. Contrary to a common belief, the fast Na current inactivation
+gate $\h$ is not necessarily much slower than the transmembrane
+voltage $\E$ during the upstroke of the action potential. Interplay
+between $\E$ and $\h$ is responsible for the DEF. A new simplified
+model emerges from the asymptotic analysis and considers $\E$ and $\h$
+as equally fast variables. This model reproduces DEF and admits
+analytical study. In particular, it yields conditions for the
+DEF. Predictions of the model agree with the results of direct
+numerical simulations of spiral wave break-up in a detailed model.

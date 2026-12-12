@@ -1,0 +1,50 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<!--Converted with LaTeX2HTML 96.1 (Feb 5, 1996) by Nikos Drakos (nikos@cbl.leeds.ac.uk), CBLU, University of Leeds -->
+<HTML>
+<HEAD>
+<TITLE>Computational model</TITLE>
+<META NAME="description" CONTENT="Computational model">
+<META NAME="keywords" CONTENT="disk">
+<META NAME="resource-type" CONTENT="document">
+<META NAME="distribution" CONTENT="global">
+<LINK REL=STYLESHEET HREF="disk.css">
+</HEAD>
+<BODY LANG="EN">
+ <A NAME="tex2html82" HREF="node6.html"><IMG WIDTH=37 HEIGHT=24 ALIGN=BOTTOM ALT="next" SRC="http://cbl.leeds.ac.uk/nikos/figs/next_motif.gif"></A> <A NAME="tex2html80" HREF="node2.html"><IMG WIDTH=26 HEIGHT=24 ALIGN=BOTTOM ALT="up" SRC="http://cbl.leeds.ac.uk/nikos/figs/up_motif.gif"></A> <A NAME="tex2html74" HREF="node4.html"><IMG WIDTH=63 HEIGHT=24 ALIGN=BOTTOM ALT="previous" SRC="http://cbl.leeds.ac.uk/nikos/figs/previous_motif.gif"></A>   <BR>
+<B> Next:</B> <A NAME="tex2html83" HREF="node6.html">Parameters</A>
+<B>Up:</B> <A NAME="tex2html81" HREF="node2.html">Model formulation </A>
+<B> Previous:</B> <A NAME="tex2html75" HREF="node4.html">Boundary conditions</A>
+<BR> <P>
+<H2><A NAME="SECTION00023000000000000000"><I>Computational model</I></A></H2>
+<P>
+The system (<A HREF="node3.html#RDE">1</A>)-(5) was integrated, using a semi-implicit Euler
+method. A uniform rectangular grid with radial and angular steps  <IMG WIDTH=89 HEIGHT=36 ALIGN=MIDDLE ALT="tex2html_wrap_inline872" SRC="img15.gif"  >  in a rectangle  <IMG WIDTH=388 HEIGHT=39 ALIGN=MIDDLE ALT="tex2html_wrap_inline874" SRC="img16.gif"  >  was used. The derivatives with respect to <I>r</I>
+and  <IMG WIDTH=13 HEIGHT=21 ALIGN=MIDDLE ALT="tex2html_wrap_inline858" SRC="img9.gif"  >  were approximated by central differences, except for the
+radial derivative  <IMG WIDTH=62 HEIGHT=36 ALIGN=MIDDLE ALT="tex2html_wrap_inline880" SRC="img17.gif"  >  at the boundaries, where the
+one-sided second order differences were used
+<P>
+<P> <IMG WIDTH=764 HEIGHT=66 ALIGN=BOTTOM ALT="equation84" SRC="img18.gif"  > <P>
+<P> <IMG WIDTH=780 HEIGHT=66 ALIGN=BOTTOM ALT="equation91" SRC="img19.gif"  > <P>
+To provide convergence at small <I>r</I>, the simplest implicit finite difference
+approximation of the angular part of the Laplacian was used. Both the radial
+part of the Laplacian and the non-linear terms were integrated explicitly.
+To resolve the resultant linear system a cyclic elimination method was
+implemented [<A HREF="node17.html#SN89">24</A>]. The Laplacian at <I>r</I>=0 was computed by formula (8)
+resulting from the mean value theorem for a disk [<A HREF="node17.html#CH62">11</A>], [<A HREF="node17.html#PEP83">22</A>], 
+[<A HREF="node17.html#PEP84">23</A>],
+<P>
+<P><A NAME="CG">&#160;</A> <IMG WIDTH=662 HEIGHT=72 ALIGN=BOTTOM ALT="equation102" SRC="img20.gif"  > <P>
+More precisely, the non-local boundary condition at <I>r</I>=0 has been set
+<P>
+<P><A NAME="BC">&#160;</A> <IMG WIDTH=715 HEIGHT=49 ALIGN=BOTTOM ALT="equation111" SRC="img21.gif"  > <P>
+Here  <IMG WIDTH=28 HEIGHT=38 ALIGN=MIDDLE ALT="tex2html_wrap_inline888" SRC="img22.gif"  >  are the values of <I>u</I> at the circumference with radius 
+ <IMG WIDTH=29 HEIGHT=17 ALIGN=BOTTOM ALT="tex2html_wrap_inline892" SRC="img23.gif"  > , <I>M</I> is the number of angular segments, and  <IMG WIDTH=20 HEIGHT=38 ALIGN=MIDDLE ALT="tex2html_wrap_inline896" SRC="img24.gif"  >  is the value
+of <I>u</I> at <I>r</I>=0.
+<P>
+<BR> <HR>
+<P><ADDRESS>
+<I>Vadim Biktashev <BR>
+Fri Apr  4 17:38:59 GMT 1997</I>
+</ADDRESS>
+</BODY>
+</HTML>

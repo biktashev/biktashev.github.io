@@ -1,0 +1,113 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<!--Converted with LaTeX2HTML 96.1 (Feb 5, 1996) by Nikos Drakos (nikos@cbl.leeds.ac.uk), CBLU, University of Leeds -->
+<HTML>
+<HEAD>
+<TITLE>2 The numerical model</TITLE>
+<META NAME="description" CONTENT="2 The numerical model">
+<META NAME="keywords" CONTENT="gpv">
+<META NAME="resource-type" CONTENT="document">
+<META NAME="distribution" CONTENT="global">
+<LINK REL=STYLESHEET HREF="gpv.css">
+</HEAD>
+<BODY LANG="EN">
+ <A NAME="tex2html32" HREF="node3.html"><IMG WIDTH=37 HEIGHT=24 ALIGN=BOTTOM ALT="next" SRC="http://cbl.leeds.ac.uk/nikos/figs/next_motif.gif"></A> <A NAME="tex2html30" HREF="gpv.html"><IMG WIDTH=26 HEIGHT=24 ALIGN=BOTTOM ALT="up" SRC="http://cbl.leeds.ac.uk/nikos/figs/up_motif.gif"></A> <A NAME="tex2html24" HREF="node1.html"><IMG WIDTH=63 HEIGHT=24 ALIGN=BOTTOM ALT="previous" SRC="http://cbl.leeds.ac.uk/nikos/figs/previous_motif.gif"></A>   <BR>
+<B> Next:</B> <A NAME="tex2html33" HREF="node3.html">3 Results</A>
+<B>Up:</B> <A NAME="tex2html31" HREF="gpv.html">Re-entrant activity and its </A>
+<B> Previous:</B> <A NAME="tex2html25" HREF="node1.html">1 Introduction</A>
+<BR> <P>
+<H1><A NAME="SECTION00020000000000000000">2 The numerical model</A></H1>
+<P>
+The Oxsoft equations (Noble 1990) for a single isopotential cell are in
+the form of a system of ordinary differential equations:
+<P><A NAME="ODE">&#160;</A> <IMG WIDTH=565 HEIGHT=53 ALIGN=BOTTOM ALT="equation21" SRC="img7.gif"  > <P>
+where <I>C</I> is the capacitance of a single cell, <I>V</I> the membrane
+potential in mV and  <IMG WIDTH=13 HEIGHT=11 ALIGN=BOTTOM ALT="tex2html_wrap_inline1445" SRC="img8.gif"  >  is a vector of the activation and
+inactivation gating variables and the ionic concentrations that
+determine the total membrane current  <IMG WIDTH=69 HEIGHT=36 ALIGN=MIDDLE ALT="tex2html_wrap_inline1447" SRC="img9.gif"  > . The full
+equations, together with the parameter values, are listed in the
+Appendix, and can also be obtained in the form of a Pascal program in
+Oxsoft HEART. This model was incorporated into a partial differential
+equation model for an excitable medium in the plane (<I>x</I>,<I>y</I>),
+<P><A NAME="PDE">&#160;</A> <IMG WIDTH=646 HEIGHT=54 ALIGN=BOTTOM ALT="equation37" SRC="img10.gif"  > <P>
+where <I>D</I> is the diffusion coefficient for <I>V</I>,  <IMG WIDTH=26 HEIGHT=19 ALIGN=BOTTOM ALT="tex2html_wrap_inline1455" SRC="img11.gif"  >  is the
+Laplacian operator  <IMG WIDTH=185 HEIGHT=37 ALIGN=MIDDLE ALT="tex2html_wrap_inline1457" SRC="img12.gif"  >  and <I>F</I>(<I>t</I>) is a spatially uniform, time dependent forcing that
+models external electric current applied to the tissue. The diffusion
+coefficient   <IMG WIDTH=175 HEIGHT=37 ALIGN=MIDDLE ALT="tex2html_wrap_inline1461" SRC="img13.gif"  >  was chosen to give a 
+conduction velocity of  <IMG WIDTH=68 HEIGHT=36 ALIGN=MIDDLE ALT="tex2html_wrap_inline1463" SRC="img14.gif"  >  that corresponds to
+intercellular (gap junction) conductance of  <IMG WIDTH=54 HEIGHT=35 ALIGN=MIDDLE ALT="tex2html_wrap_inline1465" SRC="img15.gif"  >  for
+  <IMG WIDTH=55 HEIGHT=33 ALIGN=MIDDLE ALT="tex2html_wrap_inline1467" SRC="img16.gif"  > 
+ long cells (Rice <I>et al.</I> 1995).
+<P>
+Calculations were performed using the explicit Euler method with
+five-node approximation of the Laplacian on a rectangular grid of
+200 <IMG WIDTH=11 HEIGHT=21 ALIGN=MIDDLE ALT="tex2html_wrap_inline1469" SRC="img17.gif"  > 200 to 300 <IMG WIDTH=11 HEIGHT=21 ALIGN=MIDDLE ALT="tex2html_wrap_inline1469" SRC="img17.gif"  > 300 nodes with a time and space step of
+ <IMG WIDTH=121 HEIGHT=35 ALIGN=MIDDLE ALT="tex2html_wrap_inline1473" SRC="img18.gif"  >  and  <IMG WIDTH=124 HEIGHT=35 ALIGN=MIDDLE ALT="tex2html_wrap_inline1475" SRC="img19.gif"  >  (for the majority of
+experiments) or 0.001&nbsp;ms and 0.05&nbsp;mm (<I>i.e.</I> less than the myocyte length) for
+a few control computations. Steps used in other published ventricular
+simulations were: 0.025&nbsp;ms and 0.25&nbsp;mm in Courtemanche &amp; Winfree
+(1991) and 0.1&nbsp;ms and 0.25&nbsp;mm in Efimov <I>et al.</I> (1995). The boundaries were modelled as impermeable, 
+<P><A NAME="BC">&#160;</A> <IMG WIDTH=671 HEIGHT=24 ALIGN=BOTTOM ALT="equation55" SRC="img20.gif"  > <P>
+with the medium large enough so that the exact form of boundary conditions
+does not influence the spiral wave behaviour.
+<P>
+At the space step of 0.1&nbsp;mm, the upstroke velocity of the solitary wave
+was 570&nbsp;V/s, and the CV 0.38&nbsp;m/s; and at space
+step of 0.05&nbsp;mm, 500&nbsp;V/s and 0.45&nbsp;m/s correspondingly.
+As the space step is reduced,
+the CV with  <IMG WIDTH=175 HEIGHT=37 ALIGN=MIDDLE ALT="tex2html_wrap_inline1461" SRC="img13.gif"  >  converges to 0.485&nbsp;m/s; the CV is
+within 5% of this `true' value at  <IMG WIDTH=135 HEIGHT=35 ALIGN=MIDDLE ALT="tex2html_wrap_inline1479" SRC="img21.gif"  >  <I>i.e.</I> less than the
+length of a single cell.
+<P>
+The action of external forcing as the additive term <I>F</I>(<I>t</I>) in
+(<A HREF="node2.html#PDE">2</A>) corresponds to injecting current into each cell and does
+not correspond to extracellular field stimulation. However, realistic
+models of external current require consideration of each cell as an
+extended object described by partial differential equations, or at least integration of
+transmembrane currents over each cell's surface [<A HREF="node6.html#KN94">14</A>] and so
+massively increase the computational load. This paper is mostly
+concerned with the spontaneous evolution of spiral waves, and the
+qualitative features of resonant drift and so this simplification is
+acceptable. We measured the external forcing <I>F</I> in V/s in terms of its
+dimensionality in (<A HREF="node2.html#PDE">2</A>); this can easily be rescaled to amperes
+per cell by dividing by cell capacitance <I>C</I>. The time dependent
+<I>F</I>(<I>t</I>) used to produce resonant drift of the spiral wave was a series
+of rectangular pulses of 2&nbsp;ms duration, applied at a fixed time after
+an action potential was detected at the recording site by <I>V</I>
+increasing through -10&nbsp;mV.
+<P>
+Spiral waves were initiated in two ways, by a cut wavefront or twin pulse
+protocol. A plane wave was initiated at one edge of the medium by a 2&nbsp;ms
+duration stimulation of a strip 0.65&nbsp;mm wide, by a current that
+gave a  <IMG WIDTH=59 HEIGHT=36 ALIGN=MIDDLE ALT="tex2html_wrap_inline1491" SRC="img22.gif"  >  of 50&nbsp;V/s and the excitation allowed to
+propagate to the centre of the medium. The wavefront was then cut, and all
+the variables on one side of the cut reset to their equilibrium values. This
+numerically convenient but artificial method allows spirals to be initiated
+in a 2 <IMG WIDTH=11 HEIGHT=21 ALIGN=MIDDLE ALT="tex2html_wrap_inline1469" SRC="img17.gif"  > 2&nbsp;cm medium. The twin pulse protocol 
+requires a larger (3 <IMG WIDTH=11 HEIGHT=21 ALIGN=MIDDLE ALT="tex2html_wrap_inline1469" SRC="img17.gif"  > 3&nbsp;cm) medium, in which a plane
+wave is initiated at the lower border by 10&nbsp;ms stimulation of 50&nbsp;V/s 
+of a one mm strip, and 180&nbsp;ms later (after the wavefront has
+propagated through the medium, establishing a gradient in refractoriness)
+the second stimulus is applied: a 4&nbsp;ms stimulation of 40&nbsp;V/s over
+the left 3 <IMG WIDTH=11 HEIGHT=21 ALIGN=MIDDLE ALT="tex2html_wrap_inline1469" SRC="img17.gif"  > 2.5&nbsp;cm area of the medium. These large areas are
+necessary for the initiation of reentry in a homogeneous tissue;
+re-entry persists in smaller media, see figure <A HREF="node3.html#spiral">1</A>. For anisotropic media 
+we took (<A HREF="node2.html#PDE">2</A>) with the Laplacian 
+replaced by 
+ <IMG WIDTH=196 HEIGHT=37 ALIGN=MIDDLE ALT="tex2html_wrap_inline1499" SRC="img23.gif"  > 
+or
+ <IMG WIDTH=196 HEIGHT=37 ALIGN=MIDDLE ALT="tex2html_wrap_inline1501" SRC="img24.gif"  >  
+with  <IMG WIDTH=75 HEIGHT=36 ALIGN=MIDDLE ALT="tex2html_wrap_inline1503" SRC="img25.gif"  > ,
+which is equivalent to 3-fold compression in <I>x</I> or <I>y</I> direction.
+Simulating 1&nbsp;s of activity in a 2 <IMG WIDTH=11 HEIGHT=21 ALIGN=MIDDLE ALT="tex2html_wrap_inline1469" SRC="img17.gif"  > 2&nbsp;cm medium with  <IMG WIDTH=128 HEIGHT=18 ALIGN=BOTTOM ALT="tex2html_wrap_inline1511" SRC="img26.gif"  >  and  <IMG WIDTH=132 HEIGHT=18 ALIGN=BOTTOM ALT="tex2html_wrap_inline1513" SRC="img27.gif"  >  took about 180 hours on a
+single MIPS R8000 75&nbsp;MHz central processor unit.
+<P>
+<HR><A NAME="tex2html32" HREF="node3.html"><IMG WIDTH=37 HEIGHT=24 ALIGN=BOTTOM ALT="next" SRC="http://cbl.leeds.ac.uk/nikos/figs/next_motif.gif"></A> <A NAME="tex2html30" HREF="gpv.html"><IMG WIDTH=26 HEIGHT=24 ALIGN=BOTTOM ALT="up" SRC="http://cbl.leeds.ac.uk/nikos/figs/up_motif.gif"></A> <A NAME="tex2html24" HREF="node1.html"><IMG WIDTH=63 HEIGHT=24 ALIGN=BOTTOM ALT="previous" SRC="http://cbl.leeds.ac.uk/nikos/figs/previous_motif.gif"></A>   <BR>
+<B> Next:</B> <A NAME="tex2html33" HREF="node3.html">3 Results</A>
+<B>Up:</B> <A NAME="tex2html31" HREF="gpv.html">Re-entrant activity and its </A>
+<B> Previous:</B> <A NAME="tex2html25" HREF="node1.html">1 Introduction</A>
+<P><ADDRESS>
+<I>Vadim Biktashev <BR>
+Mon Mar 31 15:56:29 GMT 1997</I>
+</ADDRESS>
+</BODY>
+</HTML>

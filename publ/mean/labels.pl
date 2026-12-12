@@ -1,0 +1,60 @@
+# LaTeX2HTML 96.1 (Feb 5, 1996)
+# Associate labels original text with physical files.
+
+$key = q/Introduction/;
+$external_labels{$key} = 'node1.html'; 
+$key = q/compt/;
+$external_labels{$key} = 'node3.html'; 
+$key = q/his/;
+$external_labels{$key} = 'node6.html'; 
+$key = q/RDr/;
+$external_labels{$key} = 'node4.html'; 
+$key = q/explan/;
+$external_labels{$key} = 'node1.html'; 
+$key = q/ours/;
+$external_labels{$key} = 'node6.html'; 
+$key = q/Consequences/;
+$external_labels{$key} = 'node6.html'; 
+$key = q/inv/;
+$external_labels{$key} = 'node3.html'; 
+$key = q/RDnoninv/;
+$external_labels{$key} = 'node2.html'; 
+$key = q/comp/;
+$external_labels{$key} = 'node3.html'; 
+$key = q/rigid/;
+$external_labels{$key} = 'node6.html'; 
+$key = q/Problem/;
+$external_labels{$key} = 'node2.html'; 
+$key = q/form/;
+$external_labels{$key} = 'node6.html'; 
+$key = q/Abstract/;
+$external_labels{$key} = 'node3.html'; 
+$key = q/Application/;
+$external_labels{$key} = 'node4.html'; 
+$key = q/Visual/;
+$external_labels{$key} = 'node5.html'; 
+$key = q/RD/;
+$external_labels{$key} = 'node2.html'; 
+$key = q/TC/;
+$external_labels{$key} = 'node4.html'; 
+$key = q/DS/;
+$external_labels{$key} = 'node3.html'; 
+$key = q/decomp/;
+$external_labels{$key} = 'node3.html'; 
+$key = q/conditions/;
+$external_labels{$key} = 'node4.html'; 
+$key = q/agr/;
+$external_labels{$key} = 'node3.html'; 
+$key = q/aman/;
+$external_labels{$key} = 'node3.html'; 
+$key = q/frames/;
+$external_labels{$key} = 'node5.html'; 
+$key = q/action/;
+$external_labels{$key} = 'node2.html'; 
+$key = q/tipmov/;
+$external_labels{$key} = 'node4.html'; 
+$key = q/superp/;
+$external_labels{$key} = 'node3.html'; 
+
+1;
+

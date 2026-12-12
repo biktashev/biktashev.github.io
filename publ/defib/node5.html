@@ -1,0 +1,95 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<!--Converted with LaTeX2HTML 96.1 (Feb 5, 1996) by Nikos Drakos (nikos@cbl.leeds.ac.uk), CBLU, University of Leeds -->
+<HTML>
+<HEAD>
+<TITLE>Quasi-Stationary Approximation</TITLE>
+<META NAME="description" CONTENT="Quasi-Stationary Approximation">
+<META NAME="keywords" CONTENT="defib">
+<META NAME="resource-type" CONTENT="document">
+<META NAME="distribution" CONTENT="global">
+<LINK REL=STYLESHEET HREF="defib.css">
+</HEAD>
+<BODY LANG="EN">
+ <A NAME="tex2html68" HREF="node6.html"><IMG WIDTH=37 HEIGHT=24 ALIGN=BOTTOM ALT="next" SRC="http://cbl.leeds.ac.uk/nikos/figs/next_motif.gif"></A> <A NAME="tex2html66" HREF="defib.html"><IMG WIDTH=26 HEIGHT=24 ALIGN=BOTTOM ALT="up" SRC="http://cbl.leeds.ac.uk/nikos/figs/up_motif.gif"></A> <A NAME="tex2html60" HREF="node4.html"><IMG WIDTH=63 HEIGHT=24 ALIGN=BOTTOM ALT="previous" SRC="http://cbl.leeds.ac.uk/nikos/figs/previous_motif.gif"></A>   <BR>
+<B> Next:</B> <A NAME="tex2html69" HREF="node6.html"> Action onto a </A>
+<B>Up:</B> <A NAME="tex2html67" HREF="defib.html">A model for the </A>
+<B> Previous:</B> <A NAME="tex2html61" HREF="node4.html">Simplified Two-Compartment Model</A>
+<BR> <P>
+<A NAME="adiabatic">&#160;</A><H1><A NAME="SECTION00050000000000000000">Quasi-Stationary Approximation</A></H1>
+<P>
+The system (<A HREF="node4.html#simplified">15</A>) contains a singular small parameter, the
+ratio of the characteristic times of the intracellular conductivity
+ <IMG WIDTH=10 HEIGHT=8 ALIGN=BOTTOM ALT="tex2html_wrap_inline965" SRC="img47.gif"  > ,  <IMG WIDTH=15 HEIGHT=15 ALIGN=MIDDLE ALT="tex2html_wrap_inline971" SRC="img49.gif"  > , and of the membrane excitability,  <IMG WIDTH=14 HEIGHT=16 ALIGN=MIDDLE ALT="tex2html_wrap_inline973" SRC="img50.gif"  > .
+Biophysical data [Weidmann, <A HREF="node11.html#W52">1952</A>] give the intracellular resistivity of
+the order of 250&nbsp;Ohm <IMG WIDTH=3 HEIGHT=2 ALIGN=BOTTOM ALT="tex2html_wrap_inline975" SRC="img51.gif"  > cm, which for the cell size of 10-80&nbsp; <IMG WIDTH=9 HEIGHT=17 ALIGN=MIDDLE ALT="tex2html_wrap_inline977" SRC="img52.gif"  > m
+gives  <IMG WIDTH=10 HEIGHT=8 ALIGN=BOTTOM ALT="tex2html_wrap_inline965" SRC="img47.gif"  >  of the order of several  <IMG WIDTH=9 HEIGHT=17 ALIGN=MIDDLE ALT="tex2html_wrap_inline977" SRC="img52.gif"  > S, so  <IMG WIDTH=129 HEIGHT=27 ALIGN=MIDDLE ALT="tex2html_wrap_inline983" SRC="img53.gif"  > , which is much less than  <IMG WIDTH=81 HEIGHT=26 ALIGN=MIDDLE ALT="tex2html_wrap_inline985" SRC="img54.gif"  > .
+Numerical calculations of the simplified two-compartment model
+(<A HREF="node4.html#simplified">15</A>) would require time steps not greater than  <IMG WIDTH=15 HEIGHT=15 ALIGN=MIDDLE ALT="tex2html_wrap_inline971" SRC="img49.gif"  > , while if we can get rid of the small parameter, times steps
+of around  <IMG WIDTH=14 HEIGHT=16 ALIGN=MIDDLE ALT="tex2html_wrap_inline973" SRC="img50.gif"  >  would be adequate.
+<P>
+We exclude the small parameter  <IMG WIDTH=10 HEIGHT=8 ALIGN=BOTTOM ALT="tex2html_wrap_inline965" SRC="img47.gif"  >  by ``quasi-stationary'' arguments. Rewrite
+the first two equations of (<A HREF="node4.html#simplified">15</A>) as 
+<P><A NAME="halfdifference">&#160;</A><A NAME="halfsum">&#160;</A> <IMG WIDTH=634 HEIGHT=84 ALIGN=BOTTOM ALT="eqnarray169" SRC="img55.gif"  > <P>
+where
+<P>
+<P> <IMG WIDTH=318 HEIGHT=39 ALIGN=BOTTOM ALT="displaymath993" SRC="img56.gif"  > <P>
+and
+<P>
+<P> <IMG WIDTH=316 HEIGHT=39 ALIGN=BOTTOM ALT="displaymath995" SRC="img57.gif"  > <P>
+Now, in (<A HREF="node5.html#halfdifference">17</A>) the term  <IMG WIDTH=44 HEIGHT=25 ALIGN=MIDDLE ALT="tex2html_wrap_inline997" SRC="img58.gif"  >  dominates over 
+ <IMG WIDTH=97 HEIGHT=32 ALIGN=MIDDLE ALT="tex2html_wrap_inline999" SRC="img59.gif"  > , and omitting the nonlinear term  <IMG WIDTH=97 HEIGHT=32 ALIGN=MIDDLE ALT="tex2html_wrap_inline999" SRC="img59.gif"  >  , 
+(<A HREF="node5.html#halfdifference">17</A>) becomes a linear equation. If the characteristic time
+of  <IMG WIDTH=26 HEIGHT=25 ALIGN=MIDDLE ALT="tex2html_wrap_inline1003" SRC="img60.gif"  >  change is bigger than  <IMG WIDTH=15 HEIGHT=15 ALIGN=MIDDLE ALT="tex2html_wrap_inline971" SRC="img49.gif"  > , then this equation
+describes the fast approach of  <IMG WIDTH=8 HEIGHT=14 ALIGN=BOTTOM ALT="tex2html_wrap_inline1007" SRC="img61.gif"  >  to its quasi-stationary value,
+<P>
+<P> <IMG WIDTH=324 HEIGHT=39 ALIGN=BOTTOM ALT="displaymath1009" SRC="img62.gif"  > <P>
+and we can substitute this value into (<A HREF="node5.html#halfsum">16</A>), which yields
+<P><A NAME="substituted">&#160;</A> <IMG WIDTH=605 HEIGHT=39 ALIGN=BOTTOM ALT="equation192" SRC="img63.gif"  > <P>
+<P>
+Equations (<A HREF="node5.html#substituted">18</A>) and the last pair of (<A HREF="node4.html#simplified">15</A>) form a
+closed system, which depends only on the ratio  <IMG WIDTH=47 HEIGHT=29 ALIGN=MIDDLE ALT="tex2html_wrap_inline1011" SRC="img64.gif"  > . If we
+assume that the duration of pulses  <IMG WIDTH=26 HEIGHT=25 ALIGN=MIDDLE ALT="tex2html_wrap_inline1003" SRC="img60.gif"  >  is shorter than the
+characteristic time  <IMG WIDTH=14 HEIGHT=15 ALIGN=MIDDLE ALT="tex2html_wrap_inline1015" SRC="img65.gif"  >  of the slow variables then  <IMG WIDTH=119 HEIGHT=26 ALIGN=MIDDLE ALT="tex2html_wrap_inline1017" SRC="img66.gif"  > . This final simplification gives:
+<P><A NAME="simple">&#160;</A> <IMG WIDTH=641 HEIGHT=127 ALIGN=BOTTOM ALT="eqnarray205" SRC="img67.gif"  > <P>
+<P>
+This model is almost as simple as the original (<A HREF="node2.html#pointwise">1</A>)
+ordinary differential equation (<I>e.g.</I>, it has three equations more than
+the 17 variable Noble <I>et al.</I> [<A HREF="node11.html#N90">1990</A>] ordinary differential system we use
+for ventricular excitation), but describes the effect of external
+current. This has been obtained from (<A HREF="node4.html#simplified">15</A>) assuming the
+characteristic time of the external curent pulses,  <IMG WIDTH=14 HEIGHT=15 ALIGN=MIDDLE ALT="tex2html_wrap_inline1019" SRC="img68.gif"  > , is
+<P>
+<P> <IMG WIDTH=426 HEIGHT=19 ALIGN=BOTTOM ALT="displaymath1021" SRC="img69.gif"  > <P>
+In practice  <IMG WIDTH=14 HEIGHT=15 ALIGN=MIDDLE ALT="tex2html_wrap_inline1019" SRC="img68.gif"  > ,  <IMG WIDTH=14 HEIGHT=16 ALIGN=MIDDLE ALT="tex2html_wrap_inline973" SRC="img50.gif"  >  and  <IMG WIDTH=13 HEIGHT=16 ALIGN=MIDDLE ALT="tex2html_wrap_inline1027" SRC="img70.gif"  >  are all of the order of
+1&nbsp;ms.
+<P>
+The general model (<A HREF="node3.html#distributed">14</A>) can be simplified by quasi-stationary
+arguments to
+<P><A NAME="surfaceintegrated">&#160;</A> <IMG WIDTH=527 HEIGHT=47 ALIGN=BOTTOM ALT="equation224" SRC="img71.gif"  > <P>
+with separate ordinary differential equations for <I>v</I> at each point of the
+membrane. If the external field  <IMG WIDTH=12 HEIGHT=13 ALIGN=BOTTOM ALT="tex2html_wrap_inline905" SRC="img38.gif"  >  is fixed in direction and varies
+only in magnitude, then the surface integral in (<A HREF="node5.html#surfaceintegrated">20</A>)
+can be reduced, in a Lebesgue style, to an ordinary integral
+<P><A NAME="Lebesgueintegrated">&#160;</A> <IMG WIDTH=526 HEIGHT=35 ALIGN=BOTTOM ALT="equation233" SRC="img72.gif"  > <P>
+where the kernel <I>K</I>(<I>s</I>) is determined by the cell geometry, the
+conductivities, and the direction of the external field, and because of
+electroneutrality of the cell
+<P> <IMG WIDTH=309 HEIGHT=35 ALIGN=BOTTOM ALT="displaymath1035" SRC="img73.gif"  > <P>
+<P>
+The simple model (<A HREF="node5.html#simple">19</A>) corresponds to evaluation of the integral in
+(<A HREF="node5.html#Lebesgueintegrated">21</A>) at two points  <IMG WIDTH=66 HEIGHT=32 ALIGN=MIDDLE ALT="tex2html_wrap_inline1037" SRC="img74.gif"  > .
+<P>
+Below we explore numerically some properties of the model
+(<A HREF="node5.html#simple">19</A>) and its generalisation to spatially extended media. 
+To validate the two-point approximation of the integral (<A HREF="node5.html#Lebesgueintegrated">21</A>), we compare the two-point results with those of a
+five-point evaluation of (<A HREF="node5.html#Lebesgueintegrated">21</A>), in the form 
+<P><A NAME="fivepoint">&#160;</A> <IMG WIDTH=566 HEIGHT=156 ALIGN=BOTTOM ALT="eqnarray242" SRC="img75.gif"  > <P><HR><A NAME="tex2html68" HREF="node6.html"><IMG WIDTH=37 HEIGHT=24 ALIGN=BOTTOM ALT="next" SRC="http://cbl.leeds.ac.uk/nikos/figs/next_motif.gif"></A> <A NAME="tex2html66" HREF="defib.html"><IMG WIDTH=26 HEIGHT=24 ALIGN=BOTTOM ALT="up" SRC="http://cbl.leeds.ac.uk/nikos/figs/up_motif.gif"></A> <A NAME="tex2html60" HREF="node4.html"><IMG WIDTH=63 HEIGHT=24 ALIGN=BOTTOM ALT="previous" SRC="http://cbl.leeds.ac.uk/nikos/figs/previous_motif.gif"></A>   <BR>
+<B> Next:</B> <A NAME="tex2html69" HREF="node6.html"> Action onto a </A>
+<B>Up:</B> <A NAME="tex2html67" HREF="defib.html">A model for the </A>
+<B> Previous:</B> <A NAME="tex2html61" HREF="node4.html">Simplified Two-Compartment Model</A>
+<P><ADDRESS>
+<I>Vadim Biktashev <BR>
+Fri Mar 28 21:26:28 GMT 1997</I>
+</ADDRESS>
+</BODY>
+</HTML>

@@ -1,0 +1,716 @@
+\documentclass[aps,prl,showpacs,twocolumn,floatfix]{revtex4}
+\usepackage{amsfonts}
+\usepackage{color}
+\usepackage{epic}
+\usepackage{graphics}
+\usepackage{times}
+
+% Keystroke saving macros 
+
+% Common notations
+\renewcommand{\@}{\partial}
+\newcommand{\const}{\mathrm{const}}
+\renewcommand{\d}{\mathrm{d}}
+\newcommand{\Df}[2]{\frac{\d #1}{\d #2}}
+\newcommand{\df}[2]{\frac{\partial #1}{\partial #2}}
+\newcommand{\ddf}[2]{\frac{\partial^2 #1}{\partial #2^2}}
+\newcommand{\eq}[1]{(\ref{#1})}
+\newcommand{\fig}[1]{fig.~\ref{#1}}
+\newcommand{\Fig}[1]{Fig.~\ref{#1}}
+\newcommand{\Real}{\mathbb{R}}
+
+% Specific 
+\newcommand{\xm}{x_1}
+\newcommand{\hinf}{\overline{h}}
+\newcommand{\minf}{\overline{m}}
+\newcommand{\ninf}{\overline{n}}
+
+% Comment the following line to reveal the authors identity
+% \newcommand{\reveal}[1]{\phantom{#1}}
+
+% Uncomment the following line to reveal the authors identity
+\newcommand{\reveal}[1]{#1}
+
+\begin{document}
+\title{Dissipation of the excitation wavefronts}
+\author{\reveal{V. N. Biktashev\cite{impb}}}
+\affiliation{{\reveal{University of Liverpool, Maths and Oceanography Building, Liverpool L69 7ZL, UK}}}
+\date{Submitted Apr. 8, 2002. Accepted Aug. 27, 2002}
+
+\begin{abstract}
+%
+An excitation wave in cardiac tissue will fail to propagate if the
+transmembrane voltage at its front rises too slow and does not excite
+the tissue ahead of it. Then the sharp voltage profile of the front
+will dissipate, and subsequent spread of voltage will be purely
+diffusive. This mechanism is impossible in FitzHugh-Nagumo type
+systems. Here a simplified mathematical model for this mechanism is
+suggested. The model has exact traveling front solutions, and gives
+conditions for the front dissipation. In particular, a front will
+dissipate if it is not allowed to propagate faster than a certain
+nonzero speed. This critical speed depends only on the properties of
+the fast sodium channels. The inactivation gates of these channels
+play a crucial role in the front dissipation, even if their dynamics
+are by an order of magnitude slower than those of the voltage.
+%
+\end{abstract}
+\pacs{%
+  87.10.+e% Biol and med physics: General theory and mathematical aspects
+}
+
+\maketitle
+
+\paragraph*{Introduction.} 
+Fifty years ago, Hodgkin and Huxley have proposed a mathematical model
+of the electric action of the giant squid axon \cite{HH-1952}.  It
+spawned a large family of models describing other biophysically
+related phenomena, e.g. excitability of heart muscle.  Hodgkin-Huxley
+(HH) system of equations and its descendants are rather complicated
+(see \eq{HH}), do not admit exact solution, and mostly treated
+numerically.
+
+FitzHugh \cite{FH-1961} and Nagumo et al. \cite{NAY-1962} suggested a
+simplified analogue of the Hodgkin and Huxley equations: 
+%
+\begin{eqnarray}
+\df{E}{t} &=& \ddf{E}{x} + \epsilon_E \left(E - E^3/3 - v\right),	\nonumber\\
+\df{v}{t} &=& \epsilon_v (E+\beta-\gamma v) .		 			\label{FHN}
+\end{eqnarray}
+%
+where $E$ corresponds to the transmembrane voltage \cite{diff} 
+and $v$ represents all other, slow variables. FitzHugh has shown that
+an appropriate 2-dimensional projection of the ``phase portrait'' of
+the point system of the HH model looks ``similar'' to that of
+\eq{FHN}, and Nagumo et al. have demonstrated that it describes
+propagating pulses similar to those in HH. This model is much simpler
+than the HH-type systems, and allows a great deal
+of analytical and qualitative study.
+
+Throughout these 40 years, the FitzHugh-Nagumo (FHN) system and
+its modifications served well as simple but
+reasonable models of excitation propagation in nerve, heart muscle and other
+biological excitable media.
+
+In this paper, we discuss a phenomenon in biophysically detailed
+models, which cannot be adequately reproduced in any FHN-type
+system. 
+This is \emph{dissipation of the excitation wavefronts},
+a specific mechanism of propagation block when the sharp
+gradient of the transmembrane voltage at the wavefront smears out and spread
+of voltage becomes diffusive, as the main excitation current 
+gets inactivated. 
+This
+phenomenon, although seen by physiologists and researchers working with
+detailed models, has not been identified so far as deserving a special
+attention and understandable in terms of simplified
+models. Understanding the mechanisms of propagation blocks in heart
+tissue is of enormous practical importance, as it is thought to be a
+major factor of cardiac arrhythmias (see \cite{WCQKG-2000} as an
+example of a recent study).
+
+\paragraph*{Two different mechanisms of propagation block.}
+%
+A typical scenario of propagation block in heart is that an excitation
+propagates where the tissue that has not fully recovered after the
+previous wave, and a recovery wave moves before the new excitation
+wave. If the recovery wave is slower than the excitation wave, the
+latter runs into more and more unfavorable condition and may
+eventually fail to propagate at all. 
+This happens differently in realistic models and in FHN-type caricatures. 
+\Fig{block} illustrates this using an ultimate idealization of the
+excitability completely but temporarily suppressed in a part of the
+medium. The illustrations are for two models, the detailed model of human
+atrial tissue by Courtemanche et al. \cite{CRN} (CRN) and for the FHN
+system \eq{FHN}. In the CRN model, when the propagation stops, the
+wavefronts dissipates.  When the conditions for propagation are
+restored, the excitation wave does not resume, as the sharp increase
+in the voltage necessary to trigger such wave is not
+present. Subsequent spread of the voltage is purely diffusive. In the
+FHN system, the high voltage at the front itself is enough to excite
+new cells if other conditions are right again; so the excitation front
+can propagate with arbitrarily slow speed or even stop, without
+dissipation. When propagation conditions are restored, the excitation
+wave resumes the propagation, even though the voltage profile in the 
+inexcitable region has been smeared out. 
+
+The FHN wave will not resume propagating only if the block lasts longer
+than the action potential, so the back of the wave reaches the block site.
+In contrast, the CRN wave looses the ability to propagate within
+milliseconds, long before the end of the action potential.
+
+\begin{figure}[tbp]{
+%
+\setlength{\unitlength}{1mm}
+\newcommand{\panel}[1]{\begin{picture}(42,42)(0,0) % (0,-20)
+\put(0,0){\vector(1,0){41}} \put(40,2){$x$}
+\put(0,0){\vector(0,1){41}} \put(2,40){$t$}
+\put(1,1){\setlength{\fboxsep}{0pt}\fbox{\resizebox{37mm}{37mm}{\includegraphics{#1}}}}
+{\color{white}\linethickness{0.3mm}   \dottedline{2}(1,19)(19,19)(19,2)}
+\put(9,8){\color{white}\makebox[0pt][c]{$B$}}
+\end{picture}}
+%
+\centerline{\begin{tabular}{cc}
+CRN & FHN \\
+\panel{1a.eps} & \panel{1b.eps} \\
+$g_{Na}=\left\{\begin{array}{l}
+  0, \; (x,t)\in B, \\
+  \textrm{standard otherwise \cite{gna}.}
+  \end{array}\right.$
+&
+$\epsilon_E=\left\{\begin{array}{ll} 
+	0, & \; (x,t)\in B, \\
+	3, & \textrm{ otherwise.}
+	\end{array}\right.$ 
+\end{tabular}}
+}\caption{ 
+%
+Temporary local block of the excitation front: the excitability of the
+medium is suppressed for $(x,t)\in B=(0,x_b)\times(0,t_b)$,
+where $x_b$ and $t_b$ are the middles of the space and time intervals
+(shown by the white dots). Here and below, solutions are
+represented by shades of gray: black is the smallest value of $E$ and
+white is the largest value of $E$ within the solution. In CRN model:
+time range $80$\,ms, space range 50\,s.u. \cite{diff}, all the kinetic parameters
+are as in
+\cite{CRN}.  In FHN model: time range 50, space range 50,
+$\beta=0.75$, $\gamma=0.5$, $\epsilon_v=0.03$.
+%
+}\label{block}
+\end{figure}
+
+\paragraph*{Excitation fronts in FHN-type systems do not dissipate.}
+
+If $\epsilon_v\ll\epsilon_E$, system \eq{FHN} belongs to a class of 
+systems 
+\begin{eqnarray}
+\df{E}{t} &=& \ddf{E}{x} + f(E,v), 			\nonumber \\
+\df{v}{t} &=& \epsilon g(E,v), \qquad 0<\epsilon\ll1, 	\label{FHNtype}
+\end{eqnarray}
+($v\in\Real^m$, $m\geq1$), for which the asymptotic theory developed
+in 1970-1980s (see e.g. \cite{CCL-1975,Fife-1976,RT-1982,TK-1988}) can be
+applied. In a relevant region of $v$, function
+$f(E,v)$ is assumed to have three simple roots in $E$, $E_-(v)$
+(recovery) $<E_*(v)$ (threshold) $<E_+(v)$ (excitation), where
+recovery and excitation are stable, $\df{f}{E}(E_{\pm}(v),v)<0$, and
+the threshold is unstable, $\df{f}{E}(E_*(v),v)>0$. Propagation of
+fronts and backs of excitation waves in the limit
+$\epsilon\rightarrow+0$ is described by trigger waves in the first of the equations
+\eq{FHNtype} with $v=\const$ 
+between $E_-(v)$ and $E_+(v)$ with a speed which is a function of $v$,
+$c=c(v)$. The sign of $c(v)$ 
+coincides with the sign of $\int_{E_-(v)}^{E_+(v)} f(E,v)\,\d{E}$ and
+thus may change as $v$ changes, i.e. a wavefront may stop and reverse to
+become a waveback.  
+The motion of the wavefront/waveback on the large scale is described by
+an ODE
+\begin{equation}
+	\Df{X}{t} = - c(v(X,t)) = - C(X,t) . 
+\end{equation}
+%
+In any case, as long as the excitability stays, the sharp structure of
+the front is preserved, i.e. it does not dissipate.
+
+\paragraph*{Constructing the simplified model of the excitation front.}
+
+The realistic models descendants of Hodgkin-Huxley model are all fairly
+similar in the part that interests us; for definiteness, we refer to
+the original model \cite{HH-1952}, 
+%
+\begin{eqnarray}
+\df{E}{t} &=& \ddf{E}{x} + g_{Na} (E_{Na}-E) m^3 h 
+\nonumber\\  & & \qquad \mbox{} 
+	+  g_{K} (E_{K}-E) n^4 +  g_{l} (E_l-E) , \nonumber\\ 
+\df{m}{t} &=& (\minf(E)-m)/\tau_m(E), \nonumber\\
+\df{h}{t} &=& (\hinf(E)-h)/\tau_h(E), \nonumber\\
+\df{n}{t} &=& (\ninf(E)-n)/\tau_n(E), \label{HH}
+\end{eqnarray}
+%
+where $E$ is the transmembrane voltage \cite{diff}, 
+$g_{Na,K,l}$ are maximal integral specific conductivities per membrane
+capacitance of Na, K and ``leakage'' currents respectively,
+$E_{Na,K,l}$ are corresponding reversal potentials, $m$, $h$ and $n$
+are probability densities of the channel gates being open,
+$\minf,\hinf,\ninf$ are their instant equilibrium
+values, and $\tau_{m,h,n}$ corresponding time scales.
+
+On the front of an excitation wave, $E$ grows rapidly, due to the
+large magnitude of the Na current and/or the intercellular current
+described by the diffusion term. Elsewhere, evolution of $E$ is
+influenced also by the smaller currents. To describe the front
+separately from other phases of the wave, we consider a limit
+$g_{Na}\rightarrow+\infty$, in which all ionic currents other than Na
+are disregarded.  Thus, only $m$ and $h$ which are responsible for the
+Na current remain, while variable $n$, as well as many other variables
+in more complicated models, become irrelevant.
+
+Values of $\tau_m(E)$ at the front are very small compared to other 
+characteristic time scales  of the problem. 
+Thus $m$ is always close to its
+quasi-stationary value $\minf(E)$. The differential equation for $m$
+is therefore eliminated.
+
+Thus we get a system of two equations, 
+%
+\begin{eqnarray}
+\df{E}{t}  &=& \ddf{E}{x} + I_{Na} (E) \minf^3(E) h , \nonumber\\
+\df{h}{t}  &=& \frac{1}{\tau_h(E)} \left( \hinf(E) - h \right) , \label{caric}
+\end{eqnarray}
+%
+where $I_{Na}(E)=g_{Na} (E_{Na}-E)$.  This system is intended to
+describe the propagation of the excitation front (the fast process)
+only, leaving all other processes, such as action potential and
+recovery (the slow processes), out of the scope.  Compared to the FHN
+model, this system plays the same role as the first equation in
+\eq{FHNtype}, but here we do not assume $h$ to be
+much slower than $E$, thus two fast equations in place of
+one.
+
+So far we exploited small parameters available in the model, and
+\eq{caric} can be expected to be in a reasonable quantitative agreement with
+the full system. Further simplifications are based on qualitative
+considerations, and do not claim to produce quantitative results.
+We note that $\minf(E)$ and $\hinf(E)$ are step-like functions, taking
+values either close to 0 or close to 1 (see \fig{mhinf}). Thus we replace them
+with
+\[
+\minf(E) = \theta(E-E_m) = \minf^3(E), \qquad 
+\hinf(E) = \theta(E_h-E),
+\]
+were $\theta(a)$ is the Heaviside step function. 
+%
+\begin{figure}[tbp]{
+%
+\centerline{\begin{tabular}{ccc}
+HH & CRN & The simplified model \\
+\resizebox{0.3\linewidth}{!}{\includegraphics{2a.eps}} &
+\resizebox{0.3\linewidth}{!}{\includegraphics{2b.eps}} &
+\resizebox{0.3\linewidth}{!}{\includegraphics{2c.eps}}
+\end{tabular}}
+%
+}\caption{
+%
+Dependence of $\overline{m}^3(V)$ and $\overline{h}(V)$ for the
+Hodgkin-Huxley (HH) \eq{HH} \cite{HH-1952} and Courtemanche et
+al. (CRN) \cite{CRN} detailed models and for the proposed simplified
+model \eq{caric}.
+%
+}\label{mhinf}
+\end{figure}
+
+Further, we replace $\tau_h(E)$ and $I_{Na}(E)$ by constants 
+as their dependence on $E$ is not essential here. So, 
+growth of $E$ stops when $h$ or $m$ close down, not when
+$E$ reaches $E_{Na}$, and the maximal voltage in a front is
+usually significantly lower than $E_{Na}$ (e.g. in CRN, by more than 60mV). 
+
+After appropriate nondimensionalization, by choosing the scale of $E$
+so that $E_h=0$, $E_m=1$ and scale of $t$ so that $I_{Na}=1$
+\cite{diff}, we finally obtain the system
+%
+\begin{eqnarray}
+\df{E}{t}  &=& \ddf{E}{x} + \theta(E-1)h , \nonumber\\
+\df{h}{t}  &=& \frac{1}{\tau} \left( \theta(-E) - h \right) , 	\label{nondim}
+\end{eqnarray}
+%
+depending on one dimensionless parameter, $\tau$.
+
+Spatially homogeneous equilibria here are not isolated, but form two
+continua, $(E,h)\in(-\infty,0)\times\{1\} \cup
+(0,+\infty)\times\{0\}$.  This is due to the idealizations that ionic
+currents other than Na only produce slow dynamics and therefore
+disregarded in considering fronts, and that Na gates work as perfect
+switches. This means that $E$ will remain constant (in reality, slowly
+vary) at any value as long as the Na channels are closed.
+
+\paragraph*{The traveling front solutions.}
+
+A front propagating leftwards with speed $c$ satisfies 
+\begin{equation}
+cE'  = E'' + \theta(E-1)h, \qquad 
+ch'  = \frac{1}{\tau} \left( \theta(-E) - h \right) \label{automodel}
+\end{equation}
+%
+with auxiliary conditions: 
+%
+\begin{eqnarray*}
+&& E(-\infty)=-\alpha<0; \quad E(+\infty)=\omega>1; \\\
+&& h(-\infty)=1; \quad h(+\infty)=0. 
+\end{eqnarray*}
+%
+We choose the phase of the front so that $E(0)=0$, denote
+$\xm>0$ the point where $E(\xm)=1$, and require that 
+$E(x)\in C^1$ and $h(x)\in C^0$, which implies obvious
+internal boundary conditions at $x=0$ and $x=\xm$.
+
+This problem has a family of solutions depending on one parameter, the
+pre-front voltage $\alpha$:
+\begin{eqnarray}
+E(x) &=& \left\{\begin{array}{ll}
+\displaystyle -\alpha + \alpha \exp(cx)	& (x\leq\xm),  \\
+\displaystyle  \omega - \frac{\tau^2 c^2}{1+\tau c^2}\exp\left(-\frac{x}{\tau c}\right) & (x\geq\xm) , 
+\end{array}\right. 				\nonumber \\ \nonumber\\
+h(x) &=& \left\{\begin{array}{ll}
+\displaystyle 1	& (x\leq 0) , \\
+\displaystyle \exp\left( - \frac{x}{\tau c} \right)	& (x\geq 0) ,
+\end{array}\right.				\label{Ehprofile} 
+\end{eqnarray}
+%
+where $\omega=1+\tau c^2(\alpha+1)$,
+$\xm=\frac{1}{c}\ln\left(\frac{1+\alpha}{\alpha}\right)$ and 
+$c$ is an implicit function of $\tau$ and $\alpha$,
+\begin{equation}
+\tau c^2 \ln\left(\frac{(1+\alpha)(1+\tau c^2)}{\tau}\right) + \ln\left(\frac{\alpha+1}{\alpha}\right)=0. 
+							\label{transalpha}
+\end{equation}
+
+\begin{figure}[tbp]
+%
+\centerline{\resizebox{0.7\linewidth}{!}{\includegraphics{3.eps}}}
+%
+\caption{
+%
+A propagating front solution (\ref{Ehprofile},\ref{transalpha}) to \eq{automodel}
+($\tau=8$, $\alpha=1$, 
+$c\approx0.444$).
+%
+}\label{profile}
+\end{figure}
+
+Note that here the post-front voltage $\omega$ depends on $\tau$; this
+is different from the FHN-type systems where it only depends on
+the right-hand sides of the equation for $E$.
+
+\paragraph*{Properties of the speed equation.} 
+
+Equation \eq{transalpha} is equivalent to the equation of level curves
+$
+ \ln{\tau}  = g(\beta,\sigma) 				% \label{isoline}
+$
+of the function 
+$
+g(\beta,\sigma)\equiv \ln(1+\sigma) -\ln(1-\beta) - \sigma^{-1} \ln\beta ,
+$  
+where $\sigma=\tau c^2$, 
+$\beta=\alpha/(\alpha+1)$, 
+$(\beta,\sigma)\in  S=(0,1)\times(0,+\infty)$. 
+It can be seen that
+%\begin{itemize}
+%\item 
+(i) For every fixed $\beta$, $\@{g}/\@{\sigma}$ changes sign once as $\sigma$ runs through $(0,+\infty)$. 
+% \item 
+(ii) $g(\beta,\sigma)$ has a local minimum $\sigma_*\approx1.53659\dots$, $\beta_*\approx0.39423\dots$,
+$g_*\approx2.0378\dots$, which is its only critical point in $S$.
+%
+%
+%\item 
+(iii) Function $g(\beta,\sigma)$ has the following lower bounds
+%
+\begin{eqnarray*}
+&& g(\beta,\sigma) > \ln\left[ \ln(1/\beta) \right], \quad
+g(\beta,\sigma) > \ln(1/(1-\beta)),
+	\nonumber\\
+&& g(\beta,\sigma) > \ln(1/\sigma),	\quad 
+g(\beta,\sigma) > \ln\sigma, \quad \forall  (\beta,\sigma)\in S.
+%	\label{smallarge}  
+\end{eqnarray*}
+% \end{itemize}
+
+Using \cite{Milnor-1963}, we deduce from here that for
+every $C>g_*$, the set $g(\beta,\sigma)=C$ is a simple closed curve,
+crossing each line $\beta=\const$ at most twice, and
+$(\beta_*,\sigma_*)$ is a global minimum in $S$.  A selection of
+level curves is presented on
+\fig{alphafig}.
+
+\begin{figure}[tbp]
+\centerline{
+\begin{tabular}{cc}
+  \resizebox{0.45\linewidth}{!}{\includegraphics{4a.eps}}\ 
+& \ 
+  \resizebox{0.45\linewidth}{!}{\includegraphics{4b.eps}}
+\end{tabular}
+}
+\caption{
+Pre-front voltage vs front speed for a selection of values of $\tau$ (labels on the
+curves), in $(\beta,\sigma)$ coordinates, and in the original
+$(\alpha,c)$ coordinates. $\bullet$: exact solution $\beta=0.5$,
+$\sigma=1$, $\tau=8$. $*$: the minimum of $\tau$: 
+$\beta_*\approx0.394$, $\sigma_*\approx1.537$, $\tau_*\approx7.67$. 
+}
+\label{alphafig}
+\end{figure}
+
+Thus, for every $\tau>\tau_*=e^{g_*}\approx7.6740\dots$, there exists a
+range of pre-front voltages
+$0<\alpha_{\min}(\tau)< \alpha< \alpha_{\max}(\tau)<+\infty$, 
+for each of which there are two propagating front solutions \eq{Ehprofile}
+with different speeds, and all propagation speeds
+possible at various pre-front voltages, span an interval
+$0<c_{\min}(\tau)\leq c\leq c_{\max}(\tau)<+\infty$. 
+Explicit estimates of critical parameters can be obtained in the limit of
+large $\tau$, e.g. 
+\begin{equation}
+c_{\min}=e^{1/2}\tau^{-1}+1.25e^{3/2}\tau^{-2}+O(\tau^{-3}). \label{cmin}
+\end{equation}
+Existence of a minimal propagation speed implies that the
+excitation front can not be stopped or reversed, and is therefore
+crucial for the phenomenon of front dissipation. 
+
+\paragraph*{Some numerical results.}
+For every admissible pair of $\tau$ and $\alpha$, except
+the marginal values of $\alpha$, equation \eq{transalpha} gives two
+values of the speed $c$. Numerical experiment suggests that
+the faster fronts are stable, and the slower fronts are unstable and
+either dissipate or develop into the faster solutions (see
+\fig{slow}). This conjecture requires a further investigation.
+
+\begin{figure}[tbp]{
+%
+\setlength{\unitlength}{1mm}
+\newcommand{\panel}[1]{\begin{picture}(42,42)(0,0) % (0,-20)
+\put(0,0){\vector(1,0){41}} \put(40,2){$x$}
+\put(0,0){\vector(0,1){41}} \put(2,40){$t$}
+\put(1,1){\setlength{\fboxsep}{0pt}\fbox{\resizebox{37mm}{37mm}{\includegraphics{#1}}}}
+\end{picture}}
+%
+\centerline{\begin{tabular}{ccc}
+\panel{5a.eps} & \panel{5b.eps}	\\
+$\sigma=0.624$ & $\sigma=0.625$	\\
+\end{tabular}}
+%
+}\caption{
+%
+Solutions of \eq{nondim} with initial conditions \eq{Ehprofile}, for
+$\tau=10$, $\alpha=1$ and $\sigma$ close to the low speed solution of
+\eq{transalpha}.  Space range is 100, time range is 200. Depending
+on minute details, the slow front either dissipates or develops 
+into the faster front, corresponding to $\sigma\approx2.955$. 
+%
+}\label{slow}
+\end{figure}
+
+\Fig{taustep} shows results of computations of \eq{nondim} with 
+a temporary local excitability block as in \fig{block}.  As the
+only parameter in the model is $\tau$ and front propagation is
+possible if $\tau>\tau_*\approx7.674$, the block was simulated by a
+decrease of $\tau$ below this threshold.  The front dissipated as soon
+as it reached the blocked region. When excitability in that region was
+restored, the front did not resume but continued to spread
+diffusively. So, the new model behaves similar to the detailed
+equations and different from the FHN model.
+
+\begin{figure}[tbp]{
+%
+\setlength{\unitlength}{1mm}
+\newcommand{\panel}[1]{\begin{picture}(42,42)(0,0) % (0,-20)
+\put(0,0){\vector(1,0){41}} \put(40,2){$x$}
+\put(0,0){\vector(0,1){41}} \put(2,40){$t$}
+\put(1,1){\setlength{\fboxsep}{0pt}\fbox{\resizebox{37mm}{37mm}{\includegraphics{#1}}}}
+{\color{white}\linethickness{0.3mm}   \dottedline{2}(1,19)(19,19)(19,2)}
+\put(9,8){\color{white}\makebox[0pt][c]{$B$}}
+\end{picture}}
+%
+\centerline{%
+\begin{tabular}{c}
+\panel{6.eps} \\
+$\tau=\left\{\begin{array}{ll} 
+	7<\tau_*, & (x,t)\in B, \\
+	8>\tau_*, & \textrm{ otherwise.}
+	\end{array}\right.$ 
+\end{tabular}
+}
+%
+}\caption{
+%
+Temporary local block ($B$, white dots) of the excitation front
+in the simplified model \eq{nondim}, as in \fig{block}.  Front
+propagation did not resume after the excitability has been
+restored. Initial conditions \eq{Ehprofile} with $\tau=8$, $\alpha=1$,
+$c=0.444$. Time range 1000, space range 300.
+%
+}\label{taustep}
+\end{figure}
+
+\paragraph*{Conclusions.}
+
+Fronts of excitation waves in realistic models of cardiac tissues
+cannot be stopped or reversed. If they are not allowed to propagate,
+they dissipate. This makes them different from the FHN-type
+caricatures, where fronts can slow down and persist until the waveback
+catches up, or reverse and turn into the wavebacks.  Local propagation
+blocks lead to breaks in the excitation waves and are essential in
+fibrillation. An established belief, based on intuition gained in
+FHN-type models and exemplified by \cite{WCQKG-2000}, is that a
+wavebreak happens when the waveback catches up with the wavefront and
+``the length of the excitation wave becomes zero''. In the mechanism
+described here, based on realistic models, the wavelength is
+irrelevant and whether or not the wave breaks is decided exclusively
+by events in its front.
+
+The proposed simplified model \eq{nondim} captures the main features
+of realistic models responsible for the propagation and dissipation of
+the excitation fronts. Briefly, the main qualitative predictions are:
+(i)
+	Front parameters, including propagation speed, are 
+	determined by the pre-front voltage. 
+(ii)
+	The  range of pre-front voltages at which propagation is 
+	possible, is bounded from above and from below. 
+(iii)
+	The range of possible propagations speeds is bounded from 
+	above and from below. 
+The boundedness of possible propagation speeds from below implies that the
+excitation front can not be stopped or reversed, and is therefore
+crucial for the front dissipation.
+
+Model \eq{nondim} provides exact analytic solution for the front shape
+\eq{Ehprofile} and speed \eq{transalpha}, wherefrom explicit conditions
+of front dissipation can be obtained, e.g. \eq{cmin}. For an
+accurate quantitative description, a less simplified model \eq{caric}
+can be used instead \cite{correction}. The traveling front solutions
+may then need to be studied numerically, with a possible exception of
+qualitative questions like boundedness of the speed spectrum. These
+models can serve as the fast subsystems in an asymptotic theory of the
+cardiac excitation waves, which is yet to be developed and to replace,
+in applications to cardiology, the asymptotic theory of FHN-type
+systems \cite{CCL-1975,Fife-1976,RT-1982,TK-1988}.
+
+The key process responsible for dissipation of the front is the
+closure of the slow Na gate $h$. Thus any asymptotic or simplified
+model intended to describe front propagation at slow speed or its
+failure, must take the dynamics of $h$ into account, alongside with
+the those of the transmembrane voltage $E$. Our results show that this
+is necessary even if the ratio of characteristic time scales of $E$
+and $h$ is rather high, say around $8$.
+
+
+
+
+
+\begin{acknowledgments}
+\reveal{
+Author is grateful to I.V.~Biktasheva for stimulating discussions,
+V.V.~Goryunov for the reference \cite{Milnor-1963} and A.M.~Pertsov
+and the anonymous referees for advice in revising the manuscript. This
+work was supported in part by EPSRC. 
+}
+\end{acknowledgments}
+
+
+\begin{thebibliography}{14}
+
+
+\bibitem[{impb()}]{impb}
+\bibinfo{impb}{\reveal{
+On leave from the Institute for Mathematical Problems in Biology,
+Pushchino, Russia.
+}}
+
+\expandafter\ifx\csname natexlab\endcsname\relax\def\natexlab#1{#1}\fi
+\expandafter\ifx\csname bibnamefont\endcsname\relax
+  \def\bibnamefont#1{#1}\fi
+\expandafter\ifx\csname bibfnamefont\endcsname\relax
+  \def\bibfnamefont#1{#1}\fi
+\expandafter\ifx\csname citenamefont\endcsname\relax
+  \def\citenamefont#1{#1}\fi
+\expandafter\ifx\csname url\endcsname\relax
+  \def\url#1{\texttt{#1}}\fi
+\expandafter\ifx\csname urlprefix\endcsname\relax\def\urlprefix{URL }\fi
+\providecommand{\bibinfo}[2]{#2}
+\providecommand{\eprint}[2][]{\url{#2}}
+
+\bibitem[{\citenamefont{Hodgkin and Huxley}(1952)}]{HH-1952}
+\bibinfo{author}{\bibfnamefont{A.~L.} \bibnamefont{Hodgkin}} \bibnamefont{and}
+  \bibinfo{author}{\bibfnamefont{A.~F.} \bibnamefont{Huxley}},
+  \bibinfo{journal}{J. Physiol.} \textbf{\bibinfo{volume}{117}},
+  \bibinfo{pages}{500} (\bibinfo{year}{1952}).
+
+\bibitem[{\citenamefont{FitzHugh}(1961)}]{FH-1961}
+\bibinfo{author}{\bibfnamefont{R.~A.} \bibnamefont{FitzHugh}},
+  \bibinfo{journal}{Biophys. J.} \textbf{\bibinfo{volume}{1}},
+  \bibinfo{pages}{445} (\bibinfo{year}{1961}).
+
+\bibitem[{\citenamefont{Nagumo et~al.}(1962)\citenamefont{Nagumo, Arimoto, and
+  Yoshizawa}}]{NAY-1962}
+\bibinfo{author}{\bibfnamefont{J.}~\bibnamefont{Nagumo}},
+  \bibinfo{author}{\bibfnamefont{S.}~\bibnamefont{Arimoto}}, \bibnamefont{and}
+  \bibinfo{author}{\bibfnamefont{S.}~\bibnamefont{Yoshizawa}},
+  \bibinfo{journal}{Proc. IRE} \textbf{\bibinfo{volume}{50}},
+  \bibinfo{pages}{2061} (\bibinfo{year}{1962}).
+
+\bibitem[{dif()}]{diff}
+\bibinfo{note}{In this paper we always choose the space units, s.u., so that
+  the diffusion coefficient is unity.}
+
+\bibitem[{\citenamefont{Weiss et~al.}(2000)\citenamefont{Weiss, Chen, Qu,
+  Karagueuzian, and Garfinkel}}]{WCQKG-2000}
+\bibinfo{author}{\bibfnamefont{J.~N.} \bibnamefont{Weiss}},
+  \bibinfo{author}{\bibfnamefont{P.-S.} \bibnamefont{Chen}},
+  \bibinfo{author}{\bibfnamefont{Z.}~\bibnamefont{Qu}},
+  \bibinfo{author}{\bibfnamefont{H.~S.} \bibnamefont{Karagueuzian}},
+  \bibnamefont{and}
+  \bibinfo{author}{\bibfnamefont{A.}~\bibnamefont{Garfinkel}},
+  \bibinfo{journal}{Circ. Res.} \textbf{\bibinfo{volume}{87}},
+  \bibinfo{pages}{1103} (\bibinfo{year}{2000}).
+
+\bibitem[{\citenamefont{Courtemanche et~al.}(1998)\citenamefont{Courtemanche,
+  Ramirez, and Nattel}}]{CRN}
+\bibinfo{author}{\bibfnamefont{M.}~\bibnamefont{Courtemanche}},
+  \bibinfo{author}{\bibfnamefont{J.}~\bibnamefont{Ramirez}, \bibfnamefont{R}},
+  \bibnamefont{and} \bibinfo{author}{\bibfnamefont{S.}~\bibnamefont{Nattel}},
+  \bibinfo{journal}{Am. J. Physiol.} \textbf{\bibinfo{volume}{275}},
+  \bibinfo{pages}{H301} (\bibinfo{year}{1998}).
+
+\bibitem[{gna()}]{gna}
+\bibinfo{note}{
+  In realistic situations, excitability is modulated by the slow Na
+  inactivation gate $j$ which is a multiplier of $g_{Na}$.}
+
+\bibitem[{\citenamefont{Casten et~al.}(1975)\citenamefont{Casten, Cohen, and
+  Lagerstrom}}]{CCL-1975}
+\bibinfo{author}{\bibfnamefont{R.~C.} \bibnamefont{Casten}},
+  \bibinfo{author}{\bibfnamefont{H.}~\bibnamefont{Cohen}}, \bibnamefont{and}
+  \bibinfo{author}{\bibfnamefont{P.~A.} \bibnamefont{Lagerstrom}},
+  \bibinfo{journal}{Quart. Appl. Math.} \textbf{\bibinfo{volume}{32}},
+  \bibinfo{pages}{365} (\bibinfo{year}{1975}).
+
+\bibitem[{\citenamefont{Fife}(1976)}]{Fife-1976}
+\bibinfo{author}{\bibfnamefont{P.~C.} \bibnamefont{Fife}}, \bibinfo{journal}{J.
+  Chem. Phys.} \textbf{\bibinfo{volume}{64}}, \bibinfo{pages}{554}
+  (\bibinfo{year}{1976}).
+
+\bibitem[{\citenamefont{Rinzel and Terman}(1982)}]{RT-1982}
+\bibinfo{author}{\bibfnamefont{J.}~\bibnamefont{Rinzel}} \bibnamefont{and}
+  \bibinfo{author}{\bibfnamefont{D.}~\bibnamefont{Terman}},
+  \bibinfo{journal}{SIAM J. Appl. Math.} \textbf{\bibinfo{volume}{42}},
+  \bibinfo{pages}{1111} (\bibinfo{year}{1982}).
+
+\bibitem[{\citenamefont{Tyson and Keener}(1988)}]{TK-1988}
+\bibinfo{author}{\bibfnamefont{J.~J.} \bibnamefont{Tyson}} \bibnamefont{and}
+  \bibinfo{author}{\bibfnamefont{J.~P.} \bibnamefont{Keener}},
+  \bibinfo{journal}{Physica D} \textbf{\bibinfo{volume}{32}},
+  \bibinfo{pages}{327} (\bibinfo{year}{1988}).
+
+\bibitem[{\citenamefont{Milnor}(1963)}]{Milnor-1963}
+\bibinfo{author}{\bibfnamefont{J.}~\bibnamefont{Milnor}},
+  \emph{\bibinfo{title}{Morse Theory}}, no.~\bibinfo{number}{51} in
+  \bibinfo{series}{Annals of Mathematical Studies}
+  (\bibinfo{publisher}{Princeton University Press},
+  \bibinfo{address}{Princeton, New Jersey}, \bibinfo{year}{1963}),
+  \bibinfo{note}{see Theorem 3.1.}
+
+\bibitem[{cor()}]{correction}
+\bibinfo{note}{
+  Equation \eq{caric} does not have pre-front ($h=1$) and 
+  post-front ($h=0$) steady state solutions, so to
+  describe fronts it needs a slight modification by taking into account that
+  $\minf(E)$ is very small below some $E$, and $\hinf(E)$ is very small
+  above some $E$ and replacing them by zero in those regions.
+  }
+
+\end{thebibliography}
+
+\end{document}
+% LocalWords:  ZL HH et al FHN CRN crnblock eps fhnblock eps ll FHNtype cE ccc
+% LocalWords:  FHNtrig caric mhinf ch pre cx transalpha automodel alphafig
+% LocalWords:  Ehprofile nondim taustep

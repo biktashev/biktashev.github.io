@@ -1,0 +1,245 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<!--Converted with LaTeX2HTML 96.1 (Feb 5, 1996) by Nikos Drakos (nikos@cbl.leeds.ac.uk), CBLU, University of Leeds -->
+<HTML>
+<HEAD>
+<TITLE>Numerical illustration</TITLE>
+<META NAME="description" CONTENT="Numerical illustration">
+<META NAME="keywords" CONTENT="hyper">
+<META NAME="resource-type" CONTENT="document">
+<META NAME="distribution" CONTENT="global">
+<LINK REL=STYLESHEET HREF="hyper.css">
+</HEAD>
+<BODY LANG="EN">
+ <A NAME="tex2html79" HREF="node7.html"><IMG WIDTH=37 HEIGHT=24 ALIGN=BOTTOM ALT="next" SRC="http://cbl.leeds.ac.uk/nikos/figs/next_motif.gif"></A> <A NAME="tex2html77" HREF="hyper.html"><IMG WIDTH=26 HEIGHT=24 ALIGN=BOTTOM ALT="up" SRC="http://cbl.leeds.ac.uk/nikos/figs/up_motif.gif"></A> <A NAME="tex2html71" HREF="node5.html"><IMG WIDTH=63 HEIGHT=24 ALIGN=BOTTOM ALT="previous" SRC="http://cbl.leeds.ac.uk/nikos/figs/previous_motif.gif"></A>   <BR>
+<B> Next:</B> <A NAME="tex2html80" HREF="node7.html">Discussion</A>
+<B>Up:</B> <A NAME="tex2html78" HREF="hyper.html">Deterministic Brownian motion  in </A>
+<B> Previous:</B> <A NAME="tex2html72" HREF="node5.html">Application to hypermeander</A>
+<BR> <P>
+<H1><A NAME="SECTION00030000000000000000">Numerical illustration</A></H1>
+<P>
+The prediction of quasi-Brownian behaviour made in the previous
+section could be verified within the limits of the model system, in the
+style of [<A HREF="node9.html#dhd95">9</A>] or [<A HREF="node9.html#mb96">13</A>]. This, however, would be
+essentially a numerical check of rigorously proved statements, and so
+it is more interesting to observe this type of behaviour in a
+particular reaction-diffusion system. There are a few papers in which
+hypermeandering spiral waves were reported; not all of them were we
+able to reproduce. So, the cubic FitzHugh-Nagumo model with 
+parameters reported in [<A HREF="node9.html#winfree91">7</A>] as providing a hypermeander,
+did show a rather complicated behaviour,  -- however, in our
+experiments this complicated behaviour only lasted a few dozens of
+spiral revolutions, whereafter standard flower-like meander
+established. The Oregonator model with parameters described in
+[<A HREF="node9.html#jahnke91">8</A>] showed complicated and obviously not flower-like tip
+trajectory. However, that trajectory remained compact for the longest
+time scales we followed it (up to  <IMG WIDTH=66 HEIGHT=18 ALIGN=BOTTOM ALT="tex2html_wrap_inline1038" SRC="img88.gif"  > &nbsp;t.u.), which,
+apparently, means that the quotient system had complicated but not
+chaotic dynamics. This is consistent with observations of Plesser &amp;
+M&#252;ller [<A HREF="node9.html#muller">15</A>] of up to four-periodic motions and no chaos in
+Oregonator spiral waves.
+<P>
+Eventually, we have chosen Barkley's model [<A HREF="node9.html#barkleymodel">16</A>] for our
+experiments: 
+<P><A NAME="barkleyPDE">&#160;</A> <IMG WIDTH=551 HEIGHT=69 ALIGN=BOTTOM ALT="eqnarray239" SRC="img89.gif"  > <P>
+for two reasons. First, it is fastest for simulation, which is provided
+by the efficient numeric algorithm of [<A HREF="node9.html#barkleymodel">16</A>]. This
+algorithm, in particular, includes resetting  <IMG WIDTH=18 HEIGHT=18 ALIGN=MIDDLE ALT="tex2html_wrap_inline1040" SRC="img90.gif"  >  to the null-cline
+value 0 or 1 if it becomes too close (closer than  <IMG WIDTH=75 HEIGHT=18 ALIGN=BOTTOM ALT="tex2html_wrap_inline1042" SRC="img91.gif"  > ) to
+one of them, so that in a large number of nodes there is no need to
+compute Laplacian which is zero. Second, we were able to find parameter
+values which produced intensive and persistent hypermeander with
+clearly nonlocal tip trajectory:
+<P><A NAME="barkleyparameters">&#160;</A> <IMG WIDTH=500 HEIGHT=20 ALIGN=BOTTOM ALT="equation250" SRC="img92.gif"  > <P>
+<P>
+Both these aspects are crucial, as the statistical predictions of the
+Theorem required very long experiments. The grid steps were chosen
+ <IMG WIDTH=73 HEIGHT=28 ALIGN=MIDDLE ALT="tex2html_wrap_inline1044" SRC="img93.gif"  > &nbsp;s.u. in space and  <IMG WIDTH=89 HEIGHT=28 ALIGN=MIDDLE ALT="tex2html_wrap_inline1046" SRC="img94.gif"  > &nbsp;t.u. in time.  The time step is
+small enough to obey diffusion stability criterion  <IMG WIDTH=85 HEIGHT=34 ALIGN=MIDDLE ALT="tex2html_wrap_inline1048" SRC="img95.gif"  > , but
+since  <IMG WIDTH=107 HEIGHT=30 ALIGN=MIDDLE ALT="tex2html_wrap_inline1050" SRC="img96.gif"  > , local kinetics of  <IMG WIDTH=18 HEIGHT=18 ALIGN=MIDDLE ALT="tex2html_wrap_inline1040" SRC="img90.gif"  >  variable were
+calculated using implicit version of [<A HREF="node9.html#barkleymodel">16</A>]. This choice
+of computation steps is rather far from giving a fully resolved PDE
+simulation, -- however, the major approximation error produced by the
+implicit calculation of fast local kinetics of  <IMG WIDTH=18 HEIGHT=18 ALIGN=MIDDLE ALT="tex2html_wrap_inline1040" SRC="img90.gif"  > , did not influence
+the symmetry of the model, and change of the dynamic field in one time
+step always remained small. So, we believe that the computational model
+used is of a spatially extended dynamical system with all the required
+symmetry properties, and is suitable for testing the theory considered,
+no matter what its exact relation to the  PDE system
+(<A HREF="node6.html#barkleyPDE">21</A>).<A NAME="tex2html9" HREF="footnode.html#255"><IMG  ALIGN=BOTTOM ALT="gif" SRC="http://cbl.leeds.ac.uk/nikos/figs/foot_motif.gif"></A>
+<P>
+Maximal medium size was  <IMG WIDTH=63 HEIGHT=27 ALIGN=MIDDLE ALT="tex2html_wrap_inline1056" SRC="img97.gif"  > &nbsp;s.u., <I>i.e.</I>  <IMG WIDTH=84 HEIGHT=27 ALIGN=MIDDLE ALT="tex2html_wrap_inline1058" SRC="img98.gif"  >  grid
+nodes. The spiral wave was initiated from cross-gradient initial
+conditions:  <IMG WIDTH=18 HEIGHT=18 ALIGN=MIDDLE ALT="tex2html_wrap_inline1040" SRC="img90.gif"  >  was assigned to 0 in the left half of the medium and
+to 1  in the right half, and  <IMG WIDTH=18 HEIGHT=18 ALIGN=MIDDLE ALT="tex2html_wrap_inline1062" SRC="img99.gif"  >  was assigned to 0 in the bottom
+half of the medium and to <I>a</I>/2 in the upper half. The spiral wave and
+typical tip trajectory are illustrated  in Fig.&nbsp;<A HREF="node6.html#spiral">1</A>.
+<P>
+<P><A NAME="263">&#160;</A><A NAME="spiral">&#160;</A> <IMG WIDTH=868 HEIGHT=308 ALIGN=BOTTOM ALT="figure258" SRC="img100.gif"  > <BR>
+<STRONG>Figure 1:</STRONG> 
+(a) Spiral wave in the medium  <IMG WIDTH=63 HEIGHT=27 ALIGN=MIDDLE ALT="tex2html_wrap_inline1056" SRC="img97.gif"  > &nbsp;s.u. large. Darkness of
+shading shows sum of the values of activator variable  <IMG WIDTH=18 HEIGHT=18 ALIGN=MIDDLE ALT="tex2html_wrap_inline1040" SRC="img90.gif"  >  and
+inhibitor variable  <IMG WIDTH=18 HEIGHT=18 ALIGN=MIDDLE ALT="tex2html_wrap_inline1062" SRC="img99.gif"  > .
+(b) Same, in the medium  <IMG WIDTH=63 HEIGHT=27 ALIGN=MIDDLE ALT="tex2html_wrap_inline1072" SRC="img101.gif"  > &nbsp;s.u. The black line is a piece of
+trajectory of the tip.
+(c) Piece of the tip trajectory during 40&nbsp;t.u.; arrows show begin and
+end of the piece, size of the square is  <IMG WIDTH=62 HEIGHT=27 ALIGN=MIDDLE ALT="tex2html_wrap_inline1074" SRC="img102.gif"  > &nbsp;s.u., cut from the
+medium  <IMG WIDTH=63 HEIGHT=27 ALIGN=MIDDLE ALT="tex2html_wrap_inline1056" SRC="img97.gif"  > &nbsp;s.u.
+<BR>
+<P>
+
+<P>
+This shows that the trajectory looks evidently more complicated than
+regular `flowers' of simple meander, thus it may be called
+hypermeander.  To see evolution of the tip at long times, we used
+histograms of tip position, obtained with bins of  <IMG WIDTH=43 HEIGHT=27 ALIGN=MIDDLE ALT="tex2html_wrap_inline1078" SRC="img103.gif"  >  grid
+cells (see Fig.&nbsp;<A HREF="node6.html#diffusion">2</A>). This solution was followed for about
+ <IMG WIDTH=75 HEIGHT=18 ALIGN=BOTTOM ALT="tex2html_wrap_inline1080" SRC="img104.gif"  >  time steps, or  <IMG WIDTH=65 HEIGHT=18 ALIGN=BOTTOM ALT="tex2html_wrap_inline1082" SRC="img105.gif"  > &nbsp;t.u., when the spiral
+wave has died out by reaching the boundary.
+<P>
+<P><A NAME="272">&#160;</A><A NAME="diffusion">&#160;</A> <IMG WIDTH=855 HEIGHT=352 ALIGN=BOTTOM ALT="figure268" SRC="img106.gif"  > <BR>
+<STRONG>Figure 2:</STRONG> 
+Histogram of the tip position, (a) through the first 800&nbsp;t.u., (b)
+through the whole duration of numerical experiment,  <IMG WIDTH=65 HEIGHT=18 ALIGN=BOTTOM ALT="tex2html_wrap_inline1082" SRC="img105.gif"  > &nbsp;t.u.
+Medium size  <IMG WIDTH=63 HEIGHT=27 ALIGN=MIDDLE ALT="tex2html_wrap_inline1056" SRC="img97.gif"  > &nbsp;s.u. The peak at the far border of panel (b)
+corresponds to the tip attaching the boundary before dying out.
+<BR>
+<P>
+
+<P>
+It can be seen in that figure, that the tip does walk in the plane to
+large distances. We have found that this trajectory is long enough
+to interpret the behaviour of this system in terms of the proposed
+theory.
+<P>
+To do that, we extracted tip path data <I>X</I>(<I>t</I>), <I>Y</I>(<I>t</I>) and  <IMG WIDTH=36 HEIGHT=30 ALIGN=MIDDLE ALT="tex2html_wrap_inline940" SRC="img62.gif"  > ,
+where <I>X</I> and <I>Y</I> were coordinates of the crossing of two isolines,
+<P><A NAME="barkleytip">&#160;</A> <IMG WIDTH=500 HEIGHT=50 ALIGN=BOTTOM ALT="eqnarray276" SRC="img107.gif"  > <P>
+and  <IMG WIDTH=13 HEIGHT=15 ALIGN=BOTTOM ALT="tex2html_wrap_inline836" SRC="img25.gif"  >  was
+the azimuthal angle of  <IMG WIDTH=35 HEIGHT=28 ALIGN=MIDDLE ALT="tex2html_wrap_inline1100" SRC="img108.gif"  >  calculated at the tip point,
+<P><A NAME="barkleyangle">&#160;</A> <IMG WIDTH=536 HEIGHT=20 ALIGN=BOTTOM ALT="equation279" SRC="img109.gif"  > <P>
+The gradient has been calculated by central differences at the corners
+of the computational cell containing the tip, and then bilinearly
+interpolated to the tip point.
+<P>
+The time derivatives  <IMG WIDTH=54 HEIGHT=30 ALIGN=MIDDLE ALT="tex2html_wrap_inline1102" SRC="img110.gif"  > ,  <IMG WIDTH=51 HEIGHT=30 ALIGN=MIDDLE ALT="tex2html_wrap_inline1104" SRC="img111.gif"  >  and  <IMG WIDTH=53 HEIGHT=30 ALIGN=MIDDLE ALT="tex2html_wrap_inline1106" SRC="img112.gif"  >  were
+substituted into (<A HREF="node1.html#tiprot">3</A>,<A HREF="node1.html#tipmov">4</A>) to reconstruct  <IMG WIDTH=29 HEIGHT=19 ALIGN=MIDDLE ALT="tex2html_wrap_inline1108" SRC="img113.gif"  >  and
+ <IMG WIDTH=11 HEIGHT=9 ALIGN=BOTTOM ALT="tex2html_wrap_inline1110" SRC="img114.gif"  > . The numerical differentiation was performed with simplest
+Tikhonov regularisation procedure [<A HREF="node9.html#bakhvalov">17</A>] with regularising
+functional  <IMG WIDTH=100 HEIGHT=32 ALIGN=MIDDLE ALT="tex2html_wrap_inline1112" SRC="img115.gif"  >  equivalent to frequency filtering
+with window  <IMG WIDTH=122 HEIGHT=34 ALIGN=MIDDLE ALT="tex2html_wrap_inline1114" SRC="img116.gif"  > , where the parameter
+ <IMG WIDTH=13 HEIGHT=14 ALIGN=BOTTOM ALT="tex2html_wrap_inline1116" SRC="img117.gif"  >  was chosen 0.06&nbsp;t.u.  The results are shown in
+Figs.&nbsp;<A HREF="node6.html#traj">3</A>, <A HREF="node6.html#attr">4</A> and <A HREF="node6.html#semiattr">5</A>.
+<P>
+<P><A NAME="301">&#160;</A><A NAME="traj">&#160;</A> <IMG WIDTH=732 HEIGHT=667 ALIGN=BOTTOM ALT="figure296" SRC="img118.gif"  > <BR>
+<STRONG>Figure 3:</STRONG> 
+  A piece of trajectory of the quotient system (<A HREF="node1.html#quotient">2</A>) as
+  extracted from the numerical experiment. Here the Cartesian
+  coordinates <I>x</I>, <I>y</I> and <I>z</I> stand for  <IMG WIDTH=16 HEIGHT=18 ALIGN=MIDDLE ALT="tex2html_wrap_inline1124" SRC="img119.gif"  > ,  <IMG WIDTH=15 HEIGHT=19 ALIGN=MIDDLE ALT="tex2html_wrap_inline1126" SRC="img120.gif"  >  and  <IMG WIDTH=11 HEIGHT=9 ALIGN=BOTTOM ALT="tex2html_wrap_inline1110" SRC="img114.gif"  >  of
+  (<A HREF="node1.html#quotient">2</A>), respectively.
+<BR>
+<P>
+
+<P>
+Fig.&nbsp;<A HREF="node6.html#traj">3</A> shows a typical projection of the trajectory in the
+quotient system in the axes  <IMG WIDTH=81 HEIGHT=31 ALIGN=MIDDLE ALT="tex2html_wrap_inline1130" SRC="img121.gif"  > . One loop typically
+consists of a large piece of a fast motion, corresponding to the quick
+jumps of the tip trajectory, and a smaller piece closer to the origin
+with a slower and oscillatory motion, corresponding to the sharp turns
+when the tip nearly stops. This shape of the trajectories in the
+quotient system is reminiscent of Shil'nikov chaos near a loop
+of a saddle-focus.
+Notice that this is close to the mechanism of transition to chaos
+via heteroclinic tangle hypothesised in [<A HREF="node9.html#bk94">3</A>, <A HREF="node9.html#b95">5</A>] based on the
+Barkley's model system.
+<P>
+<P><A NAME="313">&#160;</A><A NAME="attr">&#160;</A> <IMG WIDTH=732 HEIGHT=667 ALIGN=BOTTOM ALT="figure308" SRC="img122.gif"  > <BR>
+<STRONG>Figure 4:</STRONG> 
+Attractor of the system (<A HREF="node1.html#quotient">2</A>), <I>i.e.</I> a very long
+trajectory from the numerical experiment, shown by dots; coordinates are
+the same as in Fig.&nbsp;<A HREF="node6.html#traj">3</A>.
+<BR>
+<P>
+
+<P>
+Fig.&nbsp;<A HREF="node6.html#attr">4</A> shows the general look of the attractor in the quotient
+system, in the same coordinates. It is represented by about 12000
+points chosen equispaced with interval 10&nbsp;t.s. or 0.08&nbsp;t.u.
+<P>
+The accuracy of the computations is
+enough to see that it is a rather compact set, -- however, its fine
+structure is smeared out by the numerical noise.
+<P>
+<P><A NAME="326">&#160;</A><A NAME="semiattr">&#160;</A> <IMG WIDTH=737 HEIGHT=670 ALIGN=BOTTOM ALT="figure321" SRC="img123.gif"  > <BR>
+<STRONG>Figure 5:</STRONG> 
+Attractor in the semi-reduced system extracted
+from numerical experiment, with <I>x</I>, <I>y</I> denoting tip velocity
+components  <IMG WIDTH=22 HEIGHT=28 ALIGN=MIDDLE ALT="tex2html_wrap_inline984" SRC="img73.gif"  >  and  <IMG WIDTH=21 HEIGHT=29 ALIGN=MIDDLE ALT="tex2html_wrap_inline986" SRC="img74.gif"  > , and <I>z</I> still being  <IMG WIDTH=11 HEIGHT=9 ALIGN=BOTTOM ALT="tex2html_wrap_inline1110" SRC="img114.gif"  > .
+<BR>
+<P>
+
+<P>
+Fig.&nbsp;<A HREF="node6.html#semiattr">5</A> shows the attractor in the `semi-reduced' system,
+-- same set of points in different coordinates  <IMG WIDTH=92 HEIGHT=31 ALIGN=MIDDLE ALT="tex2html_wrap_inline1144" SRC="img124.gif"  > . It
+looks clearly even in both <I>x</I> and <I>y</I> directions. Visually, its
+symmetry group may be  <IMG WIDTH=18 HEIGHT=28 ALIGN=MIDDLE ALT="tex2html_wrap_inline1150" SRC="img125.gif"  >  or  <IMG WIDTH=50 HEIGHT=30 ALIGN=MIDDLE ALT="tex2html_wrap_inline968" SRC="img72.gif"  > ; the latter is more likely as
+the  <IMG WIDTH=18 HEIGHT=28 ALIGN=MIDDLE ALT="tex2html_wrap_inline1150" SRC="img125.gif"  > -shape of the central hole of the top view should probably be
+attributed to influence of the square grid, which is naturally more
+noticeable at low propagation speeds.
+<P>
+At any rate, the parity of the attractor in the semi-reduced system
+means that the large-time behaviour should be of Brownian type without
+directed component. To check this, we measured directly the
+mean squared walking distance as function of time (Fig.&nbsp;<A HREF="node6.html#fitted">6</A>).
+<P>
+<P><A NAME="337">&#160;</A><A NAME="fitted">&#160;</A> <IMG WIDTH=572 HEIGHT=402 ALIGN=BOTTOM ALT="figure335" SRC="img126.gif"  > <BR>
+<STRONG>Figure 6:</STRONG> 
+  Mean square of the displacement of the tip <I>I</I>(<I>t</I>) vs time <I>t</I> (dots),
+  and fitting curve (solid line) in logarithmic coordinates. Vertical
+  lines show the fitting range.
+<BR>
+<P>
+
+<P>
+We assumed ergodicity and calculated the mean squared walking 
+distance by splitting the trajectory from the longest experiment onto
+pieces of equal length and averaging the square of distance between
+ends of each piece.  The resulting dependence is shown by dots in
+Fig.&nbsp;<A HREF="node6.html#fitted">6</A> (about 3000 points).
+<P>
+Leftmost part of the graph, for <I>t</I><I><</I>0.5&nbsp;t.u., with slope 2 represents
+differentiability of the trajectories.  The range 0.5-10&nbsp;t.u. is
+characteristic time range of the attractor in the quotient system. At
+the times larger than 10&nbsp;t.u., growth of the displacement due to
+diffusive motion is seen up to times 2000&nbsp;t.u. when averaging time
+intervals become comparable to the length of the experiment, and
+ergodicity fails.
+<P>
+The long-time walking distance is significantly larger than the
+typical size of one meandering petal, and so approximations (<A HREF="node5.html#diff2d">20</A>)
+may be sensible in the scale between 10 and 2000&nbsp;t.u.  We fitted the
+data to (<A HREF="node5.html#diff2d">20</A>) and to a more generic dependence
+<P><A NAME="moregeneric">&#160;</A> <IMG WIDTH=500 HEIGHT=20 ALIGN=BOTTOM ALT="equation344" SRC="img127.gif"  > <P>
+in logarithmic coordinates, using Marquard's method [<A HREF="node9.html#nr">18</A>] with
+equal weights of all points (about 5000) in the range 10-2000&nbsp;t.u.,
+<I>i.e.</I> more than two decades. Fitting by (<A HREF="node5.html#diff2d">20</A>) yielded coefficients
+ <IMG WIDTH=107 HEIGHT=28 ALIGN=MIDDLE ALT="tex2html_wrap_inline1162" SRC="img128.gif"  >  and  <IMG WIDTH=97 HEIGHT=28 ALIGN=MIDDLE ALT="tex2html_wrap_inline1164" SRC="img129.gif"  > , and good agreement with the
+experimental data in two decades of <I>t</I> (see Fig.&nbsp;<A HREF="node6.html#fitted">6</A>).  The
+reliability of this approximation can be seen from fitting the same
+data to (<A HREF="node6.html#moregeneric">25</A>), which yielded  <IMG WIDTH=134 HEIGHT=27 ALIGN=MIDDLE ALT="tex2html_wrap_inline1168" SRC="img130.gif"  > .  Thus,
+the experimental dependence of <I>I</I>(<I>t</I>) in a proper range of <I>t</I> is
+reasonably approximated by (<A HREF="node5.html#diff2d">20</A>), with the hypermeandering
+diffusion coefficient  <IMG WIDTH=117 HEIGHT=30 ALIGN=MIDDLE ALT="tex2html_wrap_inline1174" SRC="img131.gif"  > , <I>i.e.</I> 40 times less than the
+diffusion coefficient of the propagator variable.  So, the hypermeander
+diffusion is rather intensive and hardly can be attributed to the
+numerical noise.
+<P>
+<HR><A NAME="tex2html79" HREF="node7.html"><IMG WIDTH=37 HEIGHT=24 ALIGN=BOTTOM ALT="next" SRC="http://cbl.leeds.ac.uk/nikos/figs/next_motif.gif"></A> <A NAME="tex2html77" HREF="hyper.html"><IMG WIDTH=26 HEIGHT=24 ALIGN=BOTTOM ALT="up" SRC="http://cbl.leeds.ac.uk/nikos/figs/up_motif.gif"></A> <A NAME="tex2html71" HREF="node5.html"><IMG WIDTH=63 HEIGHT=24 ALIGN=BOTTOM ALT="previous" SRC="http://cbl.leeds.ac.uk/nikos/figs/previous_motif.gif"></A>   <BR>
+<B> Next:</B> <A NAME="tex2html80" HREF="node7.html">Discussion</A>
+<B>Up:</B> <A NAME="tex2html78" HREF="hyper.html">Deterministic Brownian motion  in </A>
+<B> Previous:</B> <A NAME="tex2html72" HREF="node5.html">Application to hypermeander</A>
+<P><ADDRESS>
+<I>Vadim Biktashev <BR>
+Tue Nov 25 16:48:21 GMT 1997</I>
+</ADDRESS>
+</BODY>
+</HTML>

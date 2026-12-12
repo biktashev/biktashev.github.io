@@ -1,0 +1,45 @@
+This is BibTeX, Version 0.99c (Web2C 7.4.5)
+The top-level auxiliary file: fhnrfs.aux
+The style file: agsm.bst
+Database file #1: fhnrfs.bib
+You've used 32 entries,
+            2638 wiz_defined-function locations,
+            843 strings with 9407 characters,
+and the built_in function-call counts, 15274 in all, are:
+= -- 1369
+> -- 964
+< -- 0
++ -- 292
+- -- 284
+* -- 1387
+:= -- 2905
+add.period$ -- 37
+call.type$ -- 32
+change.case$ -- 253
+chr.to.int$ -- 32
+cite$ -- 32
+duplicate$ -- 448
+empty$ -- 1002
+format.name$ -- 396
+if$ -- 2930
+int.to.chr$ -- 1
+int.to.str$ -- 0
+missing$ -- 29
+newline$ -- 104
+num.names$ -- 196
+pop$ -- 79
+preamble$ -- 1
+purify$ -- 256
+quote$ -- 0
+skip$ -- 327
+stack$ -- 0
+substring$ -- 1046
+swap$ -- 96
+text.length$ -- 0
+text.prefix$ -- 0
+top$ -- 0
+type$ -- 128
+warning$ -- 0
+while$ -- 181
+width$ -- 0
+write$ -- 467

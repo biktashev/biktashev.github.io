@@ -1,0 +1,23 @@
+The  Long  QT  syndrome  (LQTS)  is   an   inherited   disorder   in   which
+repolarisation of cardiac ventricular cells is prolonged. Patients with  the
+LQTS are at an  increased  risk  of  ventricular  cardiac  arrhythmias.  Two
+phenotypes of the inherited LQTS are caused by defects in K+ channels  (LQT1
+and LQT2) and one by defects in Na+ channels (LQT3). Patients with LQT1  are
+more likely to have self terminating arrhythmias than those with  LQT3.  The
+aim of this computational study was  to  propose  an  explanation  for  this
+finding by comparing the vulnerability of  normal  and  LQT  tissue  to  re-
+entry, and estimating the likelihood of self termination by  motion  of  re-
+entrant waves to an inexcitable boundary in simulated LQT1,  LQT2  and  LQT3
+tissue. We modified a model of mammalian cardiac cells to simulate  LQT1  by
+reducing maximal IKs conductance, LQT2 by reducing maximal IKr  conductance,
+and  LQT3  by  preventing  complete  inactivation  of  INa  channels.   Each
+simulated phenotype was incorporated into a computational  model  of  action
+potential  propagation  in  one  and  two  dimensional  homogenous   tissue.
+Simulated LQT tissue was no  more  vulnerable  to  re-entry  than  simulated
+normal tissue, but the motion of re-entrant waves in simulated  LQT1  tissue
+was between two and five times greater than the motion of  re-entrant  waves
+in  simulated  LQT2  and  LQT3  tissue.  These  findings  suggest  that  LQT
+arrhythmias do not result from  increased  vulnerability  to  re-entry,  and
+that re-entry once initiated is more likely to self-terminate by  moving  to
+an inexcitable tissue boundary in LQT1 than in LQT2 and LQT3.  This  finding
+is consistent with clinical observations.

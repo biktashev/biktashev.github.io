@@ -1,0 +1,6 @@
+eqs.pdf : main text (PDF)
+eqs.pdf.gz : main text (PDF.gz)
+appendix.pdf : textual appendix
+fig2a.mpg : movie illustration for figure 2a
+fig2b.mpg : movie illustration for figure 2b
+fig2c.mpg : movie illustration for figure 2c
