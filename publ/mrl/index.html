@@ -1,0 +1,44 @@
+<!DOCTYPE HTML PUBLIC '-//W3C//DTD HTML 4.01 Transitional//EN'>
+<html>
+  <head>
+    <title>
+      Exponential integrators for a Markov chain model of the fast sodium channel of cardiomyocytes
+    </title>
+  </head>
+
+  <body>
+    <h1 align='center'>
+      Exponential integrators for a Markov chain model of the fast sodium channel of cardiomyocytes
+    </h1>
+
+<p align='center'>
+  Tom&aacute;&#x0161; Star&yacute;, Vadim N. Biktashev, 
+</p>
+
+<p align='center'><em>
+  Submitted to TBME: 2014/06/25. Revised: 2014/09/17. Accepted: 2014/10/21
+</em></p>
+
+
+<p>
+The modern Markov chain models of ionic channels in excitable membranes are numerically stiff. The popular numerical methods for these models require very small time steps to ensure stability. Our objective is to formulate and test two methods addressing this issue, so that the timestep can be chosen based on accuracy rather than stability. Both proposed methods extend Rush-Larsen technique, which was originally developed to Hogdkin-Huxley type gate models.  One method, ``Matrix Rush-Larsen'' (MRL) uses a matrix reformulation of the Rush-Larsen scheme, where the matrix exponentials are calculated using precomputed tables of eigenvalues and eigenvectors. The other, ``hybrid operator splitting'' (HOS) method exploits asymptotic properties of a particular Markov chain model, allowing explicit analytical expressions for the substeps. We test both methods on the Clancy and Rudy (2002) $\INa$ Markov chain model. With precomputed tables for functions of the transmembrane voltage, both methods are comparable to the forward Euler method in accuracy and computational cost, but allow longer time steps without numerical instability. We conclude that both methods are of practical interest. MRL requires more computations than HOS, but is formulated in general terms which can be readily extended to other Markov Chain channel models, whereas the utility of HOS depends on the asymptotic properties of a particular model. The significance of the methods is that they allow a considerable speed-up of large-scale computations of cardiac excitation models by increasing the time step, while maintaining acceptable accuracy and preserving numerical stability.
+</p>
+
+
+
+<p>DOI: <a href='http://dx.doi.org/10.1109/TBME.2014.2366466'>http://dx.doi.org/10.1109/TBME.2014.2366466</a></p>
+<p>Official IEEE link: <a href='http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=6948240&filter%3DAND%28p_IS_Number%3A7061913%29'>http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=6948240&filter%3DAND%28p_IS_Number%3A7061913%29</a></p>
+<p> Preprint and/or other related files:</p>
+<a href='mrl.pdf'> main text (PDF) (357K)</a> <br />
+<a href='supplement.pdf'> textual appendix (PDF) (293K)</a> <br />
+<a href='cell_model.tgz'> the source code and numerical data with an implementation of our method (tarred and gzipped directory with plain text files), as submitted to TBME (1.9M)</a> <br />
+<a href='cell_model_fine.tgz'> same, the finer version, data with voltage step 0.01 mV. (17.6M)</a> <br />
+
+Copyright IEEE (2014)
+
+<hr />
+<a href='../index.html'>
+Back to Vadim Biktashev's list of publications
+</a>
+</body>
+</html>

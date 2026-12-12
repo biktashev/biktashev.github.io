@@ -1,0 +1,1825 @@
+\documentclass[%
+  aps,%
+  pre,%
+  showpacs,%
+  twocolumn,%
+  a4paper%
+]{revtex4}
+
+\usepackage{amsfonts}
+\usepackage{amsmath}
+\usepackage{graphics}
+\usepackage{theorem}
+\usepackage{times}
+
+\sloppypar
+
+% Key saving macros
+
+\renewcommand{\@}{\partial}
+\renewcommand{\Bar}[1]{\overline{#1}}
+\newcommand{\const}{\mathrm{const}}
+\renewcommand{\d}{\mathrm{d}}
+\renewcommand{\det}[1]{\mathrm{det}\left(#1\right)}
+\newcommand{\df}[2]{\frac{\@{#1}}{\@{#2}}}
+\newcommand{\ddf}[2]{\frac{\@^2{#1}}{\@{#2}^2}}
+\newcommand{\Df}[2]{\frac{\d{#1}}{\d{#2}}}
+\newcommand{\eq}[1]{(\ref{#1})}
+\def\eqtwo(#1,#2){(\ref{#1},\ref{#2})}
+\newcommand{\Fig}[1]{Figure~\ref{#1}}
+\newcommand{\fig}[1]{fig.~\ref{#1}}
+\newcommand{\figs}[1]{figures~\ref{#1}}
+\newcommand{\Mx}[1]{\left[\begin{array}{cccccccc}#1\end{array}\right]}
+\newcommand{\Real}{\mathbb{R}}
+\renewcommand{\sec}[1]{Section~\ref{#1}}
+\newcommand{\Sec}[1]{Section~\ref{#1}}
+\newcommand{\secs}[1]{Sections~\ref{#1}}
+\newcommand{\Tr}[1]{\mathrm{Tr}\left(#1\right)}
+
+\newcommand{\cm}{\ensuremath{\mathrm{cm}}} % centimeter
+\newcommand{\ms}{\ensuremath{\mathrm{ms}}} % millisecond
+\newcommand{\mS}{\ensuremath{\mathrm{mS}}} % milliSiemen (==mmho)
+\newcommand{\mV}{\ensuremath{\mathrm{mV}}} % millivolt
+\newcommand{\uA}{\ensuremath{\mu\mathrm{A}}} % microampere
+\newcommand{\uF}{\ensuremath{\mu\mathrm{F}}} % microfarad
+
+{\theorembodyfont{\rmfamily}\newtheorem{defn}{Definition}}
+
+\begin{document}
+
+\title{Comparison of Asymptotics of Heart and Nerve Excitability}
+
+\author{Rebecca Suckley}
+
+\author{Vadim N. Biktashev}
+\affiliation{Department of Mathematical Sciences, Liverpool University, 
+   Mathematics \& Oceanography Building, Peach Street, Liverpool, L69 7ZL, UK}
+
+\date{Feb 11, 2003 (submitted); May 12, 2003 (revised)} %{Accepted to PRL subject to technical comments: April 1, 2003}
+
+\begin{abstract}
+We analyse the asymptotic structure of two classical models of
+mathematical biology, the models of electrical action by
+Hodgkin-Huxley (1952) for a giant squid axon and by Noble (1962) for
+mammalian Purkinje fibres. We use the procedure of parametric
+embedding to formally introduce small parameters in these
+experiment-based models. Although one of the models was designed as a
+modification of the other, their structure with respect to the small
+parameters appears to be entirely different: Hodgkin-Huxley's model
+has two slow and two fast variables, while Noble's model has one slow
+variable, two fast variables and one superfast variable. The singular
+perturbation theory of these models adequately reproduces some
+features of the accurate numeric solutions, such as excitability and
+the shape of the voltage upstroke, but fails to reproduce other
+features, such as the relatively slow return from the excited state,
+compared to the speed of the upstroke. We present arguments towards
+the viewpoint that contrary to the conjecture proposed by Zeeman
+(1972), for these two models this failure is an inevitable consequence
+of the Tikhonov-style appearance of the small parameters, and a more
+adequate asymptotic description may only be achieved with small
+parameters entering the equations in a significantly different way.
+\end{abstract}
+
+\pacs{87.10.+e}
+
+\maketitle
+
+
+\section{Introduction}\label{introsec}
+
+The idea of the present study came from a 1972 paper by Zeeman
+\cite{Zeeman-1972}, which was one in his series of works dedicated to
+possible applications of the then new catastrophe theory
+\cite{Zeeman-collection}. In that paper, Zeeman has analysed an
+apparent difference between two sorts of biological excitable systems,
+nerve and heart, and conjectured that this difference may come as a
+consequence of them being described by singularly perturbed systems of
+equations, with the slow manifolds demonstrating catastrophes of
+different types. Amazingly, in the following 30 years, there were no
+published papers directly testing this conjecture. To fill in this
+gap, was one reason to undertake this study.
+
+
+
+The other reason was more practical. Mathematical models describing
+biological excitable systems, particularly nerve and heart tissues,
+are historically the first, and so far the best, in terms of
+quantitative description of truly biological phenomena, based on solid
+experimental information. A special place in this set belongs to
+Hodgkin and Huxley's \cite{HH} model of the squid giant axon, and
+Noble's \cite{N62} model of the cells of Purkinje fibres of mammalian
+heart. These were historically the first and still the simplest in
+that family. Since then, the progress in development of realistic
+models of different kinds of cells has been enormous, and the current
+models achieve remarkable complexity and accuracy, particularly for
+cardiac cells \cite{Marder-Prinz-2002,Noble-2002}. One disappointing,
+from a theoretical physicist's point of view, feature of all these
+models is a seemingly absolute necessity of numerical treatment, since
+they are high-order (at least, of order four, as for both HH and N62)
+nonlinear systems of differential equations, and do not admit exact
+analytical solution. Purely numerical study, however good the
+computers may be, always has well known disadvantages, e.g. lack of
+insight into dependence of the solutions on the parameters. Thus, from
+the very beginning there were attempts to understand the behaviour of
+the solutions in these models by some asymptotic methods, and to
+devise simpler models that admit analytical treatment. The most
+prominent example of such study was the paper by FitzHugh
+\cite{FitzHugh-1961}, who has shown that a modification of the van der
+Pol's nonlinear oscillator can demonstrate qualitative properties very
+similar to those of the HH system, and that a collection of
+appropriate two-dimensional projections of the four-dimensional
+trajectories of the HH system look similar to the phase portrait of
+the modified van der Pol system. When considered as a singularly
+perturbed system, FitzHugh's system allowed a qualitative analysis
+explaining its main features \emph{without using a computer}. Ever
+since, FitzHugh's system and its numerous variations are very popular
+as simple systems qualitatively similar to real excitable systems, and
+allowing both a better qualitative understanding, and a more efficient
+numerical treatment of large numbers of excitable cells, than
+detailed, realistic models. Yet, these simplified models are only in
+qualitative and not in quantitative agreement with the real
+systems. Moreover, these simplified models are not in any way
+\emph{derived} from the realistic systems, and therefore there is no
+way to be sure that they reproduce even the qualitative effects
+correctly.
+
+
+This makes a case for deriving simplified models from realistic
+models, by exploiting their real properties, via a clearly defined set
+of assumptions and transformations. One such attempt made as early as
+1973 by Krinsky and Kokoz \cite{Krinsky-Kokoz-1973} who have
+considered the HH system as a singularly perturbed system to reduce
+its order to three, and an \textit{ad hoc} empirical observation to
+further reduce it to two, which ended up with a system whose phase
+portrait looked similar to that of the FitzHugh's system, but already
+without any small parameters left. Although very interesting in a
+historical perspective, that paper failed to have a more lasting
+impact in its time, in particular, because the \textit{ad hoc} methods
+used there could not be transferred to more sophisticated models.
+
+
+With the advent of computational biology of extended biological
+systems including large numbers of excitable elements, such as large
+neural networks or whole heart, the question of faithful
+simplifications of detailed models gains more and more of practical
+importance. Various kinds of simplified models of excitable systems,
+such as FitzHugh and its variations, and even further caricature-like
+simplifications, such as integrate-and-fire neurons, cellular automata
+etc, have been used in large scale computations as a ``poor man's
+substitute'' of realistic models. Now the level of understanding
+achievable at such caricature level is to a considerable extent
+exhausted. On the other hand, the development of computer technology
+itself has not been in pace with the demand from applications, e.g. in
+biomedical engineering in cardiology. There have been several attempts
+to develop models which would mimic the properties of realistic models
+but would be less computational expensive, see
+e.g. \cite{%
+  Aliev-Panfilov-1996,%
+  Fenton-Karma-1998,%
+  Duckett-Barkley-2000,%
+  Panfilov-etal-2002%
+}. 
+However, all these attempts so far have been, at least in some points,
+phenomenological, and thus have the same principal disadvantages as
+the FitzHugh's attempt, i.e. lack of confidence in quantitative and
+perhaps even qualitative predictions. Hence, development of methods of
+reliable and verifiable derivation of simplified models, qualitatively
+and quantitatively reproducing relevant properties of the detailed
+models, or deviating from them in a controllable way, can present a
+considerable advantage for computations for applications.  We believe
+that the methods of such derivations should be developed starting from
+the simplest cases, and then generalised to more sophisticated
+models. The present paper deals with the two simplest cases.
+
+The structure of this paper is as follows.
+In \sec{modelssec} we introduce Hodgkin and Huxley (1952) and Noble's
+(1962) systems of equations.
+In \sec{theorysec} we present the relevant bits of the singular
+perturbation theory of fast-slow systems, such as the concepts of fast
+foliation and slow manifold.
+\Sec{toysec} describes two Zeeman's toy models and their analysis, as
+an illustration of the method we use later for HH and N62.
+\Sec{embeddingsec} describes parametric embedding, the formal
+procedure of introducing artificial small parameters to enable
+asymptotic treatment of experiment-based models, which do not have
+parameters but only experimentally measured constants.
+In \sec{speedssec} we analyse the relative speeds of the four
+variables in both HH and N62 models, to assign them the roles of slow
+and fast variables.
+The main results are presented in \secs{HHsec} and \ref{N62sec}, where
+we apply all the described methods to the HH and N62 models.
+The discussion of the results is presented in \sec{discussionsec}.
+
+\section{Hogkin-Huxley's 1952 and Noble's 1962 systems of equations}
+\label{modelssec}
+
+Both HH and N62 systems of equations can be written in the same form, 
+%
+\begin{eqnarray}
+\Df{E}{t} & = & C_M^{-1} f_E(E,h,m,n), 	\nonumber \\
+\Df{h}{t} & = & \alpha_{h}(E) (1-h) - \beta_{h}(E) h 
+	= (\Bar{h}(E)-h)/\tau_{h}(E),	\nonumber \\
+\Df{m}{t} & = & \alpha_{m}(E) (1-m) - \beta_{m}(E) m 
+	= (\Bar{m}(E)-m)/\tau_{m}(E),	\nonumber \\
+\Df{n}{t} & = & \alpha_{n}(E) (1-n) - \beta_{n}(E) n 
+	= (\Bar{n}(E)-n)/\tau_{n}(E), 	\label{eq:1}
+\end{eqnarray}
+%
+where
+\begin{eqnarray*}
+   f_E (E,h,m,n) &=& (\Bar{g}_{K}n^{4}+\Bar{g}_{K_{1}}(E))(E_K-E) \\
+		&& + (\Bar{g}_{Na}m^{3}h+\Bar{g}_{Na_{1}})(E_{Na}-E) \\
+		&& +  \Bar{g}_{l}(E_l-E)
+\end{eqnarray*}
+%
+is the total current passing through the membrane measured in
+$\uA/\cm^2$, $t$ is time measured in $\ms$,
+$E$ is the transmembrane voltage measured in $\mV$,
+$E_k$, $k=Na,K,l$ are the reversal potentials of sodium, potassium and
+leakage currents respectively, measured in the same scale as $E$,
+$\Bar{g}_{k}$ are corresponding maximal specific conductance's in
+$\textrm{mmho}/\cm^2$,
+$n$, $m$, $h$ are dimensionless ``gating'' variables,
+$C_M$ is the specific membrane capacitance in $\uF/\cm^2$,
+$\alpha_j(E)$, $\beta_j(E)$, $j=h,m,n$, are gates opening and closing
+rates in $\ms^{-1}$,
+$\Bar{j}(E)=\alpha_j/(\alpha_j+\beta_j)$ are the gates instant
+equilibrium values, and
+$\tau_j(E)=1/(\alpha_j+\beta_j)$ are the gates dynamics time scales in
+$\ms$.
+The standard values of parameters and forms of the functions used in
+\eq{eq:1} are different for HH and N62 models, and are summarised in
+Table~\ref{tab:parameters}.
+
+
+\begin{table}
+\newcommand{\SmallStrut}{\rule[-2ex]{0pt}{6ex}}
+\newcommand{\Strut}{\rule[-4ex]{0pt}{8ex}}
+\begin{tabular}{|p{0.2\linewidth}|p{0.35\linewidth}|p{0.35\linewidth}|}
+\hline
+ & & \\
+Parameter/ & Hodgkin-Huxley  & Noble 1962 \\
+Function   &  System         & System \\
+ & & \\
+\hline
+$C_{M}$ & 
+	$1$ & 
+	$12$ \\\hline
+$\alpha_{m}(E)$ & \Strut
+	$\displaystyle \frac{0.1(-E+25)}{e^{\frac{-E+25}{10}}-1}$ & 
+	$\displaystyle \frac{0.1(-E-48)}{(e^{\frac{(-E-48)}{15}}-1)}$ \\\hline
+$\alpha_{n}(E)$ & \Strut
+	$\displaystyle \frac{0.01(-E+10)}{(e^{\frac{-E+10}{10}}-1)}$ & 
+	$\displaystyle \frac{0.0001(-E-50)}{(e^{\frac{(-E-50)}{10}}-1)}$ \\\hline
+$\alpha_{h}(E)$ & \SmallStrut
+	$\displaystyle 0.07e^{\frac{-E}{20}}$ &
+	$\displaystyle 0.17e^{\frac{(-E-90)}{20}}$ \\\hline
+$\beta_{m}(E)$ & \Strut
+	$\displaystyle 4e^{\frac{-E}{18}}$ & 
+	$\displaystyle \frac{0.12(E+8)}{(e^{\frac{(E+8)}{5}}-1)}$ \\\hline
+$\beta_{n}(E)$ & \SmallStrut
+	$\displaystyle 0.125e^{\frac{-E}{80}}$ &
+	$\displaystyle 0.002e^{\frac{(-E-90)}{80}}$ \\\hline
+$\beta_{h}(E)$ & \Strut
+	$\displaystyle \frac{1}{(e^{\frac{-E+30}{10}}+1)}$ & 
+	$\displaystyle \frac{1}{(e^{\frac{(-E-42)}{10}}+1)}$ \\\hline
+$\Bar{g}_{Na}$ & 
+	$120$ & 
+	$400$ \\\hline
+$\Bar{g}_{Na_{1}}$ & 
+	$0$ & 
+	$0.14$ \\\hline
+$\Bar{g}_{K}$ 
+	& $36$ 
+	& $1.2$ \\\hline
+$\Bar{g}_{K_{1}}(E)$ 
+	& $0$ & \SmallStrut 
+	$\displaystyle 1.2e^{\frac{(-E-90)}{50}}$ \\
+ & & 	$\displaystyle \quad 
+		\mbox{}+0.015e^{\frac{(E+90)}{60}}$ \strut \\ \hline
+$\Bar{g}_{l}$ & 
+	$0.3$ & 
+	$0$ \\\hline
+$E_{Na}$ & 
+	$115$ & 
+	$40$ \\\hline
+$E_{K}$ & 
+	$-12$ & 
+	$-100$ \\\hline
+$E_{l}$ & 
+	$10.613$ & 
+	$-60$ \\\hline
+\end{tabular}
+\caption{Parameters and functions of the Hodgkin-Huxley and Noble 1962
+models.}
+\label{tab:parameters}
+\end{table}
+
+In the original Hodgkin and Huxley paper \cite{HH}, the transmembrane
+voltage $V$ was measured with respect to the resting potential, and in
+the direction opposite to the one accepted later, so the variable $V$
+of \cite{HH} and the variable $E$ in \eq{eq:1} are related by
+\[ 
+  E =  - V 
+\]
+and the resting potential in HH model corresponds to $E=0$ by
+definition; in fact, parameter $E_l$ was not measured but chosen with
+a high precision to ensure that.
+
+
+N62 model was formulated in terms of true experimentally observed
+potentials. It was obtained by modifications of the HH system, taking
+into account the differences in the electrophysiology of the membrane
+of Purkinje cells in mammalian hearts from the membrane of the giant
+squid axon, known at that time. The most obvious change is a 100-fold
+increase in the value of $\tau_n(E)$, which corresponds to a much
+longer plateau of the action/pacemaker potential duration in Purkinje
+cells compared to that in the nerve membrane. The differences between
+various voltage-dependent functions in these two models are
+illustrated in \fig{gate-properties}.
+
+\begin{figure}
+\includegraphics{fig1}
+\caption{
+Properties of the channel gates in the Hodgkin-Huxley system (HH) and
+Noble's 1962 system (N62).
+%
+(a,b) The quasi-stationary values of the gates
+$y=\Bar{m},\Bar{h},\Bar{n}$ in HH (a) and N62 (b) systems.
+Solid lines: $\Bar{m}(E)$, 
+dash-dotted lines: $\Bar{h}(E)$,
+dashed lines: $\Bar{n}(E)$.
+%
+(c,d) The time scales $\tau$ in HH (c) and N62 (b) systems.
+Solid lines: $\tau_m(E)$,
+dash-dotted lines: $\tau_h(E)$, 
+dashed lines: $\tau_n(E)$ in (c) and $0.01 \tau_n(E)$ in (d). 
+%
+}
+\label{gate-properties}
+\end{figure}
+
+
+\begin{figure}
+\includegraphics{fig2}
+\caption{
+(a) Action potential in the Hodgkin-Huxley's system: solution for the
+initial point $(E,m,n,h)=(15,0.0530,0.5961,0.3177)$.
+%
+(b) Pacemaker potential to Noble's system: solution for the initial point
+$(E,n,m,h)=(-70.6426,0.3276,0.0786,0.6025)$. 
+%
+The labels mark feature points of the graphs referred to in the
+asymptotic analysis to follow.
+}
+\label{potentials}
+\end{figure}
+
+
+Figure~\ref{potentials} is the action and pacemaker potentials for the
+above system of equations~(\ref{eq:1}). The HH action potential,
+i.e. time course of the transmembrane voltage after a relatively small
+but over-threshold deviation from the stable resting state, has a
+triangular shape and relatively short duration. The N62 pacemaker
+potentials, i.e. time course of the transmembrane potential during
+spontaneous oscillations, are much longer and have a more rectangular
+shape, with the characteristic ``overshot'' spikes labelled by ``B''.
+
+The difference in the morphology and in quantitative characteristics
+of the solutions of the two models is well understood
+physiologically. In this study, we aim to see what mathematical
+features of these systems provide for these differences, particularly
+the qualitative ones. Zeeman \cite{Zeeman-1972} suggested that this
+difference may be understood in terms of asymptotic properties of the
+underlying models considered as singularly perturbed ``fast-slow''
+systems, and suggested two \textit{a priori} model systems
+demonstrating the required features. In this study, we will use the
+same asymptotic approach as Zeeman did, but base the analysis on
+actual HH and N62 models. Although the asymptotic theory of fast-slow
+systems is well known (see e.g. \cite{Arnold-etal-1994}), we give its
+brief overview in the next section, for reader's convenience and also
+to introduce the terms and notations we use later.
+
+\section{The singular perturbation theory of the fast-slow
+systems}\label{theorysec}
+
+We consider a system of $k_1+k_2$ first-order autonomous ordinary
+differential equations for $k_1+k_2$ dynamic variables, of which $k_1$
+are ``slow'' and $k_2$ are ``fast''. We denote the vector of slow
+variables $x_1\in\Real^{k_1}$ and the vector of fast variables
+$x_2\in\Real^{k_2}$. Then the system of equations is
+%
+\begin{eqnarray}
+\Df{x_1}{t} &=& f_1(x_1,x_2), 		 \label{slow}\\
+\epsilon \Df{x_2}{t} &=& f_2(x_1,x_2) \label{fast}
+\end{eqnarray}
+%
+where $\epsilon>0$ is a small parameter. The transformation of time
+$t=\epsilon T$ brings this system to the form
+%
+\begin{eqnarray}
+\Df{x_1}{T} &=& \epsilon f_1(x_1,x_2), \label{Slow}\\
+\Df{x_2}{T} &=& f_2(x_1,x_2). 		 \label{Fast}
+\end{eqnarray}
+%
+Systems \eqtwo(slow,fast) (the slow-time system) and \eqtwo(Slow,Fast)
+(the fast-time system) are equivalent to each other for every fixed
+$\epsilon>0$, but have different properties in the limit
+$\epsilon\rightarrow+0$.
+
+The fast-time system at $\epsilon=0$ becomes
+%
+\begin{eqnarray}
+\Df{x_1}{T} &=& 0, 			\label{VerySlow}\\
+\Df{x_2}{T} &=& f_2(x_1,x_2), 		\label{VeryFast}
+\end{eqnarray}
+%
+which means that the slow variables $x_1$ remain constant, and only
+the fast variables $x_2$ vary. A condition $x_1=x_1^0$ for a constant
+$x_1^0$ defines a $k_2$-dimensional manifold
+$\{(x_1^0,x_2)\,|\,x_2\in\Real^{k_2}\}$ in the phase space of the
+system $\{(x_1,x_2)\}=\Real^{k_1+k_2}$. All such manifolds for all
+possible $x_1^0\in\Real^{k_1}$ fill the whole of the phase space
+$\Real^{k_1+k_2}$. This $k_1$-parametric family of non-intersecting
+$k_2$-dimensional manifolds filling the whole $k_1+k_2$-dimensional
+space is called the \emph{fast foliation} of that space, because it
+describes evolution of the system on the fast time scale. Each of the
+manifolds $x_1=x_1^0$ makes a \emph{leaf} of the fast foliation.
+
+
+The slow-time system at $\epsilon=0$ becomes
+%
+\begin{eqnarray}
+\Df{x_1}{t} &=& f_1(x_1,x_2), 		\label{veryslow}\\
+ 0 &=& f_2(x_1,x_2), 			\label{veryfast}
+\end{eqnarray}
+%
+i.e. a system of differential equations \eq{veryslow} with finite
+constraints \eq{veryfast}. The finite constraints define a
+$k_1$-dimensional manifold in the $k_1+k_2$ dimensional phase space,
+which is called the \emph{slow manifold}. This also defines the fast
+variables $x_2$ as implicit functions of the slow variables,
+$x_2=X(x_1)$, which reduces the original system of $k_1+k_2$ equations
+to the $k_1$ equations on the slow manifold, that can be written in
+the form
+%
+\begin{equation}
+\Df{x_1}{t} = f_1(x_1,X(x_1)). 	\label{reduced}\\
+\end{equation}
+%
+If explicit solution of \eq{veryfast} in the form $x_2=X(x_1)$ is
+possible, i.e. if the slow variables $x_1$ can be chosen as
+coordinates on the slow manifold, the procedure is often called an
+\emph{adiabatic elimination} of the fast variables $x_2$. Otherwise,
+the procedure still can be used, but another system of coordinates on
+the slow manifold is required.
+
+The rigorous grounds for the asymptotic analysis of fast-slow systems
+has been laid down by classical theorems due to Tikhonov (1952)
+\cite{Tikhonov-1952} and Pontryagin (1957) \cite{Pontryagin-1957}.
+
+Tikhonov's theorem states conditions when a typical solution of the
+exact system starts with initial conditions at a point $(x_1^0,x_2^0)$
+demonstrates a ``regular'' behaviour, which consists of two parts. The
+first part of a regular solution is a transient period lasting for the
+time interval $t\propto \epsilon$ or $T\propto 1$, close to the
+solution of \eq{VeryFast} within the leaf $x_1=x_1^0$ starting from
+$(x_1^0,x_2^0)$ and approaching the point $(x_1^0,X(x_1^0))$. The
+second part is slow motion along the slow manifold, it runs on the
+time scale $t\propto1$ or $T\propto\epsilon^{-1}$ and the solution
+remains close to the solution of \eq{reduced} with $x_2=X(x_1)$ with
+initial conditions $(x_1^0,X(x_1^0))$. Apart from the technical
+conditions, the essential assumption for this regular behaviour are
+that the slow part of the trajectory goes within an attracting region
+of the slow manifold, defined as set of equilibria of the fast
+subsystems \eq{VeryFast} that are stable (attractive) in linear
+approximation, and that the initial point $(x_1^0,x_2^0)$ is within
+the basin of attraction of the equilibrium $(x_1^0,X(x_1^0))$ in terms
+of the fast-time system (\ref{Slow},\ref{Fast}).
+
+Pontryagin's theorem states conditions for the trajectories leaving
+off the slow manifold to start movement along the fast
+foliation. Typically, that happens when a trajectory moving along the
+slow manifold reaches the boundary of the attracting region of that
+manifold, provided that the slow trajectory is transversal to that
+boundary. If after taking off the slow manifold, the trajectory then
+happens to be in the basin of another stable part of the slow
+manifold, then, by Tikhonov's theorem, it will again have a quick
+transient along the fast foliation with subsequent slow motion along
+the slow manifold.
+
+Thus, a trajectory with a regular behaviour in a fast-slow system will
+consist of slow and fast pieces. Transition from fast to slow motion
+happens when a fast piece of trajectory reaches the slow manifold; and
+transition from slow to fast motion happens when a slow piece of
+trajectory reaches the boundary of the attracting region of the slow
+manifold. The slow pieces of trajectory are described by a system of
+$k_1$ differential equations, and the fast pieces are described by a
+system of $k_2$ differential equations. That means, both systems are
+simpler than the original system, thus may admit analytical solution,
+more exhaustive qualitative analysis, or at least be easier for
+numerical treatment, due to a smaller dimensionality and absence of
+the small parameter.
+
+For the purposes of this paper, we will ignore some fine details that
+make life more complicated than the above idealised picture. E.g., the
+exact moment of the take-off at a small but fixed value of the small
+parameter, depends on the initial conditions in a nontrivial way;
+namely, some very small fraction of trajectories continue to travel
+along the slow manifold well into the repelling region before taking
+off (so called ``duck'' solutions). A more detailed discussion of this
+and other related questions and a comprehensive bibliography can be
+found in \cite{Arnold-etal-1994}.
+
+Tikhonov \cite{Tikhonov-1952} also presented a generalisation of the
+reduction theorem, for hierarchical systems that depend on more than
+one small parameter, for instance,
+%
+\begin{eqnarray}
+                      \Df{x_1}{t} &=& f_1(x_1,x_2,x_3), 
+	\qquad x_1\in\Real^{k_1}, \nonumber\\
+\epsilon_1            \Df{x_2}{t} &=& f_2(x_1,x_2,x_3), 
+	\qquad x_2\in\Real^{k_2}, \nonumber \\
+\epsilon_1 \epsilon_2 \Df{x_3}{t} &=& f_3(x_1,x_2,x_3), 
+	\qquad x_3\in\Real^{k_3}, \label{hierarchical}
+\end{eqnarray}
+%
+where simultaneously $\epsilon_1\rightarrow+0$ and
+$\epsilon_2\rightarrow+0$. In this case, a typical trajectory would
+consist of
+\begin{enumerate}
+\item a superfast part when only $x_3$ change while $x_1$ and $x_2$
+remain constant during time $t\propto\epsilon_1^{-1}\epsilon_2^{-1}$,
+followed by
+\item a fast part when $x_3$ and $x_2$ change, so that
+$f_3(x_1,x_2,x_3)\approx0$, while $x_1$ remain constant, lasting
+$t\propto\epsilon_1^{-1}$, followed by
+\item slow motion when all three sets of variables change with
+$f_3(x_1,x_2,x_3)\approx0$ and $f_2(x_1,x_2,x_3) \approx0$, on the
+time scale $t\propto1$.
+\end{enumerate}
+
+We will say that system \eqtwo(slow,fast) has \emph{asymptotic
+structure} $(k_1,k_2)$, and system \eq{hierarchical} has asymptotic
+structure $(k_1,k_2,k_3)$.
+
+\section{The Two Zeeman's Models}\label{toysec}
+
+Zeeman \cite{Zeeman-1972} has considered two ``toy'' models,
+demonstrating two different types of asymptotic behaviour of the shape
+of the action potential, which he believed resembled the shapes of the
+action potentials in nerve and in cardiac tissue. Thus, he called them
+the ``Nerve'' model and the ``Heart'' model. Without discussing how
+much these models actually relate to nerve or heart tissue, we briefly
+discuss them here, for the sake of introducing the key concepts and
+describing the method that we will subsequently apply to the HH and
+N62 systems.
+
+Zeeman's ``Heart'' model has asymptotic structure $(1,1)$ and can
+written in the form
+%
+\begin{eqnarray}
+\dot{b} & = & x-x_0,			\nonumber \\
+\epsilon\dot{x} & = & - (x^{3}-x+b),	\label{eq:Heart}
+\end{eqnarray}
+%
+where $b$ is the slow variable and $x$ is the fast variable. This
+example is very similar to the famous system of equations due to
+FitzHugh \cite{FitzHugh-1961}. The slow manifold of this system is a
+cubic parabola
+%
+\[ 
+  f(x,b)=x^3-x+b=0. 
+\]
+%
+The slow variable $b$ cannot be chosen as a coordinate on this slow
+manifold, as this equation cannot be resolved with respect to the fast
+variable $x$. But it can be easily resolved with respect to $b$, and
+so $x$ can be used as a coordinate.
+
+The stable (attracting) regions on the slow manifold are defined by an
+additional condition that $\@{f}/\@{x}>0$ and the unstable (repelling)
+region corresponds to $\@{f}/\@{x}<0$. The boundary between these two
+regions satisfies the system of equations
+%
+\begin{eqnarray*}
+f(x,b) &=& 0, \\
+\df{f}{x}(x,b) &=& 0 ,
+\end{eqnarray*}
+%
+which gives two solutions, 
+$(x_1,b_1)=(1/\sqrt{3},2/3\sqrt{3})$
+and
+$(x_2,b_2)=(-1/\sqrt{3},-2/3\sqrt{3})$. 
+These are the \emph{fold} points where the fast leaves are tangent to
+the slow manifold. At about these points trajectories moving along the
+slow manifold would take off from it.
+
+Since we have only one fast variable, the fast foliation is a family
+of lines $b=\const$. In the leaves with $b\in(b_1,b_2)$ the fast
+subsystem has three equilibria, of which two are stable and separated
+by the unstable one.
+
+The phase portrait of the system is shown on \fig{ZeeHeart}(a). The
+solid lines represent stable pieces of the slow manifold, defined by
+$x^{3}-x+b=0$ and $3x^{2}>1$, and the dashed line is the unstable
+piece, defined by $x^{3}-x+b=0$ and $3x^{2}<1$. They are separated by
+fold points shown by open circles. The fixed point (E) of the flow on
+the slow manifold is located on the attracting branch and therefore is
+stable.
+
+A selected trajectory is shown with dotted line and arrows. Starting
+from point A, it reaches the upper stable branch of the slow manifold
+(B), travels along it leftwards until reaching the left fold point (C)
+and cannot go any further as it has reached the repelling piece of the
+slow manifold. Therefore the trajectory has to make a jump from the
+fold point to the point D on the lower stable branch of the slow
+manifold, and then travel back along it to the stable equilibrium
+point E. Thus, trajectory ABCDE represents a typical action
+potential. The AB part corresponds to the jump onset. The BC part
+represents the slow excitation part, the action potential plateau. The
+CD piece is the jump return, and DE is the smooth part of the return
+to the equilibrium. The corresponding action potential is shown on
+\fig{ZeeHeart}(b). It has a rather ``rectangular'' shape which was the
+reason Zeeman called it the ``Heart'' model.
+
+\begin{figure}
+\includegraphics{fig3}
+\caption{
+(a) Phase portrait of Zeeman's ``Heart'' model \eq{eq:Heart},
+$\epsilon=10^{-3}$.
+The double arrows represent the flow on the fast foliation and the
+single arrows represent the flow on the slow manifold. In this case
+the slow manifold is the line $b=-x^{3}+x$. Dotted line represents the
+trajectory with the initial point $(b,x)=(0.2,0.1)$.
+(b) ``Action potential'' corresponding to the trajectory of panel (a)
+with the initial point $(b,x)=(0.2,0.1)$. Here the ``voltage'' is
+$-x$.
+}
+\label{ZeeHeart}
+\end{figure}
+
+Zeeman's ``Nerve'' model is a system with asymptotic structure $(2,1)$:
+%
+\begin{eqnarray}
+\dot{a} & = & -2(a+x), 			\nonumber \\
+\dot{b} & = & -(a+1),			\nonumber \\
+\epsilon\dot{x} & = & -(x^3+ax+b),	\label{eq:Nerve}
+\end{eqnarray}
+%
+where $a$ and $b$ are the slow variables and $x$ is the fast
+variable. The slow manifold is defined by the equation
+%
+\begin{equation}
+  f(x,a,b)=x^3+ax+b=0,			\label{cubic}
+\end{equation}
+%
+and the fast foliation is a 2-parametric family of lines $a=\const$,
+$b=\const$. The \emph{bistability} is observed for those $a$ and $b$
+for which \eq{cubic} has three real solutions for $x$; the set of such
+$a$ and $b$ is defined by condition $27b^2 - 4a^3>0$. On the contrary,
+if $27b^2 - 4a^3<0$, then \eq{cubic} has one simple real solution for
+$x$, and we call this the \emph{monostability} region on the $(a,b)$
+plane. The boundary between these regions in the $(a,b)$ plane is the
+semi-cubic parabola
+%
+\begin{equation}
+  27b^2 - 4a^3=0  \label{semi cubic}
+\end{equation}
+%
+which corresponds to one triple root (at point $(a,b)=(0,0)$) or one
+double and one simple roots (all other points) in \eq{cubic}.
+
+Curve \eq{semi cubic} is the projection onto the $(a,b)$-plane of the
+\emph{fold curve}, defined as the set of points where the slow
+manifold is tangent to the fast foliation, $(0,0,1)\cdot\nabla
+f(a,b,x)=\@{f}/\@{x}=0$. So the fold curves satisfies these two
+equations:
+%
+\begin{eqnarray*}
+f(a,b,x) & = & 0 :\qquad x^{3}+ax+b=0 , \\
+\df{f}{x}(a,b,x) & = & 0 : \qquad 3x^{2}+a=0 ,
+\end{eqnarray*}
+%
+and can be parameterised by $x$, 
+%
+\begin{eqnarray}
+a &=& -3x^2, \\
+b &=& 2x^3 .		\label{fold-line}
+\end{eqnarray}
+%
+This is a smooth curve in the $(a,b,x)$ space. Its projection to
+$(a,b)$ plane is also a smooth curve except where it is tangent to the
+direction of the projection, i.e. to the fast foliation. Such tangency
+is characterised to the third condition
+\[
+\ddf{f}{x}(a,b,x)  =  0 : \qquad 6x = 0 .
+\]
+Thus, the only point where this tangency happens in this model is the
+point $(0,0,0)$ where equation \eq{cubic} has a triple zero in
+$x$. This is the \emph{cusp} (or \emph{pleating}, by the terminology
+of \cite{Arnold-etal-1994}) point of the slow manifold.
+
+The fold curve separates the stable (attracting) and unstable
+(repelling) regions of the slow manifold. Unlike the ``Heart'' model,
+where the fold points have cut the slow manifold into three pieces,
+two stable and one unstable, here the fold curve only makes two
+pieces, one stable and one unstable. The unstable piece is projected
+onto the bistability region of the $(a,b)$ plane, and corresponds to
+the middle root $x$ of the corresponding functions $f(a,b,x)$. The
+stable piece includes the monostability region together with the upper
+and lower branches of the manifold over the bistability region.
+
+The \emph{resting state} in this model is $(a,b,x)=(-1,0,1)$ and it
+belongs to the upper (``recovery'') branch of the stable part of the
+manifold over the stability region. Thus we have the excitable
+behaviour: perturbation displacing the system from the resting state
+beyond the threshold, represented by the unstable branch of the slow
+manifold, fall down to the lower stable (``excitation'') branch of the
+slow manifold, and return to the resting state from there. Unlike the
+``Heart'' model, now there are various opportunities. A trajectory can
+reach the fold line and make a jump return to the upper branch of the
+slow manifold moving towards the resting state, or it can reach that
+state moving entirely within the slow manifold, circumventing the cusp
+point, as now the upper and lower branches are connected to each other
+via the monostable region.
+
+\begin{figure*}
+\includegraphics{fig4}
+\caption{
+Phase Portrait of The Zeeman's "Nerve" model \eq{eq:Nerve},
+$\epsilon=10^{-3}$.  The semi-transparent surface is the slow manifold
+$x^{3}+ax+b=0$. The thick solid line is the fold line \eq{fold-line},
+the thin lines are its projections to the coordinate planes, the
+filled circles are the cusp point $(0,0,0)$ and its projections. A
+selected trajectory (initial conditions $(a,b,x)=(-0.8,0.25,-0.1)$)
+and its projections are shown by dash-dotted lines.
+(a) The slow manifold, trajectory and the fold curve, with their
+projections.
+(b) The trajectory and the fold curve with their projections, but
+without the slow manifold.
+(c) Action potential (``voltage'' $-x$ vs. time), corresponding to the
+trajectory of (a) and (b).
+}
+\label{ZeeNerve}
+\end{figure*}
+
+It is not possible to determine analytically, which of the two
+possibilities is realised for a given trajectory. The \emph{phase
+portrait}, showing the slow manifold, the fold line, and a selected
+trajectory computed numerically, and a corresponding action potential
+on \fig{ZeeNerve}. This selected trajectory shows a marginal case: its
+return path goes very near to the cusp point.
+The corresponding action potential of this ``nerve'' model
+demonstrates a jump onset of excitation, but a moderately smooth
+return to equilibrium. This looks similar to the HH action potential,
+which was the reason Zeeman called this a ``Nerve'' model. Note,
+however, that small change in the initial conditions of the trajectory
+can result in a jump return, if the trajectory fails to go around the
+cusp.
+
+\section{Parametric embedding}\label{embeddingsec}
+
+We are going to apply the asymptotic procedure described above to the
+Hodgkin-Huxley and Noble (1962) systems of equations defined by
+\eq{eq:1} and Table~\ref{tab:parameters}. The immediate problem is
+that these systems do not depend on any parameters, but only contain
+constants, which have been measured experimentally and have certain
+values, even if not always known with a good precision.
+
+Thus, to apply the singular perturbation technique we need to
+introduce the small parameters artificially. This is of course a
+standard practice in principle, often successfully used on intuitive
+basis. However, since this procedure is the key step in this study, we
+are going to formalise it, to avoid any ambiguity.
+
+\begin{defn}
+We will call a system %
+\[
+  \dot{x} = F(x;\epsilon), \qquad x\in\Real^{d},
+\]
+%
+depending on parameter $\epsilon$, 
+a \emph{1-parametric embedding} of a system
+%
+\[
+  \dot{x} = f(x), \qquad x\in\Real^{d},
+\]
+%
+if $f(x)\equiv F(x,1)$ for all $x\in\Real^{d}$. Similarly, we define
+an \emph{$n$-parametric embedding}, with right-hand sides in the form
+$F(x,\epsilon_1,\dots,\epsilon_n)$ and $F(x,1,\dots,1)\equiv f(x)$. If
+an $n$-parametric embedding has a form of a Tikhonov's fast-slow
+system with asymptotic structure $(k_1,\dots,k_n)$, we call it a
+\emph{(Tikhonov) $(k_1,\dots,k_n)$-asymptotic embedding.}
+\end{defn}
+
+The typical use of this procedure has the form of a replacement of a
+small constant with a small parameter. If a system contains a
+dimensionless constant $a$ which is ``much smaller than 1'', then
+replacement of $a$ with $\epsilon a$ constitutes a 1-parametric
+embedding; and then the limit $\epsilon\rightarrow0$ can be
+considered. In practice, constant $a$ would more often be replaced
+with parameter $\epsilon$, but in the context of
+$\epsilon\rightarrow0$ and $a=\const$ this, of course, does not make
+any difference from $\epsilon a$.
+
+There are infinitely many ways a given system can be parametrically
+embedded. In terms of asymptotics, which of the embeddings is
+``better'' depends on the qualitative features of the original systems
+that need to be represented, or classes of solutions that need to be
+approximated. If a numerical simulation of the interesting properties
+can be done easily, then the practical recipe we use in this paper is
+to look at the solutions of the embedding at different, progressively
+decreasing values of the artificial small parameter $\epsilon$, and
+see when the features of interest will start to converge. If the
+convergent behaviour is satisfactorily similar to the original system
+with $\epsilon=1$, the embedding is adequate for these features.
+
+\section{Analysis of the relative speed of the variables}\label{speedssec}
+
+To obtain the asymptotic embeddings of the two systems we need to
+decide which variables shall be called slow and which shall be called
+fast. It is reasonable to decide that based on the characteristic
+times of those variables. The three gating variables have in their
+equations functions $\tau_{h,m,n}$ which have just that meaning. The
+equation for $E$ does not have a function called $\tau_E$, so we
+define the instant characteristic time of a variable $j$ as the
+inverse of the corresponding diagonal element of the Jacobian of the
+right-hand sides,
+\[
+   \tau_j(E,h,m,n) = \left|\df{}{j}\left(\Df{j}{t}\right)\right|^{-1} .
+\]
+Obviously, for $j=h,m,n$ this gives the same functions $\tau_j$ as
+defined in \eq{eq:1}, but also can be used for $j=E$. After that we
+decide that the variables with smaller $\tau$ will be called fast, and
+the variables with larger $\tau$ will be called slow.
+
+These $\tau$'s are not constants, though, but functions, and these
+functions depend on different arguments, so they cannot be compared
+directly. To make them comparable, we consider typical solutions at
+selected initial conditions. This gives $E$, $n$, $h$ and $m$ as
+functions of $t$, which, in turn, defines all the characteristic time
+scales of the variables, the $\tau$'s, as functions of $t$, via
+$\tau_{j}(t)=\tau_j(E(t),h(t),m(t),n(t))$, where $j=E, h, n$ or $m$.
+
+Figure~\ref{times}(a) demonstrates that during the action potential in
+the HH model, variables $E$ and $m$ are always faster than variables
+$h$ and $n$, and that, compared to each other, $m$ is slower than $E$
+in the beginning of the action potential, but faster than $E$ in the
+most part of the action potential. So we consider HH as a (2,2)
+system, with $h$ and $n$ as slow variables and $E$ and $m$ as fast
+variables.
+
+
+Figure~\ref{times}(b) shows that during the pacemaker potentials in
+the N62 model, $m$ is always the fastest, that $E$ and $h$ interchange
+at around the overshot spikes, and that all three of these are always
+faster than $n$.  So we consider N62 as a (1,2,1) system, where $n$ is
+the slow variable, $E$ and $h$ are fast variables and $m$ is the
+superfast variable.
+
+\begin{figure}
+\includegraphics{fig5}
+\caption{
+(a,b) Graphs of $\tau_{E}(t)$ (dotted lines), $\tau_{m}(t)$ (solid
+lines), $\tau_{n}(t)$ (dashed lines), and $\tau_{h}(t)$ (dash-dotted
+lines), corresponding to the solutions $E(t)$ shown on (c,d) for (a,c)
+HH and (b,d) N62 systems.
+}
+\label{times}
+\end{figure}
+
+\section{A $(2,2)$-asymptotic embedding of the Hodgkin-Huxley
+system}\label{HHsec}
+
+The above analysis suggests that the adequate asymptotic embedding of
+this system is $(2,2)$, with slow variables ($h,n$) and fast variables
+($E,m$).
+
+Thus, we consider the following one-parametric embedding of (\ref{eq:1}):
+%
+\begin{eqnarray}
+\Df{n}{t} & = & (\Bar{n}(E)-n)/\tau_{n}(E), 	\nonumber\\
+\Df{h}{t} & = & (\Bar{h}(E)-h)/\tau_{h}(E),		\nonumber \\
+\epsilon\Df{E}{t} & = & C_M^{-1} f_E(E,h,m,n), 		\nonumber \\
+\epsilon\Df{m}{t} & = & (\Bar{m}(E)-m)/\tau_{m}(E), \label{eq:22}
+\end{eqnarray}
+%
+with one artificial small parameter $\epsilon$.  This embedding takes
+into account the real relationship between the characteristic time
+scales of dynamic variables during typical action potential
+solution. This system is singularly perturbed with respect to
+$\epsilon$.
+
+The corresponding system in the fast time $T=t/\epsilon$ is
+\begin{eqnarray}
+\Df{n}{T} & = & \epsilon (\Bar{n}(E)-n)/\tau_{n}(E), 	\nonumber\\
+\Df{h}{T} & = & \epsilon (\Bar{h}(E)-h)/\tau_{h}(E),		\nonumber \\
+\Df{E}{T} & = & C_M^{-1} f_E(E,h,m,n), 		\nonumber \\
+\Df{m}{T} & = & (\Bar{m}(E)-m)/\tau_{m}(E), \label{eq:22:fast}
+\end{eqnarray}
+which is regularly perturbed with respect to $\epsilon$.
+
+
+
+\begin{figure}
+\includegraphics{fig6}
+\caption{
+The asymptotic embedding of the Hodgkin-Huxley system.
+(a) The action potentials in \eq{eq:22} with the initial condition
+$(E,m,h,n)=(15,0.0530,0.5961,0.3177)$, original system with
+$\epsilon=1$ (solid line), and with $\epsilon=10^{-3}$ (dashed line).
+(b) Same, in the fast time \eq{eq:22:fast}. 
+}
+\label{HHembed}
+\end{figure}
+
+First we consider the limit $\epsilon\rightarrow+0$ numerically. The
+effect of this limit onto the shape of the action potential is shown
+on \fig{HHembed}. We can see that the excitability of the model is
+preserved, and we observe the jump upstroke to the excited state,
+which becomes infinitely fast for infinitely small
+$\epsilon$. However, the asymptotic embedding abolishes the smooth
+return to rest, as in the system with small $\epsilon$, the return to
+rest includes a fast piece. This suggests that if this smooth return
+is essential, then the Tikhonov asymptotic embedding, contrary to
+Zeeman's expectation, is not sufficient, and one should consider some
+more adequate appearance of the small parameter(s) in the system. Note
+that this conclusion comes from the numeric experiment with the
+embedding, prior to, and thus independent of, any analytic work.
+
+The slow manifold corresponding to the embedding \eq{eq:22} is a
+two-dimensional manifold in the four-dimensional phase space
+$\mathbb{R}^{4}$=$\{(n,h,E,m)\}$. It is defined by equating the
+right-hand sides of the $\dot{m}$ and $\dot{E}$ equations to zero,
+%
+\begin{eqnarray*}
+ f_E(E,h,m,n) &=& 0, \\
+ \Bar{m}(E)-m &=& 0.
+\end{eqnarray*}
+%
+This can not be resolved explicitly with respect to the fast variables
+$(E,m)$, but can be resolved with respect to $(m,h)$, giving
+%
+\begin{eqnarray}
+  m &=& \Bar{m}(E),   	\label{eq:24} \\ 
+  h &=& h_{SM}(n,E) = -\frac{
+  \Bar{g}_{K} (E_{K}-E) n^{4} + \Bar{g}_{l}(E_{l}-E)
+  }{
+  \Bar{g}_{Na} (E_{Na}-E) \Bar{m}^{3}(E)
+  }.				\nonumber 
+\end{eqnarray}
+%
+This explicit representation of the slow manifold is convenient for
+visualisation, and can be used to describe explicitly the slow motion
+in terms of $(n,E)$ as coordinates on the slow manifold.
+
+The fast foliation is a two-parameter set of planes $h=\const$ and
+$n=\const$ in $\mathbb{R}^{4}$=$\{(n,h,E,m)\}$.  The flow within each
+of these planes is described by the system of two equations, which in
+the fast time $T=t/\epsilon$ state:
+%
+\begin{eqnarray}
+\Df{E}{T} & = & C_{M}^{-1}f_E(E,h,m,n),\nonumber \\
+\Df{m}{T} & = & (\Bar{m}-m)/\tau_{m}. \label{eq:25}
+\end{eqnarray}
+
+\begin{figure*}
+\includegraphics{fig7}
+\caption{
+Phase portraits of the fast subsystem \eq{eq:25} at selected values of
+parameters $h$ and $n$:
+(a) $(n,h)=(0.61,0.01)$,
+(b) $(n,h)=(0.37,0.02)$,
+(c) $(n,h)=(0.14,0.05)$. 
+Solid lines: the vertical null-clines $\dot{m}\propto\Bar{m}(E)-m=0$. 
+Dashed lines: the horizontal null-clines $\dot{E}\propto f(E,h,m,n)=0$.
+Filled circles: stable equilibria, *: a saddle point. 
+Dotted lines: selected trajectories.
+}
+\label{HHfastport}
+\end{figure*}
+
+Some typical phase portraits of this system at selected values of
+parameters $n$ and $h$ are shown on \fig{HHfastport}. As anticipated
+from the formal speed analysis, which of the two variables is faster
+depends on their values, and the trajectories in the $(m,E)$ phase
+plane can be almost vertical or almost horizontal in different parts
+of it. The system can have from one to three equilibria. The most
+typical picture observed during the selected action potential
+solution, is the type shown on \fig{HHfastport}(b), with two stable
+equilibria and one unstable equilibrium. The trajectory starting from
+point labelled A represents the behaviour similar to the onset of the
+action potential as shown on \figs{potentials}(a), \ref{times}(c) and
+\ref{HHembed}, when the voltage experiences a period of stagnation or
+even a slight temporary decrease, before the $m$ gates open up and
+allow the fast upstroke of the voltage.
+
+The stable equilibria of all leaves constitute the attractive regions
+of the slow manifold. Let us describe the boundaries of these
+regions. We consider equations~(\ref{eq:25}) with $n$ and $h$ as
+constant parameters. The Jacobian of the right-hand sides of
+(\ref{eq:25}) at an equilibrium is:
+%
+\begin{eqnarray*}
+J_{Em} &=& \df{(\dot{E},\dot{m})}{(E,m)}  \\
+&=& \Mx{
+C_M^{-1} \@f_E/\@E  & C_M^{-1} \@f_E/\@m \\ 
+(\tau_{m}\Bar{m}^{'}-(\Bar{m}-m)\tau_{m}^{'})\tau_{m}^{-2} & -\tau_m^{-1}
+} .
+\end{eqnarray*}
+%
+However, since at an equilibrium $m=\Bar{m}(E)$, this reduces to:
+%
+\[ J_{Em} = \Mx{
+C_M^{-1} \@f_E/\@E  & C_M^{-1} \@f_E/\@m \\ 
+\Bar{m}' \tau_m^{-1} & - \tau_m^{-1}
+} .
+\]
+%
+An equilibrium is stable in linear approximation iff $\Tr{J_{Em}}<0$
+and $\det{J_{Em}}>0$. We have
+%
+\begin{eqnarray}
+&& \Tr{J_{Em}} = C_M^{-1}\df{f_E}{E}-\tau_m^{-1} \nonumber\\
+&& = - C_M^{-1}\left(
+\Bar{g}_{K}n^{4} + 
+\Bar{g}_{Na}m^{3}h + 
+\Bar{g}_{l}
+\right)- \tau_m^{-1} < 0, \label{TrJEm0}
+\end{eqnarray}
+%
+for all physiologically sensible values of the variables, so the first
+stability condition is always satisfied. Further,
+%
+\begin{equation}
+\det{J_{Em}} = - C_M^{-1} \tau_m^{-1} \left(
+  \df{f_E}{E} +
+  \df{f_E}{m} \Df{\Bar{m}}{E}
+\right) ,				\label{detJEm0}
+\end{equation}
+%
+and the zeros of this function determine the boundary of the
+attractive regions on the slow manifold. In terms of the structure of
+the phase portraits of the fast subsystems \eq{eq:25}, condition
+$\det{J_{Em}}=0$ can be viewed as 
+\( \left(\nabla \dot{E} \cdot \nabla \dot{m} \right)=0, \)
+i.e. tangency of the two null-clines at a double equilibrium.
+In terms of the geometry of the slow manifold, this condition
+means tangency of the fast flow to the slow manifold, i.e. defines the
+fold curves. In more detail, the fold curve satisfies the following
+three equations, 
+%
+\begin{eqnarray}
+\dot{E}=0: && f_E(E,h,m,n)=0,\nonumber \\
+\dot{m}=0: && \Bar{m}-m=0,		\label{eq:26} \\
+\det{J_{Em}}=0: && F(E,m) \equiv 
+  \df{f_E}{E}+\df{f_{E}}{m} \Df{\Bar{m}}{E}=0. \nonumber 
+\end{eqnarray}
+%
+An explicit equation of the fold curve can be given if we choose $E$
+as a parameter. Then, resolving \eq{detJEm0} with respect to $h$, $m$ and
+$n$, we get:
+
+\begin{eqnarray}
+h &=& \frac{\Bar{g}_{l}}{\Bar{g}_{Na}} \, 
+	\frac{p(E)}{q_2(E)-\mu(E)} , \nonumber \\
+m &=& \Bar{m}(E),	\nonumber \\
+n &=& \left( - \frac{\Bar{g}_{l}}{\Bar{g}_{K}} \, 
+	\frac{q_1(E)-\mu(E)}{q_2(E)-\mu(E)} \right)^{1/4}, 
+				\label{eq:28}
+\end{eqnarray}
+%
+where
+%
+\begin{eqnarray}
+\mu(E) & = & \Bar{m}^3(E)/
+	\left( \Bar{m}^3(E) \right)' , \nonumber\\
+p(E)   & = & (E_l-E_k)(E_{Na}-E_K)^{-1}/
+	\left( \Bar{m}^3(E) \right)' , \nonumber\\
+q_1(E) & = & (E_{Na}-E)(E-E_l)(E_{Na}-E_l)^{-1} , 		\nonumber\\
+q_2(E) & = & (E_{Na}-E)(E-E_K)(E_{Na}-E_K)^{-1} .		\label{eq:30}
+\end{eqnarray}
+%
+As $n$ must be real, equation \eq{eq:28} only makes sense when
+$N(E)\equiv-(q_1(E)-\mu(E))/(q_2(E)-\mu(E))\ge0$. The graph of
+functions $\mu(E)$ and $q_{1,2}(E)$ for the standard values of the
+parameters is shown in figure~\ref{NE}(a). There are two disjoint
+intervals, $E\in (-9.37\dots,14.66\dots) \cup
+(41.25\dots,45.68\dots)$, in which $q_1(E)<\mu(E)<q_2(E)$ and thus
+$N(E)>0$. Thus, the fold curve consists of two disjoint branches.
+
+\begin{figure}
+\includegraphics{fig8}
+\caption{
+Functions $q_1(E)$ (dots), $q_2(E)$ (dash-dots) and $\mu(E)$ (solid)
+defined by \eq{eq:30} for (a) $E_{l}=10.613$ and (b) $E_{l}$=$25$. The
+fold line of the slow manifold corresponds to the values of $E$ where
+$\mu(E)$ is between $q_1(E)$ and $q_2(E)$. Vertical dashed line is
+$E=E_*\approx31.92$, corresponding to the cusp point.
+}
+\label{NE}
+\end{figure}
+
+The cusp point is defined by condition that system \eq{eq:25} has a
+triple equilibrium, or, equivalently, that the null-clines of that
+system have second-order tangency, or, equivalently, that the fold
+curve \eq{eq:26} is tangent to the fast leaves, i.e. planes
+$n=\const$, $h=\const$. This leads to the following condition,
+additional to the three equations \eq{eq:26}:
+%
+\begin{equation}
+\df{F}{E} + \df{F}{m} \Df{\Bar{m}}{E}=0.		\label{eq:31}
+\end{equation}
+%
+Using the definition of $F(E)$ we find from here that the
+$E$-coordinate of the cusp points, if any, is given by the inflexion
+points of the graph of the function
+$M(E)=(E-E_{Na})\Bar{m}^{3}(E)$. For the standard parameter values,
+there is only one such point, $E_*\approx31.92$.  The value of $N(E)$
+at this point is negative, $N(E_*)\approx-0.021$.  Therefore, the slow
+manifold at the standard parameter values does not have cusp points.
+
+We now demonstrate that a variation of parameters in the HH system is
+possible that gives $N(E_*)>0$, so the slow manifold has a real cusp
+point. From \eq{eq:28} we can see that the sign of $N(E_*)$ depends on
+the relative location of the zeros of the functions
+$q_{1,2}(E)-\mu(E)$ to $E_*$. Note that the function $\mu(E)$ is
+determined by the properties of the activation gates of the Na
+channel, and variations of those are not physiologically feasible. On
+the contrary, the parameters $E_{Na}$, $E_K$ and $E_l$ are determined
+by the ratios of the intra- and extracellular concentrations of the
+corresponding ions, which can be changed during the experiments, and
+can vary physiologically depending on the ionic balance of the
+organism. From \fig{NE}(b) one can see that the closest to the $E_*$
+root of $q_{1,2}(E)=\mu(E)$ is the left root of $q_1(E)$, obviously
+strongly correlated with the root of $q_1(E)=0$,
+i.e. $E=E_l$. Incidentally, as we noted above, $E_l$ is the least
+reliable parameter of the model, as its value has not been measured,
+but chosen using indirect considerations. We have found that by
+changing $E_l$ from its standard value of $10.613$, we can shift the
+left zero of $q_1(E)-\mu(E)$ through $E_*=31.92$. Notably, this
+parameter variation does not involve function $M(E)$ whose inflexion
+point is $E_*$, so the value of $E_*$ remains
+unchanged. Figure~\ref{NE}(b) shows what happens to $q_{1}$, $q_{2}$
+and $\mu$ for $E_l=25$.  We have $N(E)>0$ at the cusp point
+$E_*=31.92$.  As a result, at $E_l=25$ and all other parameters at
+standard values, we have $N(E_*)\approx0.0012>0$, and there is a cusp
+point,
+%
+\(
+  (h,n,E,m) \approx (0.0013,0.1860,31.92,0.6711) . 
+\)
+
+Note that the condition $N(E_*)>0$ is equivalent to the condition of
+having the single interval with $N(E)>0$, i.e. the slow manifold has a
+real cusp point if and only if the two fold lines join into a single
+fold line. This can be seen by considering the marginal case when the
+graphs of the functions $q_1(E)$ and $\mu(E)$ have a point of
+tangency; straightforward calculations show that this always happens
+at the point of the zero of the second derivative of $M(E)$, i.e. at
+$E_*$.
+ 
+The phase portraits resulting from the above analysis for both values
+of $E_l$ are shown in figure~\ref{HHport}. As the phase space of the
+system is four-dimensional, we depict only three-dimensional
+projections of the portraits. We use \eq{eq:24} to draw the slow
+manifolds, and \eq{eq:28} to draw the fold curves. Figure~\ref{HHport}
+also shows typical trajectories that go from a starting point (A)
+along the fast foliation until they reach the slow manifold (B), then
+along the slow manifold, until the fold curve (C), where we have a
+jump return down the fast foliation to the lower part of the slow
+manifold (D).  Then the trajectories eventually move to the
+equilibrium point (E).
+
+\begin{figure*}
+\includegraphics{fig9}
+\caption{
+(a,d) The three-dimensional projections of the phase portraits of the
+Hodgkin-Huxley system and (b,e) its $(2,2)$ asymptotic embedding at
+$\epsilon=10^{-3}$, together with (c,f) corresponding action
+potentials, for (a--c) $E_l=10.613$ and (d--e) $E_l=25$.
+The semi-transparent surface is the slow manifold \eq{eq:24}. On
+(a,b,d,e), the thick solid lines are the fold curves and the thin
+solid lines are their projections on the coordinate planes $h=\const$,
+$n=\const$ and $E=\const$. The trajectories and their projections are
+shown by dotted lines. The initial point of the trajectories is
+$(E,h,m,n)=(15,0.5961,0.0530,0.3177)$. The filled circle on (d,e)
+represents the cusp point
+$(E,h,m,n)=(31.92,0.0013,0.6711,0.1860)$. Labels A--E mark the feature
+points of the solution on the coordinate planes $h=\const$ and
+$n=\const$ on (a,b,d,e) and are also marked on the graphs on (c,f).
+}
+\label{HHport}
+\end{figure*}
+
+In the system with the modified value of $E_l$ there exists,
+theoretically, an alternative for the trajectories. Namely, with a
+different flow on the slow manifold, the trajectories could have
+returned to the equilibrium without a jump return, but only going
+along the slow manifold, around the cusp point, as they did in
+Zeeman's ``Heart'' model. However, as far as we could see, this
+possibility has not been realised in the HH model at any reasonable
+variations of parameters, and the action trajectories always have a
+jump return.
+
+
+\section{A $(1,2,1)$-asymptotic embedding of the Noble (1962) system}
+\label{N62sec}
+
+
+Our formal analysis of the relative speeds in the N62 model has shown
+that $m$ is the fastest variable, $E$ and $h$ are of intermediate
+speeds comparable to each other, and $n$ is the slowest variable. This
+understanding leads to the following $(1,2,1)$ asymptotic embedding:
+%
+\begin{eqnarray} 
+		\Df{n}{t} & = & (\Bar{n}(E)-n)/\tau_n(E), \nonumber \\
+\epsilon_1	\Df{E}{t} & = & C_M^{-1} f_E(E,h,m,n),	  \nonumber \\
+\epsilon_1	\Df{h}{t} & = & (\Bar{h}(E)-h)/\tau_h(E), \nonumber \\
+\epsilon_1\epsilon_2 
+		\Df{m}{t} & = & (\Bar{m}(E)-m)/\tau_m(E). \label{Noble1:2:1}
+\end{eqnarray}
+%
+First, we consider the limit $\epsilon_2\rightarrow 0$. The
+corresponding slow manifold is defined by equating the right-hand side
+of the $\dot{m}$ equation to zero, which gives $m$ as a single-valued
+smooth function of $E$,
+\[
+  m=\Bar{m}(E).
+\]
+This makes $m$ a uniquely and everywhere defined function of the
+slower variables, i.e. the slow manifold is uniquely and reversibly
+projected onto the $(n,h,E)$ space. This slow manifold is always
+attractive. This allows adiabatic elimination of variable $m$ from the
+system.
+\Fig{N62embed1} illustrates results of direct numerical simulations,
+illustrating the accuracy of this procedure. We see that replacement
+of $m$ with $\Bar{m}(E)$ has virtually no effect on the shape of the
+action potential. In other words, numerical experiment shows that
+variable $m$ can be adiabatically eliminated from the system with good
+quantitative accuracy.
+
+\begin{figure}
+\includegraphics{fig10}
+\caption{
+The first asymptotic embedding in the Noble-1962 system,
+\eq{Noble1:2:1} at
+$\epsilon_1=1$ and $\epsilon_2\rightarrow0$, leading to adiabatic
+elimination of the gate $m$.
+%
+(a) The pacemaker potentials in the original system, $\epsilon_2=1$
+(solid line), and in the reduced system, $\epsilon_2=0$ (dotted line),
+for initial point $(n,E,h,m)=(0.3276,-70.6426,0.6025,0.0786)$.
+%
+(b) The behaviour of $m(t)$ (dashed line) and $\Bar{m}(E(t))$ (dotted
+line) during one pacemaker potential ($E(t)*0.01$ shown by solid line
+for comparison). The two curves $m(t)$ and $\Bar{m}(E(t))$ are
+indistinguishable at this resolution.
+}
+\label{N62embed1}
+\end{figure}
+
+After this elimination, we have a $(1,2)$ Tikhonov system,
+%
+\begin{eqnarray}
+	   \Df{n}{t} & = & ( \Bar{n}(E)-n )/\tau_n(E),\nonumber\\
+\epsilon_1 \Df{h}{t} & = & ( \Bar{h}(E)-h )/\tau_h(E),\nonumber\\
+\epsilon_1 \Df{E}{t} & = & C_M^{-1} \overline{f}_E(E,h,n), \label{eq:32}
+\end{eqnarray}
+%
+where
+%
+\[
+	\overline{f}_E(E,h,n) = f_E(E,h,\Bar{m}(E),n) .
+\]
+
+This ``reduced'' system has two fast variables, $h$ and $E$, and only
+one slow variable, $n$. Therefore, the slow manifold is
+one-dimensional, and the fast foliation is two-dimensional. Thus,
+Zeeman's conjecture on the cusp singularity in the slow manifold is
+not applicable here even in theory, and we are bound to have a jump
+return.
+
+This is confirmed by direct numerical simulations illustrated on
+\fig{N62embed2}(a). The pacemaker potentials in the system with small
+$\epsilon_1=0$ are somewhat shorter, mainly at the expense of the slow
+returns for $\epsilon_1=1$ becoming jump returns for
+$\epsilon_1\rightarrow0$, and also by further quickening of the fast
+onsets. Correspondingly, the period of oscillations is
+shorter. Another observation can be made on the regular limit
+\fig{N62embed2}(b), i.e. behaviour of the system in the fast time: the
+overshot of the voltage at the onset of the pacemaker potential is due
+to the interaction of the two fast variables $E$ and $h$, as it is
+preserved when the slow motion of $n$ is frozen.
+
+\begin{figure}
+\includegraphics{fig11}
+\caption{
+The second asymptotic embedding in the Noble-1962 system
+\eq{eq:32} at $\epsilon_1\rightarrow0$.
+%
+(a) Singular limit. Solid line: solution of the original system
+($\epsilon_1=1$), dotted line: close to the reduced system
+($\epsilon_1=10^{-3}$), for initial point 
+$(n,E,h)=( 0.3276,-70.6426,0.6025)$.
+%
+(b) The corresponding regular limit. Same initial conditions as in
+(a), in the fast time $T_1=t/\epsilon_1$.
+}
+\label{N62embed2}
+\end{figure}
+
+
+The one-dimensional slow manifold of (\ref{eq:32}) is defined by
+equations
+\begin{eqnarray*}
+  && h-\Bar{h}(E)=0, \\
+  && \overline{f}_E(E,h,n)=0.
+\end{eqnarray*} 
+%
+This system of equations cannot be explicitly resolved with respect to
+$(E,h)$, but is easily resolved with respect to $(h,n)$, giving
+parameterisation of the manifold by $E$
+%
+\begin{eqnarray*}
+h &=& \Bar{h}(E), \\
+n &=& n_{SM}(E) = \left[ \left(
+    ( \Bar{m}^{3}\Bar{h}\Bar{g}_{Na} + \Bar{g}_{Na_{1}})  (E_{Na}-E) 
+\right.\right. \\ 
+  &+& \left.\left.
+    \Bar{g}_{K_{1}}(E)  (E_K-E) 
+  + \Bar{g}_l  (E_l-E)
+\right) \big/ \left(
+  \Bar{g}_K  (E-E_{K})
+\right)\right]^{1/4}.
+\end{eqnarray*}
+
+The fast foliation consists of planes $n=\const$, with coordinates
+$(h,E)$.  The dynamics on the fast leaves, in terms of the fast time
+$T$ is described by the system
+%
+\begin{eqnarray}
+\Df{E}{T} & = & C_{M}^{-1}\overline{f}_E(E,h,n), \nonumber \\
+\Df{h}{T} & = & (\Bar{h}(E)-h)/\tau_h(E), \label{Noble:fast}
+\end{eqnarray}
+%
+where $n$ is a constant parameter defining the leaf.
+
+The stability of an equilibrium in the fast subsystem is determined by
+the Jacobian of the right-hand side of \eq{Noble:fast},
+\begin{eqnarray}
+J_{Eh} &=& \df{(\dot{E},\dot{h})}{(E,h)} 
+= \Mx{
+C_M^{-1} \@\overline{f}_E/\@E  & C_M^{-1} \@\overline{f}_E/\@h \\ 
+(\tau_{h}\Bar{h}^{\prime}-(\Bar{h}-h)\tau_{h}^{'})\tau_{h}^{-2} & -\tau_h^{-1}
+} \nonumber\\
+&=& \Mx{
+C_M^{-1} \@\overline{f}_E/\@E  & C_M^{-1} \@\overline{f}_E/\@h \\ 
+\tau_{h}^{-1}\Bar{h}' & -\tau_h^{-1}
+} 						\label{JEh}
+\end{eqnarray}
+%
+because $h=\Bar{h}(E)$ at an equilibrium. The stability in linear
+approximation requires $\Tr{J_{Eh}}<0$ and $\det{J_{Eh}}>0$. We have
+%
+\[
+\Tr{J_{Eh}} = C_M^{-1} \df{\overline{f}_E}{E} - \tau_h^{-1} = 
+C_M^{-1}\left(\df{f_E}{E}+\df{f_E}{m}\Df{\Bar{m}}{E}\right)-\tau_h^{-1} 
+\]
+%
+Unlike \eq{TrJEm0}, we are not guaranteed that this function is
+negative in the physiological region, since $(\@{f_E}/\@{m}) \,
+(\d{\Bar{m}}/\d{E})>0$. The graph of $\Tr{J_{Eh}}(E)$ in the
+physiological range of $E$ is shown in \fig{TrJEh}. It shows that
+stability condition $\Tr{J_{Eh}}(E)<0$ is violated in a range
+$E\in[E_{Tr}^{1}, E_{Tr}^{2}]$, where $E_{Tr}^{1}\approx-68.25$,
+$E_{Tr}^{2}\approx-57.01$.
+
+\begin{figure}
+\includegraphics{fig12}
+\caption{
+Graphs of $10*\det{J}(E)$ (solid line, ms$^{-2}$) and $\Tr{J}(E)$
+(dashed lines, ms$^{-1}$), where $J=J_{Eh}$ is defined by \eq{JEh}.
+}
+\label{TrJEh}
+\end{figure}
+
+Further,
+%
+\begin{equation}
+\det{J_{Eh}} = - C_M^{-1} \tau_h^{-1} 
+  \left(\df{\overline{f}_E}{E} + \df{\overline{f}_E}{h}\Df{\Bar{h}}{E}\right).
+\label{detJEh}
+\end{equation}
+
+As can be seen from \figs{TrJEh}, condition $\det{J_{Eh}}<0$ is
+satisfied in intervals $E \in (-\infty, E_{det}^1) \cup (E_{det}^2,
+E_{det}^3) \cup (E_{det}^4, +\infty)$, where
+$E_{det}^1=-77.37$,
+$E_{det}^2=-55.54$,
+$E_{det}^3=-47.24$,
+$E_{det}^4=-20.27$.
+
+Thus, we see that the interval of instability due to the positive
+trace, $(E_{Tr}^{1},E_{Tr}^{2})$, lies wholly inside the interval
+$(E_{det}^1,E_{det}^2)$ where the equilibria are unstable due to
+negative determinant. Therefore, the stability of the equilibria of
+the fast subsystem, hence attractive and repelling pieces of the slow
+manifold, can be determined based on the sign of the determinant only,
+at least for the standard values of the parameters. And this criterion
+produces three disjoint attracting pieces of the slow manifold.
+
+Incidentally, the sign of $\det{J_{Eh}}$, and thus the stability of
+different parts of the slow manifold, can be deduced from the slope of
+its $(n,E)$ projection. Indeed, this projection is defined by
+$n=n_{SM}(E)$, where
+\[
+\overline{f}_E(E,\Bar{h}(E),n_{SM}(E))=0 .
+\]
+%
+We differentiate $\Bar{f}(E)$, and thus find the slope of the slow
+manifold projection as
+%
+\[
+\Df{n_{SM}}{E} = - \left(\df{\overline{f}_E(n)}{n}\right)^{-1}
+ \left(\df{\overline{f}_E}{E}+\df{\overline{f}_E}{h}\Df{\Bar{h}}{E}\right).
+\]
+%
+Comparing this with \eq{detJEh} and noticing that
+%
+\[ \df{\overline{f}_E(n)}{n}= 4\Bar{g}_{K}n^3(E_K-E), \]
+%
+we see that $\det{J_{Eh}}$ has the opposite sign to $\d{n_{SM}}/\d{E}$
+as long as $E>E_K$, i.e. during any physiologically sensible
+action/pacemaker potential.
+
+Thus, the stable points of the slow manifold are those where the slope
+of the projection of the slow manifold to the $(E,n)$ plane, see
+\fig{N62port}(a,b), is negative.
+
+\begin{figure*}
+\includegraphics{fig13}
+\caption{
+Phase portraits of the fast leaves at the specified values of
+$n$. Dashed lines: the $\dot{E}=0$ isoclines, solid lines: $\dot{h}=0$
+isoclines, dots: selected trajectories, filled points: stable
+equilibria, asterisks: saddle points.
+}
+\label{N62fastport}
+\end{figure*}
+
+\begin{figure*}
+\includegraphics{fig14}
+\caption{
+(a) The projection of the phase portrait of the N62 system onto the
+$(n,E)$
+plane. Solid line: the slow manifold. Dotted line: a selected
+``pacemaker potential'' trajectory. Vertical dashed line: positions of
+the selected fast leaves shown on \fig{N62fastport} 
+(b) Same as (a), with the trajectory of the embedded system at
+$\epsilon_1=10^{-3}$.
+(c) The pacemaker potentials of the original (solid line) and embedded
+(dashed line) systems.
+Letters A,B,C,D,E mark
+feature points of the pacemaker potential trajectory.
+}
+\label{N62port}
+\end{figure*}
+
+\Fig{N62fastport} shows the different types of phase portraits of the
+fast subsystem, taken at selected values of $n$. These portraits
+illustrate the null-clines, equilibria, and selected trajectories. On
+\fig{N62port}, one can see also the projection of the slow manifold
+and the selected trajectory to the $(n,E)$ plane, for the original
+system, $\epsilon_1=1$ (panel (a)) and for the reduced system
+$\epsilon_1\rightarrow+0$, represented by $\epsilon_1=10^{-3}$ (panel
+(b)).
+
+The selected trajectory, representing the pacemaker potential, has
+slow motion pieces along the upper (CD) and lower (EA) branches of the
+slow manifold. Between these slow motions, there are fast transitions
+from the lower branch to the upper branch (ABC), which is the jump
+onset with an overshot of the pacemaker potential, and from the upper
+branch to the lower branch (DE), which is the jump return. These fast
+transitions occur near the fold points on the slow manifold. The
+labels A-E correspond to the feature points of the pacemaker
+potentials shown on \fig{potentials}. This fast/slow behaviour is
+exaggerated on the panel (b) where the fast pieces of trajectory are
+visually vertical.
+
+The pacemaker potential trajectory does not ever come close to the
+intermediate stable branch of the slow manifold. As can be seen from
+\fig{N62fastport}(c), the angle between the null-clines at the middle
+stable equilibria of the fast subsystem is very small and the
+stability of these equilibria must be very weak. Indeed, the numerical
+experiment shows that at $\epsilon_1=1$, there are no trajectories
+that would stay along the middle branch of the slow manifold for any
+considerable time.
+
+Note that there is no stable equilibrium in the model at the standard
+parameter values, and so the selected trajectory represents
+auto-oscillations. With this fact in mind, the overall behaviour is
+comparable to that of the Zeeman's ``Heart'' model in an appropriate
+parameter region that gives limit cycle behaviour. The only essential
+difference in the morphology of the pacemaker potential is the
+non-monotonic onset, represented by the ABC piece of the trajectory,
+including the ``overshot''. This non-monotonicity is a consequence of
+the behaviour of trajectories in the corresponding two-dimensional
+fast subsystem, as illustrated by the portrait on the fast leaf
+$n=0.3$, \fig{N62fastport}(a). This is essentially different from what
+is possible in one-dimensional fast subsystems, where the transition
+is always monotonic.
+
+\section{Discussion}\label{discussionsec}
+
+We have analysed the asymptotic behaviour of two classical models of
+biological excitable systems, the Hodgkin-Huxley (HH) model of a nerve
+axon and Noble 1962 (N62) model of a heart muscle fibre. Although the
+latter was only a modification of the former, we have found that their
+asymptotic properties differ substantially. The least surprising
+difference is the longer duration of the pacemaker potentials in the
+N62 model than the action potentials in the HH model, as it is a
+direct consequence of the conductivity of the slow potassium current
+decreased by the two orders of magnitude in N62 compared to
+HH. However, the differences do not stop there.
+
+First of all, the asymptotic structure of the two models is different:
+whereas HH model is a $(2,2)$ model, i.e. has two slow and two fast
+variables, N62 model is a $(1,2,1)$ model, i.e. has 1 slow, 2 fast and
+1 superfast variable. By virtue of the simple structure of the
+superfast system, which always has a unique and stable equilibrium,
+N62 model is readily reduced to a $(1,2)$ system, with one slow
+variable and two fast variables. After that, HH and N62 models have a
+common feature, which makes them different from the two Zeeman's
+models: two fast variables in both HH and reduced N62, as opposed to
+one fast variable in both Zeeman's ``Heart'' and ``Nerve'' model. This
+feature appears to be not just a technical difference, but brings
+about new phenomena that are not possible in systems with one fast
+variable. In the HH model, the feature we found is less prominent: it
+is a slight delay of the fast onset of the action potential, even with
+its slight decrease in the beginning. In the N62 model, this is much
+more prominent: it is the overshot in the beginning of a pacemaker
+potential. This last feature is quite typical of many cardiac
+excitability models and of real cardiac cells behaviour; thus, we
+believe the mechanism of the overshot in the N62 model may be
+prototypical for more detailed and up-to-date models. An important
+lesson here is that if any asymptotic embeddings in such models are to
+retain this property, they \emph{must} have at least a two-dimensional
+fast foliation.
+
+Another characteristic feature of the solution is the ``return'',
+i.e. the repolarisation to the resting potential in the excitable HH
+system and to the lower phase of oscillations in the oscillatory N62
+model. The two Zeeman's model differ in that the ``Nerve'' model, at
+appropriate initial conditions, has a smooth return, while the
+``Heart'' model always has a jump return. In our analysis, both the HH
+nerve, and N62 heart models have proved to demonstrate jump
+returns. However, the reasons for that are different in the two
+models. In N62 model, there is only one slow variable, thus the slow
+manifold is only one-dimensional, and therefore, in accordance with
+Zeeman's reasoning, the slow return is impossible. Indeed, the action
+and resting branches of the slow manifold have been found to be
+separated in the phase space. In contrast, HH model has two slow
+variables, and a two-dimensional slow manifold. Therefore, there
+exists a theoretical possibility of this manifold to have a cusp
+catastrophe in its mapping to the space of slow variables, and a
+possibility for trajectories to return from the upper to the lower
+branch of the slow manifold by going along that manifold around the
+cusp point. Indeed, we have found that, although such a catastrophe is
+not observed in the model at the standard values of the parameters, it
+may appear at appropriate, physiologically feasible variations of the
+parameters. However, existence of this catastrophe does not
+automatically imply that trajectories will necessary go around the
+cusp point, and as the numerical calculations show, in fact they do
+not, at least at the parameter values studied.
+
+Notice that the very fact of the jump return does not depend on
+details of the analytic work, but is a direct result of the chosen
+parametric embedding, i.e. the way the artificial small parameter is
+introduced in the model to make asymptotic analysis possible. Indeed,
+this property can be established by direct numerical calculations of
+trajectories in systems with progressively decreasing values of the
+artificial parameter. This is a convenient way to establish properties
+of an asymptotic embedding, \emph{prior to} the asymptotic analysis of
+that embedding.
+
+Applied to the character of the return in HH and N62 models, the
+present result are less than entirely agreeing with intuitive
+impressions that one might have observing the solutions of the
+original models. Indeed, the action potential in the HH model
+definitely looks more triangular than rectangular, which was the
+original impulse for Zeeman's conjecture on the role of the cusp
+catastrophe. And yet, this property is not conserved in the asymptotic
+embedding. The pacemaker potentials in the N62 model are less
+triangular, and the question of whether the return to the lower
+potential should be considered fast or slow may be a subjective
+matter. It is, however, certain that the slope of the return is much
+smaller than the slope of the onset. In the asymptotic embedding
+considered, more specifically, in the limit $\epsilon_1\rightarrow+0$,
+this difference is not reflected at all, and both slopes become
+vertical.
+
+Thus, we conclude that if the slow character of the return is of
+importance, then the asymptotic embedding we used here should be
+considered unsatisfactory. At this point, we should recall that there
+are infinitely many asymptotic embeddings, i.e. infinitely many ways
+artificial small parameter(s) can be introduced to a given system of
+equations. The asymptotic embeddings we used here were both of
+Tikhonov fast-slow type, where small parameters appear as factors at
+some of the time derivatives, or as factors at some of the right-hand
+sides, depending on the choice of the time scale. The number of ways
+such embeddings can be done for a system of only a few equations is
+limited, and considering the formal speed analysis that we performed
+in \sec{speedssec}, there are practically no alternatives \footnote{
+%
+  Note, however, our previous analysis of a $(2,1,1)$ Tikhonov
+  embedding of the HH system\cite{Suckley}, which delivered results
+  very similar to the results presented here. Our attempts to do other
+  types of Tikhonov embeddings to these two systems were less
+  encouraging, as the most important properties, such as the
+  excitability, were not preserved.
+%
+}. This class of perturbed systems is the best studied, and a huge
+amount of literature dedicated to singular perturbations and fast-slow
+systems is practically restricted to this class: e.g. it is \emph{the
+only} class considered in a very comprehensive review
+\cite{Arnold-etal-1994}. Thus, the formal analysis of asymptotic
+properties of realistic excitable systems ought to have started with
+this embedding. However, we now see that analysis restricted to this
+class may not be sufficient, and other types of embedding should be
+considered. And this may involve interesting mathematical questions,
+as the mathematical theory of non-Tikhonov fast-slow systems is very
+little developed yet.
+
+There are two more points to notice in the analysis of the N62 model,
+the possibility of fast oscillatory instability and middle stable
+branch of the slow manifold. Oscillatory instability is impossible in
+systems with one fast variable, but is theoretically possible in
+systems with two fast variables, and would be characterised by change
+of sign of the trace of the Jacobian at the equilibrium at a positive
+determinant of the Jacobian, i.e. a Hopf bifurcation. This possibility
+is not realised in N62 model, as the change of sign of the trace
+happens at negative determinant; however, the fact that such a change
+happens, is suggestive of the fact that this kind of instability may
+take place in this system at different parameter values, or in other
+models of similar nature. This would correspond to bursts of high
+frequency oscillations on the wake of the action/pacemaker potential;
+indeed, such bursts are observed in some
+models\cite{Cymbalyuk-etal-2002}. The middle stable branch in N62
+model was completely unexpected. If it was more pronounced, it could
+correspond e.g. to another, ``minor'' action potentials with smaller
+amplitude and much shorter duration than the normal potentials. This
+possibility is not realised in N62 system at normal parameter values,
+and so could be considered as an artefact of the parametric
+embedding. But again, the fact that such this feature takes place
+albeit formally, suggest that in some similar systems it may appear
+indeed. We are not aware of any theoretical or reliable experimental
+description that could be associated with such ``minor'' potentials;
+however, there are certain experimental facts which do not yet have
+firm theoretical explanations, and for which such ``minor potential''
+explanation may look plausible\cite{Aliev-etal-2002}.
+
+\section*{Acknowledgements} VNB is grateful to D.~Barkley and
+I.V.~Biktasheva for encouraging discussions. This work was supported
+in part by EPSRC.
+
+%! \bibliography{n62}
+\begin{thebibliography}{18}
+\expandafter\ifx\csname natexlab\endcsname\relax\def\natexlab#1{#1}\fi
+\expandafter\ifx\csname bibnamefont\endcsname\relax
+  \def\bibnamefont#1{#1}\fi
+\expandafter\ifx\csname bibfnamefont\endcsname\relax
+  \def\bibfnamefont#1{#1}\fi
+\expandafter\ifx\csname citenamefont\endcsname\relax
+  \def\citenamefont#1{#1}\fi
+\expandafter\ifx\csname url\endcsname\relax
+  \def\url#1{\texttt{#1}}\fi
+\expandafter\ifx\csname urlprefix\endcsname\relax\def\urlprefix{URL }\fi
+\providecommand{\bibinfo}[2]{#2}
+\providecommand{\eprint}[2][]{\url{#2}}
+
+\bibitem[{\citenamefont{Zeeman}(1972)}]{Zeeman-1972}
+\bibinfo{author}{\bibfnamefont{E.~C.} \bibnamefont{Zeeman}},
+  \emph{\bibinfo{title}{Differential Equations for the Heartbeat and Nerve
+  Impulse}} (\bibinfo{publisher}{Mathematics Institute, University Of Warwick,
+  Coventry}, \bibinfo{year}{1972}).
+
+\bibitem[{\citenamefont{Zeeman}(1977)}]{Zeeman-collection}
+\bibinfo{author}{\bibfnamefont{E.~C.} \bibnamefont{Zeeman}},
+  \emph{\bibinfo{title}{Catastrophe Theory. Selected papers 1972--1977}}
+  (\bibinfo{publisher}{Addison-Wesley}, \bibinfo{address}{Reading, MA},
+  \bibinfo{year}{1977}).
+
+\bibitem[{\citenamefont{Hodgkin and Huxley}(1952)}]{HH}
+\bibinfo{author}{\bibfnamefont{A.~L.} \bibnamefont{Hodgkin}} \bibnamefont{and}
+  \bibinfo{author}{\bibfnamefont{A.~F.} \bibnamefont{Huxley}},
+  \bibinfo{journal}{J. Physiol.} \textbf{\bibinfo{volume}{117}},
+  \bibinfo{pages}{500} (\bibinfo{year}{1952}).
+
+\bibitem[{\citenamefont{Noble}(1962)}]{N62}
+\bibinfo{author}{\bibfnamefont{D.}~\bibnamefont{Noble}}, \bibinfo{journal}{J.
+  Physiol.} \textbf{\bibinfo{volume}{160}}, \bibinfo{pages}{317}
+  (\bibinfo{year}{1962}).
+
+\bibitem[{\citenamefont{Marder and Prinz}(2002)}]{Marder-Prinz-2002}
+\bibinfo{author}{\bibfnamefont{E.}~\bibnamefont{Marder}} \bibnamefont{and}
+  \bibinfo{author}{\bibfnamefont{A.~A.} \bibnamefont{Prinz}},
+  \bibinfo{journal}{BioEssays} \textbf{\bibinfo{volume}{24}},
+  \bibinfo{pages}{1145} (\bibinfo{year}{2002}).
+
+\bibitem[{\citenamefont{Noble}(2002)}]{Noble-2002}
+\bibinfo{author}{\bibfnamefont{D.}~\bibnamefont{Noble}},
+  \bibinfo{journal}{BioEssays} \textbf{\bibinfo{volume}{24}},
+  \bibinfo{pages}{1155} (\bibinfo{year}{2002}).
+
+\bibitem[{\citenamefont{FitzHugh}(1961)}]{FitzHugh-1961}
+\bibinfo{author}{\bibfnamefont{R.}~\bibnamefont{FitzHugh}},
+  \bibinfo{journal}{Biophysical Journal} \textbf{\bibinfo{volume}{1}},
+  \bibinfo{pages}{445} (\bibinfo{year}{1961}).
+
+\bibitem[{\citenamefont{Krinsky and Kokoz}(1973)}]{Krinsky-Kokoz-1973}
+\bibinfo{author}{\bibfnamefont{V.~I.} \bibnamefont{Krinsky}} \bibnamefont{and}
+  \bibinfo{author}{\bibfnamefont{Y.~M.} \bibnamefont{Kokoz}},
+  \bibinfo{journal}{Biofizika} \textbf{\bibinfo{volume}{18}},
+  \bibinfo{pages}{506} (\bibinfo{year}{1973}).
+
+\bibitem[{\citenamefont{Aliev and Panfilov}(1996)}]{Aliev-Panfilov-1996}
+\bibinfo{author}{\bibfnamefont{R.~R.} \bibnamefont{Aliev}} \bibnamefont{and}
+  \bibinfo{author}{\bibfnamefont{A.~V.} \bibnamefont{Panfilov}},
+  \bibinfo{journal}{Chaos Solitons \& Fractals} \textbf{\bibinfo{volume}{7}},
+  \bibinfo{pages}{293} (\bibinfo{year}{1996}).
+
+\bibitem[{\citenamefont{Fenton and Karma}(1998)}]{Fenton-Karma-1998}
+\bibinfo{author}{\bibfnamefont{F.}~\bibnamefont{Fenton}} \bibnamefont{and}
+  \bibinfo{author}{\bibfnamefont{A.}~\bibnamefont{Karma}},
+  \bibinfo{journal}{Chaos} \textbf{\bibinfo{volume}{8}}, \bibinfo{pages}{20}
+  (\bibinfo{year}{1998}).
+
+\bibitem[{\citenamefont{Duckett and Barkley}(2000)}]{Duckett-Barkley-2000}
+\bibinfo{author}{\bibfnamefont{G.}~\bibnamefont{Duckett}} \bibnamefont{and}
+  \bibinfo{author}{\bibfnamefont{D.}~\bibnamefont{Barkley}},
+  \bibinfo{journal}{Phys. Rev. Lett.} \textbf{\bibinfo{volume}{85}},
+  \bibinfo{pages}{884} (\bibinfo{year}{2000}).
+
+\bibitem[{\citenamefont{Bernus et~al.}(2002)\citenamefont{Bernus, Wilders,
+  Zemlin, Verschelde, and Panfilov}}]{Panfilov-etal-2002}
+\bibinfo{author}{\bibfnamefont{O.}~\bibnamefont{Bernus}},
+  \bibinfo{author}{\bibfnamefont{R.}~\bibnamefont{Wilders}},
+  \bibinfo{author}{\bibfnamefont{C.~W.} \bibnamefont{Zemlin}},
+  \bibinfo{author}{\bibfnamefont{H.}~\bibnamefont{Verschelde}},
+  \bibnamefont{and} \bibinfo{author}{\bibfnamefont{A.~V.}
+  \bibnamefont{Panfilov}}, \bibinfo{journal}{Am. J. Physiol.}
+  \textbf{\bibinfo{volume}{282}}, \bibinfo{pages}{H2296}
+  (\bibinfo{year}{2002}).
+
+\bibitem[{\citenamefont{Arnol'd et~al.}(1994)\citenamefont{Arnol'd,
+  Afrajmovich, Il'yashenko, and Shil'nikov}}]{Arnold-etal-1994}
+\bibinfo{author}{\bibfnamefont{V.~I.} \bibnamefont{Arnol'd}},
+  \bibinfo{author}{\bibfnamefont{V.~S.} \bibnamefont{Afrajmovich}},
+  \bibinfo{author}{\bibfnamefont{Y.~S.} \bibnamefont{Il'yashenko}},
+  \bibnamefont{and} \bibinfo{author}{\bibfnamefont{L.~P.}
+  \bibnamefont{Shil'nikov}}, in \emph{\bibinfo{booktitle}{Dynamical Systems
+  V}}, edited by \bibinfo{editor}{\bibfnamefont{V.~I.} \bibnamefont{Arnol'd}}
+  (\bibinfo{publisher}{Springer-Verlag}, \bibinfo{address}{Berlin and others},
+  \bibinfo{year}{1994}), \bibinfo{note}{see chapter 4}.
+
+\bibitem[{\citenamefont{Tikhonov}(1952)}]{Tikhonov-1952}
+\bibinfo{author}{\bibfnamefont{A.~N.} \bibnamefont{Tikhonov}},
+  \bibinfo{journal}{Mat. Sbornik} \textbf{\bibinfo{volume}{31}},
+  \bibinfo{pages}{575} (\bibinfo{year}{1952}).
+
+\bibitem[{\citenamefont{Pontryagin}(1957)}]{Pontryagin-1957}
+\bibinfo{author}{\bibfnamefont{L.~S.} \bibnamefont{Pontryagin}},
+  \bibinfo{journal}{Izv. Akad. Nauk SSSR, Ser. Mat.}
+  \textbf{\bibinfo{volume}{21}}, \bibinfo{pages}{107} (\bibinfo{year}{1957}).
+
+\bibitem[{\citenamefont{Cymbalyuk et~al.}(2002)\citenamefont{Cymbalyuk, Gaudry,
+  Masino, and Calabrese}}]{Cymbalyuk-etal-2002}
+\bibinfo{author}{\bibfnamefont{G.~S.} \bibnamefont{Cymbalyuk}},
+  \bibinfo{author}{\bibfnamefont{Q.}~\bibnamefont{Gaudry}},
+  \bibinfo{author}{\bibfnamefont{M.~A.} \bibnamefont{Masino}},
+  \bibnamefont{and} \bibinfo{author}{\bibfnamefont{R.~L.}
+  \bibnamefont{Calabrese}}, \bibinfo{journal}{Journal of Neuroscience}
+  \textbf{\bibinfo{volume}{22}}, \bibinfo{pages}{10580} (\bibinfo{year}{2002}).
+
+\bibitem[{\citenamefont{Aliev et~al.}(2002)\citenamefont{Aliev, Baudenbacher,
+  Baudenbacher, and Wikswo}}]{Aliev-etal-2002}
+\bibinfo{author}{\bibfnamefont{R.~R.} \bibnamefont{Aliev}},
+  \bibinfo{author}{\bibfnamefont{F.}~\bibnamefont{Baudenbacher}},
+  \bibinfo{author}{\bibfnamefont{P.}~\bibnamefont{Baudenbacher}},
+  \bibnamefont{and} \bibinfo{author}{\bibfnamefont{J.~P.}
+  \bibnamefont{Wikswo}}, \bibinfo{journal}{Phys. Rev. Letters}
+  (\bibinfo{year}{2002}), \bibinfo{note}{submitted.}
+
+\bibitem[{\citenamefont{Suckley and Biktashev}(2003)}]{Suckley}
+\bibinfo{author}{\bibfnamefont{R.}~\bibnamefont{Suckley}} \bibnamefont{and}
+  \bibinfo{author}{\bibfnamefont{V.~N.} \bibnamefont{Biktashev}},
+  \bibinfo{journal}{Int. J. of Bifurcation and Chaos}  (\bibinfo{year}{2003}),
+  \bibinfo{note}{to appear}.
+
+\end{thebibliography}
+
+
+\end{document}

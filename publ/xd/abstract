@@ -1,0 +1,10 @@
+We consider a FitzHugh-Nagumo system of equations where the
+traditional diffusion terms are replaced with linear
+cross-diffusion of components. This system describes solitary waves
+that have unusual form and are capable of quasi-soliton interaction.
+This is different from the classical FitzHugh-Nagumo system with
+self-diffusion, but similar to a predator-prey model with taxis of
+populations on each other's gradient which we considered earlier. We study these
+waves by numerical simulations and also present an analytical theory,
+based on the asymptotic behaviour which arises when the local dynamics of the inhibitor
+field are much slower than those of the activator field.

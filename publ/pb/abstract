@@ -1,0 +1,19 @@
+Detailed ionic models of cardiac cells are difficult for numerical
+simulations because they consist of a large number of equations
+and contain small parameters.
+The presence of small parameters, however, may be used for asymptotic
+reduction of the models.
+Earlier results have shown that the asymptotics of 
+cardiac equations are non-standard. Here we apply such a novel
+asymptotic method to an ionic model of human atrial 
+tissue  in order to obtain  a reduced but accurate model for the
+description of excitation fronts.
+Numerical simulations of spiral waves in atrial tissue show
+that wave fronts of propagating action potentials break-up and
+self-terminate. Our  model, 
+in particular, yields a simple analytical criterion of propagation block,
+which is similar in purpose but completely
+different in nature to the `Maxwell rule' in the FitzHugh-Nagumo type models.
+Our new criterion agrees with
+direct numerical simulations of break-up of
+re-entrant waves. 

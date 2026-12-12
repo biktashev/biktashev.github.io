@@ -1,0 +1,9 @@
+Models of electric excitability of cardiac cells can be studied by
+singular perturbation techniques.  To do this one should take into
+account parameters appearing in equations in non-standard ways.
+Physical reason for this is near-perfect switch behavior of ionic
+current gates. This leads to a definition of excitability different
+from the currently accepted one. The asymptotic structure revealed by
+our analysis can be used to devise simplified ``caricature'' models,
+obtain approximate analytical solutions, and facilitate numerical
+simulations.

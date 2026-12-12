@@ -1,0 +1,4 @@
+mrl.pdf : main text (PDF)
+supplement.pdf : textual appendix (PDF)
+cell_model.tgz : the source code and numerical data with an implementation of our method (tarred and gzipped directory with plain text files), as submitted to TBME
+cell_model_fine.tgz : same, the finer version, data with voltage step 0.01 mV.
